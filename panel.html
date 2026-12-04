@@ -73,7 +73,7 @@ pre{background:rgba(2,10,28,.75);border:1px solid rgba(0,229,255,.15)}
  <button class="btn" id="go">Log in</button> <span id="lmsg" class="muted"></span></div>
 
 <div id="main" class="hide">
- <div class="tabs"><button class="tab on" data-t="t1">📊 Today</button><button class="tab" data-t="t2">🔔 Reminders</button><button class="tab" data-t="t3">👥 Staff PINs</button><button class="tab" data-t="t5">✅ Tasks</button><button class="tab" data-t="t4">✏️ Questions</button>
+ <div class="tabs"><button class="tab on" data-t="t1">📊 Today</button><button class="tab" data-t="t2">🔔 Reminders</button><button class="tab" data-t="t3">👥 Staff PINs</button><button class="tab" data-t="t5">✅ Tasks</button><button class="tab" data-t="t6">🏫 Demos</button><button class="tab" data-t="t4">✏️ Questions</button>
   <button class="tab" id="reload">↻</button></div>
 
  <div id="t1">
@@ -111,6 +111,17 @@ pre{background:rgba(2,10,28,.75);border:1px solid rgba(0,229,255,.15)}
    <input id="tt" placeholder="Task or reminder" style="flex:3;min-width:180px"><select id="tk" style="font-size:15px;padding:8px;border-radius:8px;background:#0b1a33;color:#fff;border:1px solid #ffffff26"><option value="task">Task</option><option value="reminder">Reminder</option></select>
    <button class="btn" id="tadd">+ Add</button></div><div id="tl"></div></div></div>
 
+ <div id="t6" class="hide">
+  <div class="card"><b>🏫 New school demo</b>
+   <div class="muted">Create a 1–3 day trial for another school with its name and logo. It expires automatically.</div>
+   <input id="dsch" maxlength="60" placeholder="School name, e.g. City Grammar School" style="margin:8px 0">
+   <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><input id="dlogo" type="file" accept="image/*" style="flex:1"><img id="dprev" alt="" style="width:46px;height:46px;border-radius:10px;background:#fff;object-fit:contain;display:none">
+   <select id="ddays" style="font-size:15px;padding:8px;border-radius:8px;background:#0b1a33;color:#fff;border:1px solid #ffffff26"><option value="1">1 day</option><option value="2">2 days</option><option value="3" selected>3 days</option></select>
+   <button class="btn" id="dmake">Create demo</button></div>
+   <pre id="dout" class="hide" dir="auto"></pre><div id="dact" class="hide"><button class="btn wa sm" id="dwa">📲 Send on WhatsApp</button> <button class="btn gray sm" id="dcopy">📋 Copy</button></div></div>
+  <div class="card"><b>📋 All demo schools</b><div id="dlist"></div></div>
+ </div>
+
  <div id="t4" class="hide"><div class="card"><b>✏️ Maria's questions & instructions</b>
   <div class="muted">Edit Maria's instructions here (the QUESTIONS part). Saving keeps a backup of the old version; changes apply from the next call.</div>
   <textarea id="pr"></textarea><div style="margin-top:8px"><button class="btn" id="savepr">Save</button> <span id="prmsg" class="muted"></span></div></div></div>
@@ -126,8 +137,8 @@ $('go').onclick=async()=>{PIN=$('pin').value.trim();const r=await api('data');if
  $('login').classList.add('hide');$('main').classList.remove('hide');show(r)};
 $('reload').onclick=async()=>show(await api('data'));
 document.querySelectorAll('.tab[data-t]').forEach(b=>b.onclick=async()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');
- ['t1','t2','t3','t4','t5'].forEach(t=>$(t).classList.toggle('hide',t!==b.dataset.t));
- if(b.dataset.t==='t5')loadTasks();if(b.dataset.t==='t4'&&!$('pr').value){const r=await api('get_prompt');$('pr').value=r.text||''}});
+ ['t1','t2','t3','t4','t5','t6'].forEach(t=>$(t).classList.toggle('hide',t!==b.dataset.t));
+ if(b.dataset.t==='t5')loadTasks();if(b.dataset.t==='t6')loadDemos();if(b.dataset.t==='t4'&&!$('pr').value){const r=await api('get_prompt');$('pr').value=r.text||''}});
 function show(r){D=r;$('k1').textContent=r.today.length;$('k2').textContent=r.fee_today.toLocaleString();$('k3').textContent=r.missing.length;$('sum').textContent=r.summary;
  const mx=Math.max(1,...r.week.map(w=>w.fee));$('bars').innerHTML=r.week.map(w=>`<div class="bar"><span>${w.fee?w.fee.toLocaleString():''}</span><i style="height:${Math.round(w.fee/mx*95)}%"></i>${w.date}</div>`).join('');
  $('reps').innerHTML=r.today.length?r.today.map(x=>`<div class="rep"><b>${esc(x.naam)}</b> (${esc(x.campus)}) ${x.mood?'· '+esc(x.mood):''}<br>${esc(x.summary)}</div>`).join(''):'<div class="muted">No reports yet</div>';
@@ -197,4 +208,24 @@ if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(
 document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.card');document.querySelectorAll('.card').forEach(x=>{if(x!==c)x.style.transform=''});
  if(!c||matchMedia('(hover:none)').matches)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
  c.style.transform=`perspective(900px) rotateY(${x*6}deg) rotateX(${-y*6}deg) translateZ(4px)`});
+
+// ---- demos ----
+let dlogo='',dmsg='';
+$('dlogo').onchange=e=>{const f=e.target.files[0];if(!f)return;const im=new Image();im.onload=()=>{const c=document.createElement('canvas'),s=Math.min(1,160/Math.max(im.width,im.height));
+ c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);
+ dlogo=c.toDataURL('image/jpeg',.85);$('dprev').src=dlogo;$('dprev').style.display='block'};im.src=URL.createObjectURL(f)};
+function dguide(d){const link=`${APP}demo.html?d=${d.code}`;
+ return `السلام علیکم!\n${d.school} کے لیے *Maria AI Assistant* کا ${d.days} دن کا مفت Demo تیار ہے۔\n\n🔗 لنک: ${link}\n👩‍🏫 اسٹاف PIN: ${d.staff_pin}\n🧑‍💼 پرنسپل PIN: ${d.owner_pin}\n\n*طریقہ:*\n1️⃣ لنک فون پر Chrome میں کھولیں۔\n2️⃣ ٹیچرز: اسٹاف PIN لکھ کر 📞 دبائیں اور Maria کو اردو میں آج کی رپورٹ دیں (حاضری، ڈسپلن، ڈائری، شکایات، فیس)۔\n3️⃣ پرنسپل: اپنی PIN سے کال کریں، Maria پورے دن کی رپورٹ سنائے گی۔\n4️⃣ app کی طرح رکھنے کے لیے: Chrome مینو ⋮ ← Add to Home screen۔\n\n🎧 earphones سے آواز بہتر آتی ہے۔\n⏳ Demo ${d.days} دن بعد خود بند ہو جائے گا۔ مکمل ورژن کے لیے ہم سے رابطہ کریں۔`}
+$('dmake').onclick=async()=>{const school=$('dsch').value.trim();if(!school){alert('Enter the school name');return}$('dmake').disabled=true;
+ const r=await api('demo_create',{school,days:$('ddays').value,logo:dlogo});$('dmake').disabled=false;if(!r.ok){alert(r.msg);return}
+ dmsg=dguide(r);$('dout').textContent=dmsg;$('dout').classList.remove('hide');$('dact').classList.remove('hide');$('dsch').value='';dlogo='';$('dprev').style.display='none';$('dlogo').value='';loadDemos()};
+$('dwa').onclick=()=>location.href='https://wa.me/?text='+encodeURIComponent(dmsg);
+$('dcopy').onclick=()=>{navigator.clipboard.writeText(dmsg);$('dcopy').textContent='✅ Copied'};
+async function loadDemos(){const r=await api('demo_list');const L=$('dlist');L.innerHTML=r.demos&&r.demos.length?'':'<div class="muted">No demos yet</div>';
+ (r.demos||[]).forEach(d=>{const st={active:['● Active','#81c784'],khatam:['● Expired','#ef9a9a'],band:['● Paused','#ffd54f']}[d.status];const x=document.createElement('div');x.className='rep';
+  x.innerHTML=`<b></b> <span style="color:${st[1]}">${st[0]}</span><div class="muted">Expires ${esc(d.expires)} · ${d.left_h} h left · Calls today ${d.calls} · Reports ${d.reports}<br>Staff PIN ${esc(d.staff_pin)} · Principal PIN ${esc(d.owner_pin)}</div>
+  <div style="margin-top:4px"><button class="btn sm" data-a="demo_extend">+1 day</button> <button class="btn gray sm" data-a="${d.status==='band'?'demo_enable':'demo_disable'}">${d.status==='band'?'Resume':'Pause'}</button> <button class="btn gray sm" data-a="demo_end">End now</button> <button class="btn wa sm" data-a="wa">📲 Resend</button></div>`;
+  x.querySelector('b').textContent=d.school;
+  x.querySelectorAll('button').forEach(b=>b.onclick=async()=>{const a=b.dataset.a;if(a==='wa'){location.href='https://wa.me/?text='+encodeURIComponent(dguide({...d,days:Math.max(1,Math.ceil(d.left_h/24))}));return}
+   if(a==='demo_end'&&!confirm('End this demo now?'))return;const y=await api(a,{code:d.code});if(!y.ok)alert(y.msg);loadDemos()});L.appendChild(x)})}
 </script></body></html>
