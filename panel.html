@@ -83,11 +83,13 @@ pre{background:rgba(2,10,28,.75);border:1px solid rgba(0,229,255,.15)}
     <svg class="r1" viewBox="0 0 230 230" aria-hidden="true"><circle cx="115" cy="115" r="100" fill="none" stroke="#00e5ff" stroke-width="3" stroke-dasharray="60 25 10 25" stroke-linecap="round"/></svg>
     <svg class="r2" viewBox="0 0 230 230" aria-hidden="true"><circle cx="115" cy="115" r="88" fill="none" stroke="#b388ff" stroke-width="2" stroke-dasharray="4 10"/></svg>
     <img src="avatar.jpg" alt="Maria" id="orb" style="box-shadow:0 0 40px rgba(0,229,255,.5);transition:transform .2s,box-shadow .2s"></div>
-   <div class="mname">MARIA</div><div class="tagline">AI ASSISTANT · ONLINE</div><div class="muted" id="cst">How would you like today's report?</div>
+   <div class="mname">MARIA</div><div class="tagline">AI ASSISTANT · ONLINE</div><div class="muted" id="cst">Say "Hi Maria" or press the button</div>
+   <div style="margin-top:6px"><button class="btn gray sm" id="wake">🎙 Hi Maria: OFF</button> <button class="btn gray sm hide" id="fpset">🔒 Enable fingerprint</button></div>
    <div style="display:flex;gap:10px;justify-content:center;margin-top:10px;flex-wrap:wrap">
-    <button class="btn" id="vbtn" style="font-size:16px;padding:12px 18px">🗣️ Voice report</button>
+    <button class="btn" id="vbtn" style="font-size:16px;padding:12px 18px">🗣️ Talk to Maria</button>
     <button class="btn" id="wbtn" style="font-size:16px;padding:12px 18px;background:linear-gradient(90deg,#8e24aa,#1e88e5)">📄 Written report</button>
    </div>
+   <div id="media" class="hide" style="margin-top:10px"></div>
    <div id="wrep" class="hide" style="text-align:left;margin-top:12px"><pre id="wtext" dir="auto"></pre>
     <button class="btn wa sm" id="wsend">📲 WhatsApp</button> <button class="btn gray sm" id="wcopy">📋 Copy</button> <button class="btn gray sm" id="wprint">🖨️ Print</button></div>
   </div>
@@ -180,14 +182,14 @@ async function vstart(){try{vstream=await navigator.mediaDevices.getUserMedia({a
   if(buf.length>=1600&&vws&&vws.readyState===1){const o=new Int16Array(buf.length);for(let i=0;i<buf.length;i++)o[i]=Math.max(-1,Math.min(1,buf[i]))*32767;vws.send(o.buffer);buf=[]}};
  src.connect(node);$('cst').textContent='Connecting...';
  vws=new MariaSocket(PIN);vws.binaryType='arraybuffer';
- vws.onopen=()=>{von=true;$('vbtn').textContent='⏹ End call';$('cst').textContent='Maria is reading the report...';pulse()};
- vws.onmessage=e=>{if(typeof e.data==='string'){const m=JSON.parse(e.data);if(m.type==='interrupt'){vplay.forEach(s=>{try{s.stop()}catch(x){}});vplay=[];vnext=0}if(m.type==='error')$('cst').textContent='Problem: '+m.msg;return}
+ vws.onopen=()=>{von=true;$('vbtn').textContent='⏹ End call';$('cst').textContent='Maria is listening — speak now';pulse()};
+ vws.onmessage=e=>{if(typeof e.data==='string'){const m=JSON.parse(e.data);if(m.type==='interrupt'){vplay.forEach(s=>{try{s.stop()}catch(x){}});vplay=[];vnext=0}if(m.type==='error')$('cst').textContent='Problem: '+m.msg;if(m.type==='media')showMedia(m);return}
   const i16=new Int16Array(e.data),b=vctx.createBuffer(1,i16.length,24000),ch=b.getChannelData(0);for(let i=0;i<i16.length;i++)ch[i]=i16[i]/32768;
   const s=vctx.createBufferSource();s.buffer=b;s.connect(vctx._g);vnext=Math.max(vnext,vctx.currentTime);s.start(vnext);vnext+=b.duration;vplay.push(s);s.onended=()=>{vplay=vplay.filter(x=>x!==s)}};
  vws.onclose=()=>{if(von)vstop()}}
 function pulse(){if(!von){$('orb').style.transform='';$('orb').style.boxShadow='';return}const d=new Uint8Array(van.fftSize);van.getByteTimeDomainData(d);let s=0;for(const v of d){const x=(v-128)/128;s+=x*x}
  const l=Math.min(1,Math.sqrt(s/d.length)*5);$('orb').style.transform=`scale(${1+l*0.08})`;$('orb').style.boxShadow=`0 0 ${40+l*60}px rgba(77,208,225,${.45+l*.4})`;requestAnimationFrame(pulse)}
-function vstop(){von=false;$('vbtn').textContent='🗣️ Voice report';$('cst').textContent='Call ended';try{vws.close()}catch(e){};try{vstream.getTracks().forEach(t=>t.stop())}catch(e){};try{vctx.close()}catch(e){}}
+function vstop(){von=false;$('vbtn').textContent='🗣️ Talk to Maria';$('cst').textContent='Call ended';try{vws.close()}catch(e){};try{vstream.getTracks().forEach(t=>t.stop())}catch(e){};try{vctx.close()}catch(e){}}
 
 // ---- tasks ----
 const TS={pending:['⏳ Pending','#ffd54f'],done:['✅ Done','#81c784'],not_done:['❌ Not done','#ef9a9a'],delivered:['📨 Delivered','#90caf9']};
@@ -228,4 +230,33 @@ async function loadDemos(){const r=await api('demo_list');const L=$('dlist');L.i
   x.querySelector('b').textContent=d.school;
   x.querySelectorAll('button').forEach(b=>b.onclick=async()=>{const a=b.dataset.a;if(a==='wa'){location.href='https://wa.me/?text='+encodeURIComponent(dguide({...d,days:Math.max(1,Math.ceil(d.left_h/24))}));return}
    if(a==='demo_end'&&!confirm('End this demo now?'))return;const y=await api(a,{code:d.code});if(!y.ok)alert(y.msg);loadDemos()});L.appendChild(x)})}
+
+// ---- media (tilawat / naat / song) ----
+function showMedia(m){const q=encodeURIComponent(m.query||m.kind||'');const el=$('media');el.classList.remove('hide');
+ el.innerHTML='';const a=document.createElement('a');a.className='btn wa';a.target='_blank';a.rel='noopener';a.style.textDecoration='none';a.style.display='inline-block';
+ a.href='https://www.youtube.com/results?search_query='+q;a.textContent='▶ '+(m.query||'Open')+' — YouTube';el.appendChild(a)}
+// ---- fingerprint unlock (this phone only) ----
+const FP=JSON.parse(localStorage.getItem('maria_fp')||'null');
+const b64=u=>btoa(String.fromCharCode(...new Uint8Array(u))),ub=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function fpEnable(){try{const cred=await navigator.credentials.create({publicKey:{challenge:crypto.getRandomValues(new Uint8Array(32)),rp:{name:'Maria AI'},
+  user:{id:crypto.getRandomValues(new Uint8Array(16)),name:'owner',displayName:'Rashid'},pubKeyCredParams:[{type:'public-key',alg:-7},{type:'public-key',alg:-257}],
+  authenticatorSelection:{authenticatorAttachment:'platform',userVerification:'required'},timeout:60000}});
+ localStorage.setItem('maria_fp',JSON.stringify({id:b64(cred.rawId),pin:PIN}));$('fpset').textContent='✅ Fingerprint on';$('fpset').disabled=true}
+ catch(e){alert('Fingerprint could not be set up on this phone: '+e.message)}}
+async function fpLogin(){try{await navigator.credentials.get({publicKey:{challenge:crypto.getRandomValues(new Uint8Array(32)),allowCredentials:[{type:'public-key',id:ub(FP.id)}],userVerification:'required',timeout:60000}});
+ PIN=FP.pin;$('pin').value=PIN;$('go').click()}catch(e){$('lmsg').textContent='Fingerprint cancelled — enter PIN'}}
+$('fpset').onclick=fpEnable;
+const _go=$('go').onclick;$('go').onclick=async()=>{await _go();if(!$('main').classList.contains('hide')&&window.PublicKeyCredential&&!localStorage.getItem('maria_fp'))$('fpset').classList.remove('hide')};
+if(FP&&window.PublicKeyCredential){const b=document.createElement('button');b.className='btn';b.textContent='👆 Unlock with fingerprint';b.style.marginTop='8px';b.onclick=fpLogin;$('login').appendChild(b);setTimeout(fpLogin,400)}
+// ---- "Hi Maria" wake word ----
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let rec,wakeOn=false;
+function wakeStart(){if(!SR){alert('Voice wake works in Chrome only');return}wakeOn=true;$('wake').textContent='🎙 Hi Maria: ON';
+ rec=new SR();rec.lang='en-IN';rec.continuous=true;rec.interimResults=true;
+ rec.onresult=e=>{for(let i=e.resultIndex;i<e.results.length;i++){const t=e.results[i][0].transcript.toLowerCase();
+   if(/mar(i|ee|y)a|maaria|ماریہ|ماریا|मारिया/.test(t)&&!von){try{rec.stop()}catch(x){}$('cst').textContent='جی Rashid sahib...';vstart();return}}};
+ rec.onend=()=>{if(wakeOn&&!von)setTimeout(()=>{try{rec.start()}catch(x){}},400)};
+ try{rec.start()}catch(x){}}
+function wakeStop(){wakeOn=false;$('wake').textContent='🎙 Hi Maria: OFF';try{rec&&rec.stop()}catch(x){}}
+$('wake').onclick=()=>wakeOn?wakeStop():wakeStart();
+const _vstop=vstop;vstop=function(){_vstop();if(wakeOn)setTimeout(()=>{try{rec.start()}catch(x){}},800)};
 </script></body></html>
