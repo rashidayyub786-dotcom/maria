@@ -1,0 +1,28 @@
+// Maria cloud adapter: phone talks to Gemini directly using a short-lived token from Apps Script.
+window.MARIA_API = window.MARIA_API || "";
+async function mariaApi(body){const r=await fetch(window.MARIA_API,{method:'POST',body:JSON.stringify(body)});return r.json()}
+class MariaSocket{
+ constructor(pin){this.pin=pin;this.readyState=0;this.binaryType='arraybuffer';setTimeout(()=>this._go(),0)}
+ _text(o){this.onmessage&&this.onmessage({data:JSON.stringify(o)})}
+ async _go(){let r;try{r=await mariaApi({action:'start',pin:this.pin})}catch(e){r={ok:false,msg:'Internet ya server ka masla'}}
+  if(!r.ok){this.readyState=3;this._text({type:'error',msg:r.msg||'Error'});this.onclose&&this.onclose();return}
+  const g=new WebSocket('wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1alpha.GenerativeService.BidiGenerateContentConstrained?access_token='+encodeURIComponent(r.token));
+  this.g=g;
+  g.onopen=()=>g.send(JSON.stringify({setup:r.setup}));
+  g.onmessage=async e=>{const t=typeof e.data==='string'?e.data:await e.data.text();let m;try{m=JSON.parse(t)}catch(x){return}
+   if(m.setupComplete){this.readyState=1;g.send(JSON.stringify({clientContent:{turns:[{role:'user',parts:[{text:r.start}]}],turnComplete:true}}));this.onopen&&this.onopen();return}
+   const sc=m.serverContent;
+   if(sc){if(sc.interrupted)this._text({type:'interrupt'});
+    ((sc.modelTurn&&sc.modelTurn.parts)||[]).forEach(p=>{if(p.inlineData&&p.inlineData.data){const b=atob(p.inlineData.data),u=new Uint8Array(b.length);
+     for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);this.onmessage&&this.onmessage({data:u.buffer})}})}
+   if(m.toolCall){const res=[];for(const fc of (m.toolCall.functionCalls||[])){let o;
+     try{o=(await mariaApi({action:'tool',pin:this.pin,name:fc.name,args:fc.args})).response}catch(x){o={result:'error'}}
+     if(fc.name==='save_report')this._text({type:'saved'});res.push({id:fc.id,name:fc.name,response:o||{result:'ok'}})}
+    if(g.readyState===1)g.send(JSON.stringify({toolResponse:{functionResponses:res}}))}};
+  g.onclose=e=>{const was=this.readyState;this.readyState=3;if(was!==1)this._text({type:'error',msg:(e.reason||'Gemini se rabta nahi hua').slice(0,120)});this.onclose&&this.onclose()};
+  this._timer=setTimeout(()=>this.close(),5*60*1000)}
+ send(buf){if(this.readyState!==1||!this.g||this.g.readyState!==1)return;const u=new Uint8Array(buf);let s='';
+  for(let i=0;i<u.length;i+=0x8000)s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));
+  this.g.send(JSON.stringify({realtimeInput:{audio:{data:btoa(s),mimeType:'audio/pcm;rate=16000'}}}))}
+ close(){clearTimeout(this._timer);try{this.g&&this.g.close()}catch(e){}this.readyState=3}
+}

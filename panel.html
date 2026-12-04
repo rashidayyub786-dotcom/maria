@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070d1c">
+<title>Maria AI — Panel</title>
+<link rel="manifest" href="panel-manifest.json"><link rel="icon" href="maria-icon-192.png"><link rel="apple-touch-icon" href="maria-icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Maria AI">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:"Segoe UI",Tahoma,Arial,sans-serif;color:#eaf2ff;background:#070d1c radial-gradient(ellipse at 50% 0%,#12305a 0%,#070d1c 70%)}
+.wrap{max-width:820px;margin:auto;padding:14px}
+.top{display:flex;align-items:center;gap:10px;direction:ltr;margin-bottom:10px}.top img{width:40px;height:40px;background:#fff;border-radius:10px;padding:2px}
+.top b{font-size:16px}.top span{display:block;font-size:12px;color:#8fa9cc}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.tab{border:1px solid #ffffff22;background:#ffffff0a;color:#cfe0f7;border-radius:20px;padding:8px 14px;font-size:14px;cursor:pointer}
+.tab.on{background:#1e88e5;color:#fff;border-color:#1e88e5}
+.card{background:#ffffff0c;border:1px solid #ffffff1a;border-radius:16px;padding:14px;margin-bottom:12px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.kpi{background:#0b1a33;border-radius:12px;padding:12px;text-align:center}.kpi b{display:block;font-size:24px;color:#ffd54f;direction:ltr}.kpi span{font-size:12px;color:#9fb6d6}
+.bars{display:flex;align-items:flex-end;gap:8px;height:130px;direction:ltr;padding-top:8px}
+.bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:11px;color:#9fb6d6}
+.bar i{display:block;width:100%;background:linear-gradient(#42a5f5,#2e7d32);border-radius:6px 6px 0 0;min-height:2px}
+.rep{border-top:1px solid #ffffff14;padding:8px 0;font-size:14px;line-height:1.8}
+.miss{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ffffff14;padding:8px 0}
+.btn{border:0;border-radius:10px;padding:9px 14px;font-size:14px;color:#fff;cursor:pointer;background:linear-gradient(90deg,#1e88e5,#2e7d32)}
+.btn.wa{background:#25d366;color:#05311a;font-weight:600}.btn.gray{background:#ffffff1c}.btn.sm{padding:6px 10px;font-size:12px}
+input,textarea{width:100%;font-size:15px;padding:8px;border-radius:8px;border:1px solid #ffffff26;background:#0b1a33;color:#fff}
+textarea{min-height:420px;direction:ltr;text-align:left;font-family:Consolas,monospace;font-size:13px;line-height:1.5}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:4px;text-align:left}th{color:#9fb6d6;font-weight:normal}
+td input{padding:6px;font-size:13px}
+.hide{display:none!important}.muted{color:#8fa9cc;font-size:13px;line-height:1.8}
+pre{white-space:pre-wrap;font-family:inherit;font-size:14px;line-height:1.8;background:#0b1a33;border-radius:10px;padding:10px;margin:8px 0}
+
+/* ===== FUTURISTIC THEME ===== */
+body{font-family:Rajdhani,"Segoe UI",sans-serif;font-size:16px;background:#02040d;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 50% -10%,#0a3a6b 0%,#061230 40%,#02040d 75%)}
+body:after{content:"";position:fixed;left:-50%;right:-50%;bottom:-30%;height:70%;z-index:-1;
+ background-image:linear-gradient(rgba(0,229,255,.18) 1px,transparent 1px),linear-gradient(90deg,rgba(0,229,255,.18) 1px,transparent 1px);
+ background-size:60px 60px;transform:perspective(500px) rotateX(70deg);animation:grid 6s linear infinite;mask-image:linear-gradient(transparent,#000 60%)}
+@keyframes grid{to{background-position:0 60px}}
+.top{padding:6px 0}.top img{border-radius:12px;box-shadow:0 0 18px #00e5ff88}.top b{font-family:Orbitron;letter-spacing:2px;font-size:15px;color:#bff6ff;text-shadow:0 0 10px #00e5ff}
+.card{background:linear-gradient(145deg,rgba(14,40,80,.55),rgba(6,14,34,.65));border:1px solid rgba(0,229,255,.28);border-radius:20px;
+ box-shadow:0 0 0 1px rgba(170,120,255,.08) inset,0 10px 40px rgba(0,0,0,.55),0 0 30px rgba(0,229,255,.08);backdrop-filter:blur(12px);
+ transform-style:preserve-3d;transition:transform .25s ease,box-shadow .25s}
+.card:hover{box-shadow:0 0 0 1px rgba(170,120,255,.2) inset,0 14px 50px rgba(0,0,0,.6),0 0 40px rgba(0,229,255,.18)}
+.card b{font-family:Orbitron;font-weight:700;letter-spacing:1px;color:#d8fbff}
+.tab{font-family:Orbitron;font-size:12px;letter-spacing:1px;background:rgba(0,229,255,.06);border-color:rgba(0,229,255,.3);color:#9eefff}
+.tab.on{background:linear-gradient(90deg,#00b8d4,#7c4dff);border-color:transparent;box-shadow:0 0 18px #00e5ff99}
+.btn{font-family:Orbitron;letter-spacing:1px;font-size:12px;background:linear-gradient(90deg,#00b8d4,#7c4dff);box-shadow:0 0 16px rgba(0,229,255,.45)}
+.btn.wa{box-shadow:0 0 16px rgba(37,211,102,.45)}
+.kpi{background:linear-gradient(160deg,rgba(0,229,255,.08),rgba(124,77,255,.08));border:1px solid rgba(0,229,255,.25);box-shadow:inset 0 0 20px rgba(0,229,255,.08)}
+.kpi b{font-family:Orbitron;font-size:30px;color:#00e5ff;text-shadow:0 0 14px #00e5ff}
+.bar i{background:linear-gradient(#00e5ff,#7c4dff);box-shadow:0 0 12px #00e5ff99}
+input,textarea,select{background:rgba(2,10,28,.8)!important;border-color:rgba(0,229,255,.3)!important}
+pre{background:rgba(2,10,28,.75);border:1px solid rgba(0,229,255,.15)}
+.hud{position:relative;width:230px;height:230px;margin:6px auto 0}
+.hud svg{position:absolute;inset:0;width:100%;height:100%}
+.hud .r1{animation:spin 18s linear infinite}.hud .r2{animation:spin 11s linear infinite reverse}.hud .r3{animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hud img{position:absolute;left:40px;top:40px;width:150px;height:150px;border-radius:50%;object-fit:cover}
+.mname{font-family:Orbitron;font-weight:900;font-size:30px;letter-spacing:6px;color:#bff6ff;text-shadow:0 0 18px #00e5ff;margin-top:4px}
+.tagline{font-family:Orbitron;font-size:10px;letter-spacing:4px;color:#7fdcff;opacity:.8}
+.scan{position:absolute;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,#00e5ff,transparent);animation:scan 3.5s ease-in-out infinite;opacity:.6}
+@keyframes scan{0%{top:10%}50%{top:90%}100%{top:10%}}
+.dl{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:6px 0 12px}
+</style></head><body><div class="wrap">
+<div class="top"><img src="maria-icon-192.png" alt=""><div><b>MARIA AI · COMMAND CENTER</b><span>Al-Tarbiyyah School System · التربیہ سکول سسٹم</span></div></div>
+<div class="dl"><button class="btn" id="install">⬇ Download App</button><a class="btn" href="maria-logo.png" download="Maria-AI-Assistant-Logo.png" style="text-decoration:none;display:inline-block">⬇ Maria Logo</a></div>
+
+<div class="card" id="login"><div class="muted">Enter your Owner PIN</div>
+ <input id="pin" type="password" inputmode="numeric" placeholder="PIN" style="margin:8px 0">
+ <button class="btn" id="go">Log in</button> <span id="lmsg" class="muted"></span></div>
+
+<div id="main" class="hide">
+ <div class="tabs"><button class="tab on" data-t="t1">📊 Today</button><button class="tab" data-t="t2">🔔 Reminders</button><button class="tab" data-t="t3">👥 Staff PINs</button><button class="tab" data-t="t5">✅ Tasks</button><button class="tab" data-t="t4">✏️ Questions</button>
+  <button class="tab" id="reload">↻</button></div>
+
+ <div id="t1">
+  <div class="card" style="text-align:center">
+   <div class="hud"><div class="scan"></div>
+    <svg class="r3" viewBox="0 0 230 230" aria-hidden="true"><circle cx="115" cy="115" r="110" fill="none" stroke="#7c4dff" stroke-opacity=".5" stroke-width="1" stroke-dasharray="2 6"/></svg>
+    <svg class="r1" viewBox="0 0 230 230" aria-hidden="true"><circle cx="115" cy="115" r="100" fill="none" stroke="#00e5ff" stroke-width="3" stroke-dasharray="60 25 10 25" stroke-linecap="round"/></svg>
+    <svg class="r2" viewBox="0 0 230 230" aria-hidden="true"><circle cx="115" cy="115" r="88" fill="none" stroke="#b388ff" stroke-width="2" stroke-dasharray="4 10"/></svg>
+    <img src="avatar.jpg" alt="Maria" id="orb" style="box-shadow:0 0 40px rgba(0,229,255,.5);transition:transform .2s,box-shadow .2s"></div>
+   <div class="mname">MARIA</div><div class="tagline">AI ASSISTANT · ONLINE</div><div class="muted" id="cst">How would you like today's report?</div>
+   <div style="display:flex;gap:10px;justify-content:center;margin-top:10px;flex-wrap:wrap">
+    <button class="btn" id="vbtn" style="font-size:16px;padding:12px 18px">🗣️ Voice report</button>
+    <button class="btn" id="wbtn" style="font-size:16px;padding:12px 18px;background:linear-gradient(90deg,#8e24aa,#1e88e5)">📄 Written report</button>
+   </div>
+   <div id="wrep" class="hide" style="text-align:left;margin-top:12px"><pre id="wtext" dir="auto"></pre>
+    <button class="btn wa sm" id="wsend">📲 WhatsApp</button> <button class="btn gray sm" id="wcopy">📋 Copy</button> <button class="btn gray sm" id="wprint">🖨️ Print</button></div>
+  </div>
+  <div class="card"><div class="kpis"><div class="kpi"><b id="k1">0</b><span>Reports today</span></div><div class="kpi"><b id="k2">0</b><span>Fee today (Rs)</span></div><div class="kpi"><b id="k3">0</b><span>Pending</span></div></div></div>
+  <div class="card"><b>📱 WhatsApp summary</b><pre id="sum" dir="auto"></pre><button class="btn wa" id="sendsum">📲 Send to my WhatsApp</button></div>
+  <div class="card"><b>📈 Fee — last 7 days</b><div class="bars" id="bars"></div></div>
+  <div class="card"><b>📝 Today's reports</b><div id="reps"></div></div>
+ </div>
+
+ <div id="t2" class="hide"><div class="card"><b>🔔 Not reported yet</b>
+  <div class="muted">Each button opens a ready reminder message in WhatsApp. Add phone numbers in the "Staff PINs" tab.</div><div id="miss"></div></div></div>
+
+ <div id="t3" class="hide"><div class="card"><b>👥 Personal PIN for each staff member</b>
+  <div class="muted">With this PIN Maria recognises the caller and does not ask their name. The old shared staff PIN still works. ✔ = must report daily. Press 📲 PIN to send a staff member their PIN on WhatsApp (save first).</div>
+  <table><thead><tr><th>Name</th><th>Role</th><th>Campus</th><th>WhatsApp</th><th>PIN</th><th>✔</th><th></th></tr></thead><tbody id="st"></tbody></table>
+  <div style="margin-top:8px"><button class="btn gray sm" id="add">+ Add</button> <button class="btn" id="savest">Save</button> <span id="stmsg" class="muted"></span></div></div></div>
+
+ <div id="t5" class="hide"><div class="card"><b>✅ Tasks & reminders</b>
+  <div class="muted">Tasks from staff meetings are added here automatically. In the voice report you can also say "X ko yaad dilana ki ...". In that person's next call Maria passes on the reminder or asks whether the task is done, and the answer shows here.</div>
+  <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0"><select id="tn" style="flex:1;min-width:110px;font-size:15px;padding:8px;border-radius:8px;background:#0b1a33;color:#fff;border:1px solid #ffffff26"></select>
+   <input id="tt" placeholder="Task or reminder" style="flex:3;min-width:180px"><select id="tk" style="font-size:15px;padding:8px;border-radius:8px;background:#0b1a33;color:#fff;border:1px solid #ffffff26"><option value="task">Task</option><option value="reminder">Reminder</option></select>
+   <button class="btn" id="tadd">+ Add</button></div><div id="tl"></div></div></div>
+
+ <div id="t4" class="hide"><div class="card"><b>✏️ Maria's questions & instructions</b>
+  <div class="muted">Edit Maria's instructions here (the QUESTIONS part). Saving keeps a backup of the old version; changes apply from the next call.</div>
+  <textarea id="pr"></textarea><div style="margin-top:8px"><button class="btn" id="savepr">Save</button> <span id="prmsg" class="muted"></span></div></div></div>
+</div>
+</div>
+<script src="config.js"></script><script src="maria-cloud.js"></script>
+<script>
+const $=id=>document.getElementById(id);let PIN="",D=null;
+const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function api(a,b={}){return mariaApi({...b,action:a,pin:PIN})}
+const APP=location.href.replace(/panel\.html.*$/,'').replace(/[?#].*$/,'');
+$('go').onclick=async()=>{PIN=$('pin').value.trim();const r=await api('data');if(!r.ok){$('lmsg').textContent=r.msg;return}
+ $('login').classList.add('hide');$('main').classList.remove('hide');show(r)};
+$('reload').onclick=async()=>show(await api('data'));
+document.querySelectorAll('.tab[data-t]').forEach(b=>b.onclick=async()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ ['t1','t2','t3','t4','t5'].forEach(t=>$(t).classList.toggle('hide',t!==b.dataset.t));
+ if(b.dataset.t==='t5')loadTasks();if(b.dataset.t==='t4'&&!$('pr').value){const r=await api('get_prompt');$('pr').value=r.text||''}});
+function show(r){D=r;$('k1').textContent=r.today.length;$('k2').textContent=r.fee_today.toLocaleString();$('k3').textContent=r.missing.length;$('sum').textContent=r.summary;
+ const mx=Math.max(1,...r.week.map(w=>w.fee));$('bars').innerHTML=r.week.map(w=>`<div class="bar"><span>${w.fee?w.fee.toLocaleString():''}</span><i style="height:${Math.round(w.fee/mx*95)}%"></i>${w.date}</div>`).join('');
+ $('reps').innerHTML=r.today.length?r.today.map(x=>`<div class="rep"><b>${esc(x.naam)}</b> (${esc(x.campus)}) ${x.mood?'· '+esc(x.mood):''}<br>${esc(x.summary)}</div>`).join(''):'<div class="muted">No reports yet</div>';
+ $('miss').innerHTML=r.missing.length?'':'<div class="muted">✅ Everyone has reported</div>';
+ r.missing.forEach(s=>{const d=document.createElement('div');d.className='miss';d.innerHTML=`<span><b></b> <span class="muted"></span></span>`;
+  d.querySelector('b').textContent=s.naam;d.querySelector('.muted').textContent=s.campus||'';
+  const b=document.createElement('button');b.className='btn wa sm';b.textContent='📲 Remind';
+  b.onclick=()=>{const msg=`السلام علیکم ${s.naam}، آج کی رپورٹ ابھی Maria کو نہیں دی گئی۔ براہِ کرم ابھی کال کر کے رپورٹ دے دیں: ${APP}`;
+   location.href=`https://wa.me/${s.phone?s.phone.replace(/^0/,'92'):''}?text=`+encodeURIComponent(msg)};d.appendChild(b);$('miss').appendChild(d)});
+ $('st').innerHTML='';(r.staff.length?r.staff:[]).forEach(addRow)}
+function addRow(s={}){const tr=document.createElement('tr');tr.innerHTML=`<td><input data-k="naam"></td><td><input data-k="ohda"></td><td><input data-k="campus"></td><td><input data-k="phone" inputmode="tel" placeholder="03xx"></td><td><input data-k="pin" inputmode="numeric" style="width:70px"></td><td><input type="checkbox" data-k="expected" style="width:auto"></td><td style="white-space:nowrap"><button class="btn wa sm" data-send>📲 PIN</button> <button class="btn gray sm" data-del>✕</button></td>`;
+ tr.querySelectorAll('input').forEach(i=>{if(i.type==='checkbox')i.checked=s.expected!==false;else i.value=s[i.dataset.k]||''});
+ tr.querySelector('[data-del]').onclick=()=>tr.remove();
+ tr.querySelector('[data-send]').onclick=()=>{const g=k=>tr.querySelector(`[data-k="${k}"]`).value.trim();const ph=g('phone').replace(/\D/g,'').replace(/^0/,'92');
+  if(!g('pin')){alert('Enter a PIN first');return}
+  const msg=`السلام علیکم ${g('naam')}،\nآپ کی Maria (ATSS روزانہ رپورٹ) کی ذاتی PIN: *${g('pin')}*\n\n🔗 لنک: ${APP}\n\n*طریقہ:* لنک کھولیں ← PIN لکھیں ← 📞 دبائیں ← Maria کو اردو میں آج کی رپورٹ دیں۔\n🎧 earphones سے آواز بہتر آتی ہے۔\nیہ PIN کسی کو نہ بتائیں۔`;
+  location.href=`https://wa.me/${ph}?text=`+encodeURIComponent(msg)};$('st').appendChild(tr)}
+$('add').onclick=()=>addRow({pin:String(1000+Math.floor(Math.random()*9000))});
+$('savest').onclick=async()=>{const staff=[...$('st').children].map(tr=>{const o={};tr.querySelectorAll('input').forEach(i=>o[i.dataset.k]=i.type==='checkbox'?i.checked:i.value.trim());return o});
+ const r=await api('save_staff',{staff});$('stmsg').textContent=r.ok?'✅ Saved':r.msg;if(r.ok)show(await api('data'))};
+$('savepr').onclick=async()=>{const r=await api('save_prompt',{text:$('pr').value});$('prmsg').textContent=r.ok?'✅ Saved — applies from the next call':r.msg};
+$('sendsum').onclick=()=>location.href='https://wa.me/?text='+encodeURIComponent(D.summary);
+
+// ---- written report ----
+$('wbtn').onclick=async()=>{$('wrep').classList.remove('hide');$('wtext').textContent='⏳ Maria is writing the report...';const r=await api('written');$('wtext').textContent=r.text||r.msg};
+$('wsend').onclick=()=>location.href='https://wa.me/?text='+encodeURIComponent($('wtext').textContent);
+$('wcopy').onclick=()=>{navigator.clipboard.writeText($('wtext').textContent);$('wcopy').textContent='✅'};
+$('wprint').onclick=()=>{const w=window.open('');w.document.write('<html dir="rtl"><body style="font-family:Tahoma;white-space:pre-wrap;line-height:1.9;padding:20px"><h2>ATSS Daily Report</h2>'+esc($('wtext').textContent)+'</body></html>');w.document.close();w.print()};
+// ---- voice report (owner call) ----
+let vws,vctx,vstream,vnext=0,vplay=[],von=false,van;
+$('vbtn').onclick=()=>von?vstop():vstart();
+async function vstart(){try{vstream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})}catch(e){$('cst').textContent='Please allow the microphone';return}
+ vctx=new AudioContext();const code=`class P extends AudioWorkletProcessor{process(i){const c=i[0][0];if(c)this.port.postMessage(c.slice(0));return true}}registerProcessor('p',P)`;
+ await vctx.audioWorklet.addModule(URL.createObjectURL(new Blob([code],{type:'application/javascript'})));
+ const src=vctx.createMediaStreamSource(vstream),node=new AudioWorkletNode(vctx,'p');van=vctx.createAnalyser();van.fftSize=256;
+ const g=vctx.createGain();g.connect(van);g.connect(vctx.destination);vctx._g=g;
+ const ratio=vctx.sampleRate/16000;let buf=[];
+ node.port.onmessage=e=>{const d=e.data;for(let i=0;i<d.length/ratio;i++)buf.push(d[Math.floor(i*ratio)]);
+  if(buf.length>=1600&&vws&&vws.readyState===1){const o=new Int16Array(buf.length);for(let i=0;i<buf.length;i++)o[i]=Math.max(-1,Math.min(1,buf[i]))*32767;vws.send(o.buffer);buf=[]}};
+ src.connect(node);$('cst').textContent='Connecting...';
+ vws=new MariaSocket(PIN);vws.binaryType='arraybuffer';
+ vws.onopen=()=>{von=true;$('vbtn').textContent='⏹ End call';$('cst').textContent='Maria is reading the report...';pulse()};
+ vws.onmessage=e=>{if(typeof e.data==='string'){const m=JSON.parse(e.data);if(m.type==='interrupt'){vplay.forEach(s=>{try{s.stop()}catch(x){}});vplay=[];vnext=0}if(m.type==='error')$('cst').textContent='Problem: '+m.msg;return}
+  const i16=new Int16Array(e.data),b=vctx.createBuffer(1,i16.length,24000),ch=b.getChannelData(0);for(let i=0;i<i16.length;i++)ch[i]=i16[i]/32768;
+  const s=vctx.createBufferSource();s.buffer=b;s.connect(vctx._g);vnext=Math.max(vnext,vctx.currentTime);s.start(vnext);vnext+=b.duration;vplay.push(s);s.onended=()=>{vplay=vplay.filter(x=>x!==s)}};
+ vws.onclose=()=>{if(von)vstop()}}
+function pulse(){if(!von){$('orb').style.transform='';$('orb').style.boxShadow='';return}const d=new Uint8Array(van.fftSize);van.getByteTimeDomainData(d);let s=0;for(const v of d){const x=(v-128)/128;s+=x*x}
+ const l=Math.min(1,Math.sqrt(s/d.length)*5);$('orb').style.transform=`scale(${1+l*0.08})`;$('orb').style.boxShadow=`0 0 ${40+l*60}px rgba(77,208,225,${.45+l*.4})`;requestAnimationFrame(pulse)}
+function vstop(){von=false;$('vbtn').textContent='🗣️ Voice report';$('cst').textContent='Call ended';try{vws.close()}catch(e){};try{vstream.getTracks().forEach(t=>t.stop())}catch(e){};try{vctx.close()}catch(e){}}
+
+// ---- tasks ----
+const TS={pending:['⏳ Pending','#ffd54f'],done:['✅ Done','#81c784'],not_done:['❌ Not done','#ef9a9a'],delivered:['📨 Delivered','#90caf9']};
+async function loadTasks(){const r=await api('tasks');$('tn').innerHTML=r.staff.map(n=>`<option>${esc(n)}</option>`).join('');
+ $('tl').innerHTML=r.tasks.length?'':'<div class="muted">No tasks yet</div>';
+ r.tasks.forEach(t=>{const d=document.createElement('div');d.className='rep';const s=TS[t.status]||[t.status,'#ccc'];
+  d.innerHTML=`<b>${esc(t.naam)}</b> · <span style="color:${s[1]}">${s[0]}</span> <span class="muted">· ${t.kind==='task'?'Task':'Reminder'} · ${esc(t.created)}${t.due?' · due '+esc(t.due):''}</span><div dir="auto">${esc(t.text)}</div>${t.jawab?`<div class="muted" dir="auto">↳ ${esc(t.jawab)}</div>`:''}
+  <div style="margin-top:4px"><button class="btn sm" data-s="done">Done</button> <button class="btn gray sm" data-s="pending">Reopen</button> <button class="btn gray sm" data-x>✕</button></div>`;
+  d.querySelectorAll('[data-s]').forEach(b=>b.onclick=async()=>{await api('task_set',{id:t.id,status:b.dataset.s});loadTasks()});
+  d.querySelector('[data-x]').onclick=async()=>{if(confirm('Delete this task?')){await api('task_del',{id:t.id});loadTasks()}};
+  $('tl').appendChild(d)})}
+$('tadd').onclick=async()=>{const r=await api('task_add',{naam:$('tn').value,text:$('tt').value.trim(),kind:$('tk').value});if(!r.ok){alert(r.msg);return}$('tt').value='';loadTasks()};
+
+// ---- install app + 3D tilt ----
+let dp;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e});
+$('install').onclick=async()=>{if(dp){dp.prompt();await dp.userChoice;dp=null}else{alert('Android (Chrome): menu ⋮ → "Install app" / "Add to Home screen".\niPhone (Safari): Share ⬆ → "Add to Home Screen".')}};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.card');document.querySelectorAll('.card').forEach(x=>{if(x!==c)x.style.transform=''});
+ if(!c||matchMedia('(hover:none)').matches)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+ c.style.transform=`perspective(900px) rotateY(${x*6}deg) rotateX(${-y*6}deg) translateZ(4px)`});
+</script></body></html>
