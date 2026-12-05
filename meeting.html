@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1c1c1e">
+<title>Maria AI — ٹیم میٹنگ</title>
+<link rel="manifest" href="panel-manifest.json"><link rel="icon" href="maria-icon-192.png">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1c1c1e;color:#f2f2f7;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.app{max-width:560px;margin:auto;min-height:100%;display:flex;flex-direction:column;padding:10px 10px calc(10px + env(safe-area-inset-bottom))}
+.bar{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.pill{background:#2c2c2e;border-radius:20px;padding:8px 14px;font-size:14px;display:flex;align-items:center;gap:6px}
+.ic{width:38px;height:38px;border-radius:50%;background:#2c2c2e;border:0;color:#fff;font-size:16px;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.sp{flex:1}
+.timer{font-size:13px;color:#aeaeb2;direction:ltr}
+.me{position:relative;border-radius:16px;overflow:hidden;background:#0b1a33 url(logo.png) center/90px no-repeat;height:30vh;min-height:170px;border:2px solid transparent;transition:border-color .15s}
+.me video{width:100%;height:100%;object-fit:cover;transform:scaleX(-1);display:block}
+.lbl{position:absolute;bottom:8px;right:10px;background:#0009;border-radius:8px;padding:2px 8px;font-size:12px}
+.me.talk,.tile.talk{border-color:#8ab4f8}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.tile{position:relative;background:#2c2c2e;border-radius:14px;height:118px;border:2px solid transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;transition:border-color .15s}
+.tile .orb{width:58px;height:58px;border-radius:50%;background:#f4ead9;display:flex;align-items:center;justify-content:center;font-size:28px;transition:box-shadow .1s,transform .1s}
+.tile .nm{position:absolute;bottom:7px;right:10px;font-size:13px;font-weight:600}
+.tile .en{position:absolute;bottom:8px;left:10px;font-size:10px;color:#8e8e93;direction:ltr}
+.tile.soon{opacity:.55}.tile.soon:after{content:"جلد";position:absolute;top:7px;left:8px;font-size:10px;background:#48484a;border-radius:6px;padding:1px 6px}
+.tile.on .orb{box-shadow:0 0 0 3px #f28b82}
+.tile.on:before{content:"🎙";position:absolute;top:6px;right:8px;font-size:13px}
+.cap{background:#000;border-radius:12px;padding:9px 12px;margin-top:8px;min-height:58px}
+.cap small{display:block;color:#aeaeb2;font-size:11px;margin-bottom:2px}
+.cap div{font-size:15px;line-height:1.6}
+.ctl{display:flex;gap:8px;margin-top:10px;direction:ltr}
+.ctl button{flex:1;height:48px;border:0;border-radius:24px;background:#3a3a3c;color:#fff;font-size:18px}
+.ctl button.off{background:#f2f2f7;color:#1c1c1e}
+.ctl .end{flex:1.6;background:#ea4335}
+.start{width:100%;margin-top:10px;height:52px;border:0;border-radius:26px;background:#1a73e8;color:#fff;font-size:17px;font-weight:600}
+.login{background:#2c2c2e;border-radius:16px;padding:16px;margin-top:20px}
+.login input{width:100%;font-size:17px;padding:10px;border-radius:10px;border:1px solid #48484a;background:#1c1c1e;color:#fff;margin:10px 0;direction:ltr;text-align:center}
+.hide{display:none!important}
+.left{text-align:center;margin-top:30vh;color:#aeaeb2}
+</style></head><body><div class="app">
+
+<div class="bar"><a class="ic" href="panel.html" title="Panel">→</a><div class="pill">🗓️ ٹیم اپڈیٹ میٹنگ</div><div class="sp"></div><span class="timer" id="tm"></span>
+ <button class="ic" id="spk" title="Speaker">🔊</button></div>
+
+<div class="login hide" id="login"><div>اپنی Owner PIN لکھیں</div>
+ <input id="pin" type="password" inputmode="numeric" placeholder="PIN"><button class="start" id="go">میٹنگ کھولیں</button><div id="lmsg" style="color:#f28b82;margin-top:8px"></div></div>
+
+<div id="room">
+ <div class="me" id="me"><video id="cam" autoplay playsinline muted class="hide"></video><span class="lbl">آپ</span></div>
+ <div class="grid" id="grid"></div>
+ <div class="cap"><small id="who">Maria AI</small><div id="txt">"میٹنگ شروع کریں" دبائیں — ایجنٹ ایک ایک کر کے رپورٹ دیں گے۔ کسی بھی ایجنٹ پر ٹیپ کر کے براہِ راست بات کریں۔</div></div>
+ <button class="start" id="startb">▶ میٹنگ شروع کریں</button>
+ <div class="ctl hide" id="ctl">
+  <button id="bcam" title="Camera">📷</button><button id="bmic" title="Mic">🎙️</button><button id="bnext" title="Next agent">⏭</button><button class="end" id="bend" title="End">📞</button></div>
+</div>
+<div class="left hide" id="left"><div style="font-size:20px;color:#fff">آپ میٹنگ سے نکل گئے</div><div>ٹیم اپڈیٹ میٹنگ</div><button class="start" style="max-width:260px" onclick="location.reload()">دوبارہ شامل ہوں</button></div>
+</div>
+
+<script src="config.js"></script><script src="maria-cloud.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+// ===== Agents (one by one, more will be switched on later) =====
+const AGENTS=[
+ {id:'report',ur:'رپورٹ ایجنٹ',en:'Report Agent',ic:'📝',ready:true,
+  focus:'تم "رپورٹ ایجنٹ" ہو۔ صرف آج کی اسٹاف رپورٹس کا مختصر خلاصہ دو: کس کیمپس سے کیا رپورٹ آئی، اہم مسائل اور شکایات، اور کس نے ابھی رپورٹ نہیں دی۔ فیس کی تفصیل مت بتاؤ، وہ فیس ایجنٹ بتائے گی۔'},
+ {id:'fee',ur:'فیس ایجنٹ',en:'Fee Agent',ic:'💰',ready:true,
+  focus:'تم "فیس ایجنٹ" ہو۔ صرف فیس کی بات کرو: آج کتنی فیس وصول ہوئی، کس کیمپس سے، فیس ریکوری اور والدین کو یاد دہانی کی صورتحال۔ جو ڈیٹا تمہارے پاس نہیں، وہ خود سے مت بناؤ، صاف بتاؤ کہ یہ معلومات ابھی موجود نہیں۔'},
+ {id:'admission',ur:'داخلہ ایجنٹ',en:'Admission Agent',ic:'🎒',ready:false},
+ {id:'youtube',ur:'یوٹیوب ایجنٹ',en:'YouTube Agent',ic:'▶️',ready:false},
+ {id:'editor',ur:'ایڈیٹر ایجنٹ',en:'Editor Agent',ic:'🎬',ready:false},
+ {id:'parents',ur:'والدین ایجنٹ',en:'Parents Agent',ic:'👨‍👩‍👧',ready:false}];
+const RULES='\n\nمیٹنگ کے اصول: یہ ٹیم اپڈیٹ میٹنگ ہے، مالک راشد صاحب ہیں۔ اپنی بات 4-5 مختصر جملوں میں اردو میں کہو، پہلے اپنا نام بتاؤ (مثلاً "جی سر، فیس ایجنٹ...")۔ پھر پوچھو "سر کوئی حکم؟"۔ اگر وہ کوئی کام یا یاد دہانی دیں تو اسے task/reminder کے طور پر محفوظ کرو اور تصدیق کرو۔ اپنے شعبے سے باہر کی بات مختصر رکھو۔';
+
+let PIN=sessionStorage.getItem('maria_pin')||'';
+AGENTS.forEach((a,i)=>{const t=document.createElement('div');t.className='tile'+(a.ready?'':' soon');t.id='a_'+a.id;
+ t.innerHTML=`<div class="orb">${a.ic}</div><span class="nm">${a.ur}</span><span class="en">${a.en}</span>`;t.onclick=()=>pick(i);$('grid').appendChild(t)});
+if(!PIN){$('login').classList.remove('hide');$('room').classList.add('hide')}
+$('go').onclick=async()=>{const p=$('pin').value.trim();const r=await mariaApi({action:'data',pin:p}).catch(()=>({ok:false,msg:'انٹرنیٹ کا مسئلہ'}));
+ if(!r.ok){$('lmsg').textContent=r.msg||'غلط PIN';return}PIN=p;sessionStorage.setItem('maria_pin',p);$('login').classList.add('hide');$('room').classList.remove('hide')};
+
+// ===== audio =====
+let ctx,stream,node,outG,anOut,anIn,ws,cur=-1,on=false,muted=false,spk=true,nextT=0,play=[],t0=0,tmI;
+function say(who,txt){$('who').textContent=who;$('txt').textContent=txt}
+async function audioUp(){if(ctx)return true;
+ try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})}catch(e){say('Maria AI','براہِ کرم مائیک کی اجازت دیں');return false}
+ ctx=new AudioContext();const code=`class P extends AudioWorkletProcessor{process(i){const c=i[0][0];if(c)this.port.postMessage(c.slice(0));return true}}registerProcessor('p',P)`;
+ await ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([code],{type:'application/javascript'})));
+ const src=ctx.createMediaStreamSource(stream);node=new AudioWorkletNode(ctx,'p');anIn=ctx.createAnalyser();anIn.fftSize=256;src.connect(anIn);
+ outG=ctx.createGain();anOut=ctx.createAnalyser();anOut.fftSize=256;outG.connect(anOut);anOut.connect(ctx.destination);
+ const ratio=ctx.sampleRate/16000;let buf=[];
+ node.port.onmessage=e=>{if(muted)return;const d=e.data;for(let i=0;i<d.length/ratio;i++)buf.push(d[Math.floor(i*ratio)]);
+  if(buf.length>=1600&&ws&&ws.readyState===1){const o=new Int16Array(buf.length);for(let i=0;i<buf.length;i++)o[i]=Math.max(-1,Math.min(1,buf[i]))*32767;ws.send(o.buffer);buf=[]}};
+ src.connect(node);loop();return true}
+function lvl(an){const d=new Uint8Array(an.fftSize);an.getByteTimeDomainData(d);let s=0;for(const v of d){const x=(v-128)/128;s+=x*x}return Math.min(1,Math.sqrt(s/d.length)*5)}
+function loop(){if(!ctx)return;const o=lvl(anOut),m=muted?0:lvl(anIn);
+ document.querySelectorAll('.tile').forEach((t,i)=>{const sp=i===cur&&o>.04;t.classList.toggle('talk',sp);const b=t.querySelector('.orb');
+  b.style.transform=sp?`scale(${1+o*.15})`:'';b.style.boxShadow=sp?`0 0 0 3px #f28b82,0 0 ${10+o*30}px #f28b82`:''});
+ $('me').classList.toggle('talk',m>.08);requestAnimationFrame(loop)}
+function flush(){play.forEach(s=>{try{s.stop()}catch(x){}});play=[];nextT=0}
+
+// ===== agent session =====
+function closeWs(){if(ws){ws.onclose=null;try{ws.close()}catch(e){}ws=null}flush()}
+async function pick(i){const a=AGENTS[i];
+ if(!a.ready){say(a.ur,'یہ ایجنٹ اگلے مرحلے میں بنے گا، ان شاء اللہ۔');return}
+ if(!on){await begin(false);if(!on)return}
+ closeWs();cur=i;document.querySelectorAll('.tile').forEach((t,k)=>t.classList.toggle('on',k===i));
+ say(a.ur,'جڑ رہی ہے...');
+ ws=new MariaSocket(PIN,{},{start:s=>s+'\n\n'+a.focus+RULES});ws.binaryType='arraybuffer';
+ ws.onopen=()=>say(a.ur,'🎙 بات جاری ہے — آپ بیچ میں بول کر حکم دے سکتے ہیں');
+ ws.onmessage=e=>{if(typeof e.data==='string'){const m=JSON.parse(e.data);
+   if(m.type==='interrupt')flush();
+   if(m.type==='turn')say(a.ur,'✔ سن رہی ہوں… حکم دیں، یا ⏭ دبا کر اگلے ایجنٹ پر جائیں');
+   if(m.type==='saved')say(a.ur,'✅ محفوظ ہو گیا');
+   if(m.type==='error')say(a.ur,'مسئلہ: '+m.msg);return}
+  const i16=new Int16Array(e.data),b=ctx.createBuffer(1,i16.length,24000),ch=b.getChannelData(0);for(let k=0;k<i16.length;k++)ch[k]=i16[k]/32768;
+  const s=ctx.createBufferSource();s.buffer=b;s.connect(outG);nextT=Math.max(nextT,ctx.currentTime);s.start(nextT);nextT+=b.duration;play.push(s);s.onended=()=>{play=play.filter(x=>x!==s)}};
+ ws.onclose=()=>{if(on&&cur===i)say(a.ur,'کال ختم ہوئی — دوبارہ ٹیپ کریں یا ⏭ دبائیں')}}
+async function begin(first=true){if(!(await audioUp()))return;if(ctx.state==='suspended')await ctx.resume();
+ on=true;$('startb').classList.add('hide');$('ctl').classList.remove('hide');t0=Date.now();clearInterval(tmI);
+ tmI=setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$('tm').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},1000);
+ if(first)pick(0)}
+function nextAgent(){for(let k=cur+1;k<AGENTS.length;k++)if(AGENTS[k].ready){pick(k);return}
+ closeWs();cur=-1;document.querySelectorAll('.tile').forEach(t=>t.classList.remove('on'));say('Maria AI','✅ سب ایجنٹس کی رپورٹ مکمل۔ کسی ایجنٹ پر ٹیپ کر کے دوبارہ بات کریں یا 📞 سے میٹنگ ختم کریں۔')}
+function endAll(){on=false;closeWs();clearInterval(tmI);try{stream.getTracks().forEach(t=>t.stop())}catch(e){}try{camS&&camS.getTracks().forEach(t=>t.stop())}catch(e){}
+ try{ctx.close()}catch(e){}ctx=null;$('room').classList.add('hide');$('left').classList.remove('hide')}
+
+// ===== controls =====
+let camS=null;
+$('startb').onclick=()=>begin(true);
+$('bnext').onclick=nextAgent;
+$('bend').onclick=endAll;
+$('bmic').onclick=()=>{muted=!muted;$('bmic').classList.toggle('off',muted);$('bmic').textContent=muted?'🔇':'🎙️'};
+$('spk').onclick=()=>{spk=!spk;if(outG)outG.gain.value=spk?1:0;$('spk').textContent=spk?'🔊':'🔈'};
+$('bcam').onclick=async()=>{if(camS){camS.getTracks().forEach(t=>t.stop());camS=null;$('cam').classList.add('hide');$('bcam').classList.remove('off');return}
+ try{camS=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user'}});$('cam').srcObject=camS;$('cam').classList.remove('hide');$('bcam').classList.add('off')}catch(e){say('Maria AI','کیمرہ کی اجازت نہیں ملی')}};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>

@@ -2,7 +2,7 @@
 window.MARIA_API = window.MARIA_API || "";
 async function mariaApi(body){const r=await fetch(window.MARIA_API,{method:'POST',body:JSON.stringify(body)});return r.json()}
 class MariaSocket{
- constructor(pin,extra){this.pin=pin;this.extra=extra||{};this.readyState=0;this.binaryType='arraybuffer';setTimeout(()=>this._go(),0)}
+ constructor(pin,extra,opts){this.pin=pin;this.extra=extra||{};this.opts=opts||{};this.readyState=0;this.binaryType='arraybuffer';setTimeout(()=>this._go(),0)}
  _text(o){this.onmessage&&this.onmessage({data:JSON.stringify(o)})}
  async _go(){let r;try{r=await mariaApi({...this.extra,action:'start',pin:this.pin})}catch(e){r={ok:false,msg:'Internet ya server ka masla'}}
   if(!r.ok){this.readyState=3;this._text({type:'error',msg:r.msg||'Error'});this.onclose&&this.onclose();return}
@@ -10,9 +10,9 @@ class MariaSocket{
   this.g=g;
   g.onopen=()=>g.send(JSON.stringify({setup:r.setup}));this.role=r.role;
   g.onmessage=async e=>{const t=typeof e.data==='string'?e.data:await e.data.text();let m;try{m=JSON.parse(t)}catch(x){return}
-   if(m.setupComplete){this.readyState=1;g.send(JSON.stringify({clientContent:{turns:[{role:'user',parts:[{text:r.start}]}],turnComplete:true}}));this.onopen&&this.onopen();return}
+   if(m.setupComplete){this.readyState=1;g.send(JSON.stringify({clientContent:{turns:[{role:'user',parts:[{text:this.opts.start?this.opts.start(r.start):r.start}]}],turnComplete:true}}));this.onopen&&this.onopen();return}
    const sc=m.serverContent;
-   if(sc){if(sc.interrupted)this._text({type:'interrupt'});
+   if(sc){if(sc.interrupted)this._text({type:'interrupt'});if(sc.turnComplete)this._text({type:'turn'});
     ((sc.modelTurn&&sc.modelTurn.parts)||[]).forEach(p=>{if(p.inlineData&&p.inlineData.data){const b=atob(p.inlineData.data),u=new Uint8Array(b.length);
      for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);this.onmessage&&this.onmessage({data:u.buffer})}})}
    if(m.toolCall){const res=[];for(const fc of (m.toolCall.functionCalls||[])){let o;
