@@ -1,6 +1,8 @@
 // Maria cloud adapter: phone talks to Gemini directly using a short-lived token from Apps Script.
 window.MARIA_API = window.MARIA_API || "";
 async function mariaApi(body){const r=await fetch(window.MARIA_API,{method:'POST',body:JSON.stringify(body)});return r.json()}
+async function agentsApi(body){const u=window.AGENTS_API||localStorage.getItem('agents_api');if(!u)return{ok:false,msg:'NO_API'};
+ try{const r=await fetch(u,{method:'POST',body:JSON.stringify(body)});return await r.json()}catch(e){return{ok:false,msg:'Internet ya server ka masla'}}}
 class MariaSocket{
  constructor(pin,extra,opts){this.pin=pin;this.extra=extra||{};this.opts=opts||{};this.readyState=0;this.binaryType='arraybuffer';setTimeout(()=>this._go(),0)}
  _text(o){this.onmessage&&this.onmessage({data:JSON.stringify(o)})}
@@ -25,5 +27,6 @@ class MariaSocket{
  send(buf){if(this.readyState!==1||!this.g||this.g.readyState!==1)return;const u=new Uint8Array(buf);let s='';
   for(let i=0;i<u.length;i+=0x8000)s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));
   this.g.send(JSON.stringify({realtimeInput:{audio:{data:btoa(s),mimeType:'audio/pcm;rate=16000'}}}))}
+ sendText(t){if(this.readyState===1&&this.g&&this.g.readyState===1)this.g.send(JSON.stringify({clientContent:{turns:[{role:'user',parts:[{text:t}]}],turnComplete:true}}))}
  close(){clearTimeout(this._timer);try{this.g&&this.g.close()}catch(e){}this.readyState=3}
 }

@@ -36,6 +36,10 @@ html,body{margin:0;height:100%;background:#1c1c1e;color:#f2f2f7;font-family:"Seg
 .login{background:#2c2c2e;border-radius:16px;padding:16px;margin-top:20px}
 .login input{width:100%;font-size:17px;padding:10px;border-radius:10px;border:1px solid #48484a;background:#1c1c1e;color:#fff;margin:10px 0;direction:ltr;text-align:center}
 .hide{display:none!important}
+.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.acts button{border:0;border-radius:16px;background:#3a3a3c;color:#fff;padding:8px 12px;font-size:14px}
+.list .it{background:#2c2c2e;border-radius:12px;padding:10px;margin-top:8px;font-size:14px;line-height:1.7}
+.list .it b{direction:ltr;display:block;text-align:left}.list pre{white-space:pre-wrap;direction:ltr;text-align:left;font-family:inherit;background:#1c1c1e;border-radius:8px;padding:8px;margin:6px 0}
+.list .st{font-size:11px;border-radius:6px;padding:1px 6px;background:#48484a}.list button{border:0;border-radius:12px;background:#48484a;color:#fff;padding:5px 10px;font-size:12px;margin-left:4px}
 .left{text-align:center;margin-top:30vh;color:#aeaeb2}
 </style></head><body><div class="app">
 
@@ -49,6 +53,7 @@ html,body{margin:0;height:100%;background:#1c1c1e;color:#f2f2f7;font-family:"Seg
  <div class="me" id="me"><video id="cam" autoplay playsinline muted class="hide"></video><span class="lbl">آپ</span></div>
  <div class="grid" id="grid"></div>
  <div class="cap"><small id="who">Maria AI</small><div id="txt">"میٹنگ شروع کریں" دبائیں — ایجنٹ ایک ایک کر کے رپورٹ دیں گے۔ کسی بھی ایجنٹ پر ٹیپ کر کے براہِ راست بات کریں۔</div></div>
+ <div class="acts" id="acts"></div><div class="list" id="list"></div>
  <button class="start" id="startb">▶ میٹنگ شروع کریں</button>
  <div class="ctl hide" id="ctl">
   <button id="bcam" title="Camera">📷</button><button id="bmic" title="Mic">🎙️</button><button id="bnext" title="Next agent">⏭</button><button class="end" id="bend" title="End">📞</button></div>
@@ -66,7 +71,10 @@ const AGENTS=[
  {id:'fee',ur:'فیس ایجنٹ',en:'Fee Agent',ic:'💰',ready:true,
   focus:'تم "فیس ایجنٹ" ہو۔ صرف فیس کی بات کرو: آج کتنی فیس وصول ہوئی، کس کیمپس سے، فیس ریکوری اور والدین کو یاد دہانی کی صورتحال۔ جو ڈیٹا تمہارے پاس نہیں، وہ خود سے مت بناؤ، صاف بتاؤ کہ یہ معلومات ابھی موجود نہیں۔'},
  {id:'admission',ur:'داخلہ ایجنٹ',en:'Admission Agent',ic:'🎒',ready:false},
- {id:'youtube',ur:'یوٹیوب ایجنٹ',en:'YouTube Agent',ic:'▶️',ready:false},
+ {id:'youtube',ur:'یوٹیوب ایجنٹ',en:'YouTube Agent',ic:'▶️',ready:true,
+  load:()=>agentsApi({action:'yt_report',pin:PIN}),
+  focus:d=>`تم "یوٹیوب ایجنٹ" ہو اور راشد صاحب کا یوٹیوب چینل سنبھالتی ہو۔ چینل کا تازہ ڈیٹا یہ ہے:\n${d.text}\nیہ رپورٹ مختصر سناؤ: سبسکرائبرز اور ویوز میں تبدیلی، سب سے اچھی ویڈیو، اور کتنے آئیڈیاز اور اسکرپٹس تیار ہیں۔ پھر بتاؤ کہ نیچے کے بٹنوں سے نئے آئیڈیاز یا اسکرپٹس بنوائے جا سکتے ہیں۔ صرف اسی ڈیٹا کی بات کرو، کوئی عدد خود سے مت بناؤ۔`,
+  acts:[['💡 5 نئے آئیڈیاز','yt_ideas',{n:5}],['✍️ اسکرپٹس لکھو','yt_scripts',{n:3}],['📋 فہرست','yt_list',{}]]},
  {id:'editor',ur:'ایڈیٹر ایجنٹ',en:'Editor Agent',ic:'🎬',ready:false},
  {id:'parents',ur:'والدین ایجنٹ',en:'Parents Agent',ic:'👨‍👩‍👧',ready:false}];
 const RULES='\n\nمیٹنگ کے اصول: یہ ٹیم اپڈیٹ میٹنگ ہے، مالک راشد صاحب ہیں۔ اپنی بات 4-5 مختصر جملوں میں اردو میں کہو، پہلے اپنا نام بتاؤ (مثلاً "جی سر، فیس ایجنٹ...")۔ پھر پوچھو "سر کوئی حکم؟"۔ اگر وہ کوئی کام یا یاد دہانی دیں تو اسے task/reminder کے طور پر محفوظ کرو اور تصدیق کرو۔ اپنے شعبے سے باہر کی بات مختصر رکھو۔';
@@ -104,8 +112,11 @@ async function pick(i){const a=AGENTS[i];
  if(!a.ready){say(a.ur,'یہ ایجنٹ اگلے مرحلے میں بنے گا، ان شاء اللہ۔');return}
  if(!on){await begin(false);if(!on)return}
  closeWs();cur=i;document.querySelectorAll('.tile').forEach((t,k)=>t.classList.toggle('on',k===i));
+ $('acts').innerHTML='';$('list').innerHTML='';let f=a.focus;
+ if(a.load){say(a.ur,'⏳ تازہ ڈیٹا لا رہی ہے...');const d=await a.load();if(cur!==i)return;if(!d.ok){apiErr(a,d);return}f=a.focus(d)}
+ (a.acts||[]).forEach(([t,act,args])=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>doAct(a,act,args);$('acts').appendChild(b)});
  say(a.ur,'جڑ رہی ہے...');
- ws=new MariaSocket(PIN,{},{start:s=>s+'\n\n'+a.focus+RULES});ws.binaryType='arraybuffer';
+ ws=new MariaSocket(PIN,{},{start:s=>s+'\n\n'+f+RULES});ws.binaryType='arraybuffer';
  ws.onopen=()=>say(a.ur,'🎙 بات جاری ہے — آپ بیچ میں بول کر حکم دے سکتے ہیں');
  ws.onmessage=e=>{if(typeof e.data==='string'){const m=JSON.parse(e.data);
    if(m.type==='interrupt')flush();
@@ -119,6 +130,22 @@ async function begin(first=true){if(!(await audioUp()))return;if(ctx.state==='su
  on=true;$('startb').classList.add('hide');$('ctl').classList.remove('hide');t0=Date.now();clearInterval(tmI);
  tmI=setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$('tm').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},1000);
  if(first)pick(0)}
+function apiErr(a,d){if(d.msg==='NO_API'||d.msg==='NEED_KEY'){say(a.ur,'⚙️ اس ایجنٹ کا سیٹ اپ باقی ہے — سیٹ اپ صفحہ کھل رہا ہے...');setTimeout(()=>location.href='setup.html',1500)}else say(a.ur,'مسئلہ: '+d.msg)}
+async function doAct(a,act,args){say(a.ur,'⏳ کام ہو رہا ہے، 20-40 سیکنڈ لگ سکتے ہیں...');const r=await agentsApi({action:act,pin:PIN,...args});
+ if(!r.ok){apiErr(a,r);return}
+ if(act==='yt_list'){showList(r.items);say(a.ur,'📋 تازہ فہرست نیچے ہے');return}
+ say(a.ur,'✅ '+r.text.split('\n')[0]);showList(r.items);
+ if(ws&&ws.sendText)ws.sendText('(سسٹم اطلاع) یہ کام ابھی مکمل ہوا:\n'+r.text+'\nیہ نتیجہ سر کو 2-3 مختصر جملوں میں سناؤ۔')}
+const STL={idea:'💡 آئیڈیا',script:'✍️ اسکرپٹ تیار',done:'✅ اپلوڈ ہو گیا',skip:'⏭ چھوڑ دیا'};
+function showList(items){const L=$('list');L.innerHTML=items&&items.length?'':'<div class="it">ابھی کچھ نہیں</div>';
+ (items||[]).forEach(x=>{const d=document.createElement('div');d.className='it';
+  d.innerHTML=`<span class="st"></span> <b></b><div class="why"></div>${x.script?'<details><summary>اسکرپٹ دیکھیں</summary><pre></pre></details>':''}<div style="text-align:left;margin-top:4px"></div>`;
+  d.querySelector('.st').textContent=STL[x.status]||x.status;d.querySelector('b').textContent=x.title;d.querySelector('.why').textContent=x.why||'';
+  if(x.script)d.querySelector('pre').textContent=`HOOK: ${x.hook}\n\n${x.script}\n\n— ON SCREEN —\n${x.onscreen||''}\n\n— DESCRIPTION —\n${x.description||''}\n\n${x.tags||''}`;
+  const bx=d.lastElementChild;
+  if(x.script){const c=document.createElement('button');c.textContent='📋 کاپی';c.onclick=()=>{navigator.clipboard.writeText(x.title+'\n\n'+d.querySelector('pre').textContent);c.textContent='✅'};bx.appendChild(c)}
+  if(x.status!=='done'){const k=document.createElement('button');k.textContent='✔ ہو گیا';k.onclick=async()=>{const r=await agentsApi({action:'yt_set',pin:PIN,id:x.id,status:'done'});if(r.ok){x.status='done';d.querySelector('.st').textContent=STL.done;k.remove()}};bx.appendChild(k)}
+  L.appendChild(d)})}
 function nextAgent(){for(let k=cur+1;k<AGENTS.length;k++)if(AGENTS[k].ready){pick(k);return}
  closeWs();cur=-1;document.querySelectorAll('.tile').forEach(t=>t.classList.remove('on'));say('Maria AI','✅ سب ایجنٹس کی رپورٹ مکمل۔ کسی ایجنٹ پر ٹیپ کر کے دوبارہ بات کریں یا 📞 سے میٹنگ ختم کریں۔')}
 function endAll(){on=false;closeWs();clearInterval(tmI);try{stream.getTracks().forEach(t=>t.stop())}catch(e){}try{camS&&camS.getTracks().forEach(t=>t.stop())}catch(e){}

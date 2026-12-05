@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1c1c1e"><title>Maria Agents — سیٹ اپ</title><link rel="icon" href="maria-icon-192.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#1c1c1e;color:#f2f2f7;font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.9}
+.w{max-width:560px;margin:auto;padding:14px}h2{margin:6px 0 12px;font-size:20px}
+.c{background:#2c2c2e;border-radius:14px;padding:14px;margin-bottom:12px}.c b{color:#8ab4f8}
+.n{display:inline-block;width:26px;height:26px;border-radius:50%;background:#1a73e8;color:#fff;text-align:center;line-height:26px;margin-left:6px;font-size:14px}
+button,.a{display:inline-block;border:0;border-radius:20px;background:#1a73e8;color:#fff;padding:10px 16px;font-size:15px;text-decoration:none;margin-top:6px}
+.g{background:#3a3a3c}input{width:100%;font-size:15px;padding:10px;border-radius:10px;border:1px solid #48484a;background:#1c1c1e;color:#fff;margin-top:6px;direction:ltr}
+.m{font-size:14px;color:#aeaeb2}.ok{color:#81c995}.er{color:#f28b82}code{direction:ltr;unicode-bidi:embed;background:#1c1c1e;padding:1px 5px;border-radius:5px}
+</style></head><body><div class="w">
+<h2>⚙️ Maria ایجنٹس — ایک بار کا سیٹ اپ</h2>
+<div class="m">یہ صرف ایک بار کرنا ہے۔ Maria کا پرانا کوڈ نہیں بدلے گا، یہ نیا الگ کوڈ ہے۔</div>
+
+<div class="c"><span class="n">1</span>نیچے بٹن سے کوڈ کاپی کریں۔<br><button id="cp">📋 کوڈ کاپی کریں</button> <span id="cpm" class="m"></span></div>
+
+<div class="c"><span class="n">2</span>Chrome میں <a class="a g" href="https://script.google.com/home/projects/create" target="_blank" rel="noopener">script.google.com کھولیں</a><br>
+اسی Gmail سے کھولیں جس پر یوٹیوب چینل ہے۔ اگر صفحہ ٹھیک نظر نہ آئے تو Chrome مینو ⋮ میں <b>Desktop site</b> پر ٹک لگائیں۔<br>
+وہاں پہلے سے لکھا کوڈ مٹا کر اپنا کاپی کیا ہوا کوڈ پیسٹ کریں، اور اوپر پروجیکٹ کا نام <b>Maria Agents</b> رکھیں۔ 💾 Save دبائیں۔</div>
+
+<div class="c"><span class="n">3</span>بائیں طرف <b>Services ➕</b> دبائیں ← فہرست میں <b>YouTube Data API v3</b> چنیں ← <b>Add</b>۔</div>
+
+<div class="c"><span class="n">4</span>اوپر <b>Deploy</b> ← <b>New deployment</b> ← ⚙️ میں <b>Web app</b> چنیں۔<br>
+<b>Execute as:</b> Me — <b>Who has access:</b> Anyone ← <b>Deploy</b>۔<br>
+پھر <b>Authorize access</b> ← اپنا اکاؤنٹ (اگر چینل پوچھے تو <b>Smart AI Hacks</b>) ← <b>Advanced</b> ← <b>Go to Maria Agents</b> ← <b>Allow</b>۔<br>
+آخر میں جو <b>Web app URL</b> ملے اسے کاپی کریں۔</div>
+
+<div class="c"><span class="n">5</span>وہ URL یہاں پیسٹ کریں:
+<input id="url" placeholder="https://script.google.com/macros/s/.../exec">
+<input id="pin" type="password" inputmode="numeric" placeholder="Owner PIN (وہی جو Maria پینل کی ہے)" style="direction:ltr">
+<button id="sv">✅ چیک کر کے محفوظ کریں</button> <div id="svm" class="m"></div></div>
+
+<div class="c"><span class="n">6</span>آئیڈیاز اور اسکرپٹس کے لیے مفت Gemini key:<br>
+<a class="a g" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio کھولیں</a> ← <b>Create API key</b> ← کاپی کریں اور یہاں پیسٹ کریں:
+<input id="key" placeholder="AIza...">
+<button id="ks">🔑 Key محفوظ کریں</button> <div id="ksm" class="m"></div></div>
+
+<div class="c">سب ہو جائے تو <a class="a" href="meeting.html">👥 میٹنگ کھولیں</a> اور یوٹیوب ایجنٹ پر ٹیپ کریں۔<br>
+<span class="m">URL مجھے (Claude کو) بھی بھیج دیں تاکہ ہر فون پر خود چل جائے۔</span></div>
+</div>
+<script src="config.js"></script><script src="maria-cloud.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+$('pin').value=sessionStorage.getItem('maria_pin')||'';$('url').value=window.AGENTS_API||localStorage.getItem('agents_api')||'';
+let CODE='';fetch('agents-backend/Code.gs',{cache:'no-store'}).then(r=>r.text()).then(t=>CODE=t);
+$('cp').onclick=async()=>{try{const t=CODE||await (await fetch('agents-backend/Code.gs',{cache:'no-store'})).text();await navigator.clipboard.writeText(t);$('cpm').textContent='✅ کاپی ہو گیا ('+t.split('\n').length+' لائنیں)'}
+ catch(e){$('cpm').textContent='کاپی نہیں ہوا — دوبارہ دبائیں'}};
+async function call(b){const u=$('url').value.trim();const r=await fetch(u,{method:'POST',body:JSON.stringify({...b,pin:$('pin').value.trim()})});return r.json()}
+$('sv').onclick=async()=>{const u=$('url').value.trim();if(!/^https:\/\/script\.google\.com\/macros\/s\/.+\/exec$/.test(u)){$('svm').innerHTML='<span class="er">URL درست نہیں — آخر میں /exec ہونا چاہیے</span>';return}
+ $('svm').textContent='⏳ چیک ہو رہا ہے...';try{const r=await call({action:'ping'});
+  if(!r.ok){$('svm').innerHTML='<span class="er">'+(r.msg||'مسئلہ')+'</span>';return}
+  localStorage.setItem('agents_api',u);sessionStorage.setItem('maria_pin',$('pin').value.trim());
+  $('svm').innerHTML='<span class="ok">✅ سرور جڑ گیا'+(r.key?' — Gemini key بھی موجود ہے':' — اب قدم 6 کریں')+'</span>'}
+ catch(e){$('svm').innerHTML='<span class="er">سرور سے رابطہ نہیں ہوا — Deploy میں "Anyone" چیک کریں</span>'}};
+$('ks').onclick=async()=>{$('ksm').textContent='⏳...';try{const r=await call({action:'set_key',key:$('key').value.trim()});
+ $('ksm').innerHTML=r.ok?'<span class="ok">✅ Key محفوظ ہو گئی</span>':'<span class="er">'+r.msg+'</span>';if(r.ok)$('key').value=''}catch(e){$('ksm').innerHTML='<span class="er">پہلے قدم 5 مکمل کریں</span>'}};
+</script></body></html>
