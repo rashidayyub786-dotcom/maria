@@ -84,6 +84,12 @@ h2{font-size:clamp(22px,3vw,30px);margin:0 0 4px}
 .drop img{width:54px;height:54px;border-radius:12px;background:#fff;object-fit:contain;display:none}
 .msg{font-size:14px;color:#ff9e9e;min-height:20px}
 .contact{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+.schools{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:12px}
+.sch{border:1px solid var(--line);border-radius:16px;padding:12px 8px;text-align:center;background:#00e5ff06}
+.sch img{width:64px;height:64px;object-fit:contain;border-radius:50%;background:#fff;padding:4px;box-shadow:0 0 14px #00e5ff44}
+.sch .ini{width:64px;height:64px;margin:auto;border-radius:50%;display:grid;place-items:center;font-family:Poppins;font-weight:700;color:var(--cy);border:2px solid var(--cy);font-size:20px}
+.sch b{display:block;font-family:Poppins;font-size:12.5px;line-height:1.4;margin-top:8px;direction:ltr}.sch span{font-size:11px;color:#8fa6c8;font-family:Poppins}
+.sch .bd{display:inline-block;margin-top:4px;font-size:10px;font-family:Poppins;padding:0 8px;border-radius:10px;background:#25d36622;color:var(--wa)}.sch .bd.demo{background:#00e5ff1a;color:var(--cy)}
 footer{text-align:center;color:#6f84a8;font-size:12px;margin-top:22px}
 .fab{position:fixed;bottom:18px;left:18px;z-index:20;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px #25d36688;animation:pulse 2s infinite}
 .fab svg{width:28px;height:28px;fill:#fff}
@@ -154,6 +160,7 @@ footer{text-align:center;color:#6f84a8;font-size:12px;margin-top:22px}
   <div class="ben"><i>✓</i>ایک سے زیادہ کیمپس کے لیے بھی</div>
  </div>
  <div class="card proof"><img src="../logo3d.png" alt="ATSS"><div><h3>التربیہ سکول سسٹم میں روزانہ چل رہا ہے</h3><p class="muted" style="margin:0">ہری پور کے تین کیمپسز میں ماریا روز کی رپورٹس، فیس اور والدین کے رابطے سنبھال رہی ہے۔ اب آپ کے اسکول کے لیے بھی۔</p></div></div>
+ <div id="schwrap" style="margin-top:16px"><div class="kicker">SCHOOLS USING MARIA</div><h2 style="font-size:22px">ماریا استعمال کرنے والے اسکول</h2><div class="schools" id="schools"></div></div>
 </div></section>
 
 <section class="pane" id="demo"><div class="card">
@@ -192,6 +199,11 @@ $('f_go').onclick=()=>{const s=$('f_s').value.trim(),p=$('f_p').value.trim(),w=$
  const link=PANEL+'#req='+b64(JSON.stringify({s,p,w,c,k,l:LOGO}));
  const t=`🆕 *Maria AI · ڈیمو کی درخواست*\n\n🏫 اسکول: ${s}\n👤 پرنسپل: ${p}\n📱 واٹس ایپ: ${w}\n📍 شہر: ${c||'-'}\n🏢 کیمپس: ${k}\n🖼 لوگو: ${LOGO?'شامل ہے':'نہیں'}\n\n✅ منظوری کا لنک (صرف ایڈمن کے لیے):\n${link}`;
  open('https://wa.me/'+OWNER+'?text='+encodeURIComponent(t),'_blank');$('f_msg').style.color='#7dffb0';$('f_msg').textContent='✅ واٹس ایپ کھل گیا ہے، پیغام بھیج دیں۔ منظوری کے بعد ڈیمو لنک آپ کو مل جائے گا۔'};
+fetch('../data/schools.json?'+Date.now()).then(r=>r.json()).then(d=>{const L=$('schools');(d.schools||[]).forEach(x=>{const e=document.createElement('div');e.className='sch';
+ const ini=(x.name||'').split(/\s+/).map(w=>w[0]).join('').slice(0,3).toUpperCase();
+ e.innerHTML=(x.logo?'<img alt="">':'<div class="ini"></div>')+'<b></b><span></span><br><span class="bd"></span>';
+ if(x.logo)e.querySelector('img').src=x.logo;else e.querySelector('.ini').textContent=ini;
+ e.querySelector('b').textContent=x.name;e.querySelector('span').textContent=x.city||'';const bd=e.querySelector('.bd');bd.textContent=x.status==='live'?'● LIVE':'DEMO';if(x.status!=='live')bd.classList.add('demo');L.appendChild(e)})}).catch(()=>{$('schwrap').style.display='none'});
 const cv=$('bgc'),g=cv.getContext('2d');let P=[];function rs(){cv.width=innerWidth;cv.height=innerHeight;P=Array.from({length:Math.min(60,Math.round(innerWidth/18))},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25}))}
 rs();addEventListener('resize',rs);
 (function f(){g.clearRect(0,0,cv.width,cv.height);for(const a of P){a.x=(a.x+a.vx+cv.width)%cv.width;a.y=(a.y+a.vy+cv.height)%cv.height;g.fillStyle='#00e5ff88';g.fillRect(a.x,a.y,1.6,1.6)}
