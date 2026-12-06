@@ -66,22 +66,22 @@ html,body{margin:0;height:100%;background:#1c1c1e;color:#f2f2f7;font-family:"Seg
 const $=id=>document.getElementById(id);
 // ===== Agents (one by one, more will be switched on later) =====
 const AGENTS=[
- {id:'report',ur:'رپورٹ ایجنٹ',en:'Report Agent',ic:'📝',ready:true,
+ {id:'report',ur:'رپورٹ ایجنٹ',en:'Report Agent',ic:'📝',ready:true,nm:'احمد',voice:'Charon',
   focus:'تم "رپورٹ ایجنٹ" ہو۔ صرف آج کی اسٹاف رپورٹس کا مختصر خلاصہ دو: کس کیمپس سے کیا رپورٹ آئی، اہم مسائل اور شکایات، اور کس نے ابھی رپورٹ نہیں دی۔ فیس کی تفصیل مت بتاؤ، وہ فیس ایجنٹ بتائے گی۔'},
- {id:'fee',ur:'فیس ایجنٹ',en:'Fee Agent',ic:'💰',ready:true,
+ {id:'fee',ur:'فیس ایجنٹ',en:'Fee Agent',ic:'💰',ready:true,nm:'حسن',voice:'Orus',
   load:async()=>{try{const d=await (await fetch('data/parents.json?'+Date.now())).json();PR=d;return{ok:true,...d}}catch(e){return{ok:true}}},
   focus:d=>''+'تم "فیس ایجنٹ" ہو۔ صرف فیس کی بات کرو: آج کتنی فیس وصول ہوئی، کس کیمپس سے، فیس ریکوری اور والدین کو یاد دہانی کی صورتحال۔ آج کی اسٹاف رپورٹس میں فیس کی جو وصولی آئی ہو وہ بتاؤ، اور کہو کہ ہر فیملی کی بقایا اور وصولی کی تفصیل نیچے "یاد دہانی کی فہرست" میں ہے۔ اسکول کی کل فیس یا کل بقایا کا کوئی مجموعی عدد مت بتاؤ۔ جو ڈیٹا تمہارے پاس نہیں، وہ خود سے مت بناؤ، صاف بتاؤ کہ یہ معلومات ابھی موجود نہیں۔',
   acts:[['📋 یاد دہانی کی فہرست','pr_sheet']]},
  {id:'admission',ur:'داخلہ ایجنٹ',en:'Admission Agent',ic:'🎒',ready:false},
- {id:'youtube',ur:'یوٹیوب ایجنٹ',en:'YouTube Agent',ic:'▶️',ready:true,
+ {id:'youtube',ur:'یوٹیوب ایجنٹ',en:'YouTube Agent',ic:'▶️',ready:true,nm:'زین',voice:'Puck',
   load:async()=>{try{const d=await (await fetch('data/youtube.json?'+Date.now())).json();YT=d;return{ok:true,...d}}catch(e){return{ok:false,msg:'یوٹیوب کی آج کی رپورٹ ابھی تیار نہیں ہوئی'}}},
   focus:d=>`تم "یوٹیوب ایجنٹ" ہو اور راشد صاحب کا یوٹیوب چینل Smart Ai Hacks PK سنبھالتی ہو اور ہدف کمائی (monetization) ہے۔ چینل کا تازہ ڈیٹا یہ ہے:\n${d.text}\nیہ رپورٹ مختصر سناؤ: سبسکرائبرز اور ویوز میں تبدیلی، سب سے اچھی ویڈیو، اور کتنے آئیڈیاز اور اسکرپٹس تیار ہیں۔ پھر بتاؤ کہ نیچے کے بٹنوں سے نئے آئیڈیاز یا اسکرپٹس بنوائے جا سکتے ہیں۔ صرف اسی ڈیٹا کی بات کرو، کوئی عدد خود سے مت بناؤ۔`,
   acts:[['💡 آج کے آئیڈیاز','yt_ideas'],['✍️ آج کے اسکرپٹس','yt_scripts'],['🎬 آج کی ویڈیو','yt_video']]},
- {id:'editor',ur:'ایڈیٹر ایجنٹ',en:'Editor Agent',ic:'🎬',ready:true,
+ {id:'editor',ur:'ایڈیٹر ایجنٹ',en:'Editor Agent',ic:'🎬',ready:true,nm:'علی',voice:'Fenrir',
   load:async()=>{try{const d=await (await fetch('data/youtube.json?'+Date.now())).json();YT=d;return{ok:true,...d}}catch(e){return{ok:false,msg:'آج کا ڈیٹا ابھی تیار نہیں'}}},
   focus:d=>`تم "ایڈیٹر ایجنٹ" ہو اور یوٹیوب چینل کے لیے 3D اسٹک مین Shorts بناتی ہو۔ ${d.video?'آج کی ویڈیو: "'+d.video.title+'" — حالت: '+(d.video.status==='public'?'Public ہو چکی':'Private، دوپہر 1 بجے خود Public ہوگی'):'آج کی ویڈیو ابھی تیار نہیں ہوئی۔'} یہ مختصر بتاؤ اور کہو کہ نیچے "آج کی ویڈیو" بٹن سے دیکھی جا سکتی ہے۔ اگر سر کہیں کہ ویڈیو روک دو تو اسے task کے طور پر محفوظ کرو۔`,
   acts:[['🎬 آج کی ویڈیو','yt_video']]},
- {id:'parents',ur:'والدین ایجنٹ',en:'Parents Agent',ic:'👨‍👩‍👧',ready:true,
+ {id:'parents',ur:'والدین ایجنٹ',en:'Parents Agent',ic:'👨‍👩‍👧',ready:true,nm:'عمر',voice:'Algenib',
   load:async()=>{try{const d=await (await fetch('data/parents.json?'+Date.now())).json();PR=d;return{ok:true,...d}}catch(e){return{ok:false,msg:'فیس کی فہرست ابھی تیار نہیں'}}},
   focus:d=>`تم "والدین ایجنٹ" ہو اور بقایا فیس والے والدین کو یاد دہانی بھجواتی ہو۔ فیس رجسٹر ${d.date} کو تازہ ہوا ہے۔ مختصر بتاؤ کہ نیچے "یاد دہانی کی فہرست" بٹن سے پرائیویٹ شیٹ کھلے گی، جس میں ہر فیملی کی بقایا اور وصول شدہ فیس لکھی ہے، سب سے زیادہ بقایا والے اوپر ہیں، اور ہر فیملی کے آگے WhatsApp بٹن ہے۔ کوئی نام، رقم یا گنتی خود سے مت بتاؤ۔`,
   acts:[['📋 یاد دہانی کی فہرست','pr_sheet']]}];
@@ -125,10 +125,16 @@ async function pick(i){const a=AGENTS[i];
  if(a.load){say(a.ur,'⏳ تازہ ڈیٹا لا رہی ہے...');const d=await a.load();if(cur!==i)return;if(!d.ok){apiErr(a,d);return}f=a.focus(d)}
  (a.acts||[]).forEach(([t,act,args])=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>doAct(a,act,args);$('acts').appendChild(b)});
  say(a.ur,'جڑ رہی ہے...');if(had)await new Promise(r=>setTimeout(r,1200));if(cur!==i)return;
- ws=new MariaSocket(PIN,{},{start:s=>s+'\n\n'+f+RULES});ws.binaryType='arraybuffer';
+ const who=`تم ماریا نہیں ہو۔ تمہارا نام ${a.nm} ہے، تم مرد ہو اور راشد صاحب کی ٹیم کے "${a.ur}" ہو۔ ہمیشہ مذکر صیغے بولو (مثلاً "میں بتاتا ہوں"، "میں نے دیکھا")۔ اپنا تعارف "${a.nm}، ${a.ur}" کہہ کر کرو۔ ماریا کی پوری روزانہ رپورٹ کبھی مت سناؤ، صرف اپنے شعبے کی بات کرو۔`;
+ ws=new MariaSocket(PIN,{},{
+  start:s=>who+'\n\n'+f+RULES+'\n\n(پس منظر کی معلومات — صرف ضرورت کے مطابق استعمال کرو، پوری مت سناؤ:)\n'+s,
+  setup:st=>{const sys=st.systemInstruction;const t=sys?(typeof sys==='string'?sys:((sys.parts||[]).map(x=>x.text||'').join('\n'))):'';
+    st.systemInstruction={parts:[{text:who+'\n'+f+RULES+'\n\n--- پس منظر (ماریا کا ڈیٹا اور ٹولز کے اصول؛ اس میں جہاں ماریا لکھا ہے وہاں تم '+a.nm+' ہو) ---\n'+t}]};
+    const gc=st.generationConfig||(st.generationConfig={});gc.speechConfig=Object.assign({},gc.speechConfig||{},{voiceConfig:{prebuiltVoiceConfig:{voiceName:a.voice}}});return st}});ws.binaryType='arraybuffer';
  ws.onopen=()=>say(a.ur,'🎙 بات جاری ہے — آپ بیچ میں بول کر حکم دے سکتے ہیں');
  ws.onmessage=e=>{if(typeof e.data==='string'){const m=JSON.parse(e.data);
    if(m.type==='interrupt')flush();
+   if(m.type==='fallback'){say(a.ur,'⚠️ الگ آواز کی اجازت نہیں ملی، عام آواز میں جڑ رہی ہے...');return}
    if(m.type==='turn')say(a.ur,'✔ سن رہی ہوں… حکم دیں، یا ⏭ دبا کر اگلے ایجنٹ پر جائیں');
    if(m.type==='saved')say(a.ur,'✅ محفوظ ہو گیا');
    if(m.type==='error'){lastErr=m.msg||'';say(a.ur,'⚠️ مسئلہ: '+lastErr)}return}
