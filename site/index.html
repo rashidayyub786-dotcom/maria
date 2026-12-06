@@ -6,7 +6,7 @@
 <meta property="og:title" content="Maria AI · The AI Team for Schools">
 <meta property="og:description" content="Daily reports, fee follow-up, parent reminders and social media — run by AI agents that speak Urdu. Free demo.">
 <meta property="og:image" content="poster.jpg"><meta name="theme-color" content="#eef4ff">
-<link rel="icon" href="../maria-icon-192.png">
+<link rel="icon" href="../maria-icon-192.png"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="../maria-icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Maria AI">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Orbitron:wght@600;800&family=Noto+Nastaliq+Urdu:wght@600&display=swap" rel="stylesheet">
 <style>
@@ -99,6 +99,9 @@ h2{font-size:clamp(24px,3vw,32px);margin:6px 0 6px;letter-spacing:-.5px;font-wei
 .drop img{width:54px;height:54px;border-radius:12px;background:#fff;object-fit:contain;display:none;border:1px solid #e3e8f5}
 .msg{font-size:14px;color:#d93025;min-height:20px;font-weight:600}
 .contact{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px}
+.modal{position:fixed;inset:0;background:#0d1b3e66;backdrop-filter:blur(6px);z-index:50;display:none;align-items:center;justify-content:center;padding:20px}.modal.on{display:flex}
+.modal .card{max-width:380px;text-align:center;background:#fff}.modal img{width:84px;border-radius:22px;box-shadow:0 10px 24px #2b4c9a44}
+.modal ol{text-align:left;color:var(--sub);font-size:14.5px;padding-left:20px}
 footer{text-align:center;color:#7a88a8;font-size:12.5px;margin-top:24px}
 .fab{position:fixed;bottom:18px;right:18px;z-index:20;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 24px #1fbf5c66;animation:pulse 2s infinite}
 .fab svg{width:28px;height:28px;fill:#fff}
@@ -112,7 +115,7 @@ footer{text-align:center;color:#7a88a8;font-size:12.5px;margin-top:24px}
 <div class="shell">
 <header>
  <div class="brand"><div class="av"><img src="../avatar.jpg" alt=""></div><div><b>MARIA <span>AI</span></b><small>AI TEAM FOR SCHOOLS</small></div></div>
- <div class="status"><i></i>All systems online</div>
+ <div style="display:flex;gap:8px;align-items:center"><div class="status"><i></i>All systems online</div><button class="btn pr inst" id="inst" style="padding:9px 16px;font-size:13.5px">⬇ Install app</button></div>
 </header>
 
 <nav class="tabs">
@@ -129,7 +132,7 @@ footer{text-align:center;color:#7a88a8;font-size:12.5px;margin-top:24px}
   <h1>Your school's own <em>AI team.</em></h1>
   <p class="muted">Maria and her agents handle daily staff reports, fee follow-up, parent reminders and social media — all by voice, from your phone. You speak, the work gets done.</p>
   <div class="stats"><div class="stat"><b>6</b><span>AI agents</span></div><div class="stat"><b>100%</b><span>Urdu voice</span></div><div class="stat"><b>0</b><span>software to install</span></div></div>
-  <div class="cta"><button class="btn pr" data-go="demo">Get a free demo →</button><button class="btn gh" data-go="team">Meet the team</button></div>
+  <div class="cta"><button class="btn pr" data-go="demo">Get a free demo →</button><button class="btn gh inst">⬇ Install Maria app</button></div>
  </div>
  <div class="card" style="display:grid;place-items:center"><div class="device"><video src="promo.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video></div></div>
 </div></section>
@@ -188,6 +191,8 @@ footer{text-align:center;color:#7a88a8;font-size:12.5px;margin-top:24px}
  <div class="contact"><a class="btn gh" data-wa href="#">💬 WhatsApp 0334-3832766</a><a class="btn gh" href="tel:03169199383">📞 Call 0316-9199383</a></div>
 </div></section>
 
+<div class="modal" id="im"><div class="card"><img src="../maria-icon-192.png" alt=""><h2 style="font-size:20px">Install Maria AI</h2>
+ <p class="muted" id="imt" style="margin:0">Add Maria to your home screen — it opens like an app.</p><ol id="ims"></ol><button class="btn pr" onclick="document.getElementById('im').classList.remove('on')">Got it</button></div></div>
 <footer>© 2026 Maria AI · by Al-Tarbiyyah School System, Haripur, Pakistan</footer>
 </div>
 <a class="fab" data-wa href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg></a>
@@ -213,6 +218,12 @@ fetch('../data/schools.json?'+Date.now()).then(r=>r.json()).then(d=>{const L=$('
  e.innerHTML=(x.logo?'<img alt="">':'<div class="ini"></div>')+'<b></b><span></span><br><span class="bd"></span>';
  if(x.logo)e.querySelector('img').src=x.logo;else e.querySelector('.ini').textContent=ini;
  e.querySelector('b').textContent=x.name;e.querySelector('span').textContent=x.city||'';const bd=e.querySelector('.bd');bd.textContent=x.status==='live'?'● LIVE':'DEMO';if(x.status!=='live')bd.classList.add('demo');L.appendChild(e)})}).catch(()=>{$('schwrap').style.display='none'});
+let DP=null;const iOS=/iphone|ipad|ipod/i.test(navigator.userAgent),SA=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+if(SA)document.querySelectorAll('.inst').forEach(b=>b.style.display='none');
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();DP=e});addEventListener('appinstalled',()=>document.querySelectorAll('.inst').forEach(b=>b.style.display='none'));
+document.querySelectorAll('.inst').forEach(b=>b.onclick=async()=>{if(DP){DP.prompt();await DP.userChoice;DP=null;return}
+ $('ims').innerHTML=iOS?'<li>Tap the <b>Share</b> button in Safari</li><li>Choose <b>Add to Home Screen</b></li><li>Tap <b>Add</b></li>':'<li>Tap the <b>⋮</b> menu in Chrome</li><li>Choose <b>Install app</b> or <b>Add to Home screen</b></li><li>Tap <b>Install</b></li>';$('im').classList.add('on')});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('../sw.js').then(r=>r.update()).catch(()=>{});
 const cv=$('bgc'),g=cv.getContext('2d');let P=[];function rs(){cv.width=innerWidth;cv.height=innerHeight;P=Array.from({length:Math.min(50,Math.round(innerWidth/22))},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25}))}
 rs();addEventListener('resize',rs);
 (function f(){g.clearRect(0,0,cv.width,cv.height);for(const a of P){a.x=(a.x+a.vx+cv.width)%cv.width;a.y=(a.y+a.vy+cv.height)%cv.height;g.fillStyle='rgba(90,110,255,.35)';g.beginPath();g.arc(a.x,a.y,1.8,0,7);g.fill()}
