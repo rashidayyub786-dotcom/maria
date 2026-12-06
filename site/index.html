@@ -228,10 +228,10 @@ fetch('../data/schools.json?'+Date.now()).then(r=>r.json()).then(d=>{const L=$('
  if(x.logo)e.querySelector('img').src=x.logo;else e.querySelector('.ini').textContent=ini;
  e.querySelector('b').textContent=x.name;e.querySelector('span').textContent=x.city||'';const bd=e.querySelector('.bd');bd.textContent=x.status==='live'?'● LIVE':'DEMO';if(x.status!=='live')bd.classList.add('demo');L.appendChild(e)})}).catch(()=>{$('schwrap').style.display='none'});
 let DP=null;const iOS=/iphone|ipad|ipod/i.test(navigator.userAgent),SA=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
-if(SA)document.querySelectorAll('.inst').forEach(b=>b.style.display='none');
-addEventListener('beforeinstallprompt',e=>{e.preventDefault();DP=e});addEventListener('appinstalled',()=>document.querySelectorAll('.inst').forEach(b=>b.style.display='none'));
+if(SA&&localStorage.getItem('site_inst'))document.querySelectorAll('.inst').forEach(b=>b.style.display='none');
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();DP=e});addEventListener('appinstalled',()=>{localStorage.setItem('site_inst','1')});addEventListener('appinstalled',()=>document.querySelectorAll('.inst').forEach(b=>b.style.display='none'));
 document.querySelectorAll('.inst').forEach(b=>b.onclick=async()=>{if(DP){DP.prompt();await DP.userChoice;DP=null;return}
- $('ims').innerHTML=iOS?'<li>Tap the <b>Share</b> button in Safari</li><li>Choose <b>Add to Home Screen</b></li><li>Tap <b>Add</b></li>':'<li>Tap the <b>⋮</b> menu in Chrome</li><li>Choose <b>Install app</b> or <b>Add to Home screen</b></li><li>Tap <b>Install</b></li>';$('im').classList.add('on')});
+ $('ims').innerHTML=iOS?'<li>Tap the <b>Share</b> button in Safari</li><li>Choose <b>Add to Home Screen</b></li><li>Tap <b>Add</b></li>':'<li>Open this link in <b>Chrome</b> (not inside another app)</li><li>Tap the <b>⋮</b> menu</li><li>Choose <b>Install app</b> or <b>Add to Home screen</b></li><li>Tap <b>Install</b></li>';$('im').classList.add('on')});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('../sw.js').then(r=>r.update()).catch(()=>{});
 const cv=$('bgc'),g=cv.getContext('2d');let P=[];function rs(){cv.width=innerWidth;cv.height=innerHeight;P=Array.from({length:Math.min(50,Math.round(innerWidth/22))},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25}))}
 rs();addEventListener('resize',rs);

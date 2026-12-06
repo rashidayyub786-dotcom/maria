@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0b1a3a">
 <title>والدین ہیلپ ڈیسک · التربیہ سکول سسٹم</title>
-<link rel="icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png"><link rel="manifest" href="parents-manifest.json"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Kufi+Arabic:wght@600;800;900&family=Plus+Jakarta+Sans:wght@600;800&display=swap" rel="stylesheet">
 <style>
@@ -51,9 +51,13 @@ body{font-family:"Noto Nastaliq Urdu",Tahoma,serif;color:#0d1b3e;background:line
 .row input{flex:1;min-width:0;padding:10px 12px;border-radius:14px;border:1px solid #cfd9f2;font-family:inherit;font-size:14px;direction:rtl;background:#f9fbff}
 .row button{border:0;border-radius:14px;padding:0 16px;background:linear-gradient(90deg,#0aa5e8,#7c4dff);color:#fff;font-family:inherit;font-size:14px}
 .ok{width:100%;background:#e6f9ee;border:1px solid #b6ecc9;color:#0a7a3d;border-radius:14px;padding:4px 10px;display:none;font-size:13.5px}
+.inst{position:absolute;top:10px;left:10px;z-index:2;border:1px solid #ffffff44;background:#ffffff1f;color:#fff;border-radius:16px;padding:2px 12px;font-family:inherit;font-size:13px;backdrop-filter:blur(6px)}
+.modal{position:fixed;inset:0;background:#0d1b3e88;display:none;align-items:center;justify-content:center;padding:20px;z-index:9}.modal.on{display:flex}
+.modal .bx{background:#fff;border-radius:22px;padding:18px;max-width:340px;text-align:center}.modal img{width:70px;border-radius:16px}.modal ol{text-align:right;font-size:14px;color:#5a6a8c;padding-right:20px}
+.modal button{border:0;border-radius:20px;padding:6px 26px;background:linear-gradient(90deg,#0aa5e8,#7c4dff);color:#fff;font-family:inherit;font-size:15px}
 @media(max-height:700px){.coinwrap{width:64px;height:64px;margin:12px auto 16px}.sn{font-size:22px}.sl{display:none}.agent{width:88px;height:88px}.call{height:50px}.nt{max-height:56px}}
 </style></head><body><div class="app">
-<div class="hero">
+<div class="hero"><button class="inst" id="inst">⬇ ایپ انسٹال کریں</button>
  <div class="coinwrap"><div class="ring r2"></div><div class="ring"></div><div class="ring r3"></div>
   <div class="coin"><div class="face"><img src="logo3d.png" alt="ATSS"></div><div class="face back"><span>ATSS</span></div></div></div>
  <div class="sn">التربیہ سکول سسٹم</div>
@@ -74,6 +78,7 @@ body{font-family:"Noto Nastaliq Urdu",Tahoma,serif;color:#0d1b3e;background:line
  <div class="row"><input id="tx" placeholder="یا یہاں لکھ کر بھیجیں…"><button id="send">بھیجیں</button></div>
 </div>
 </div>
+<div class="modal" id="im"><div class="bx"><img src="icon-192.png" alt=""><div style="font-weight:700;font-size:17px">ہیلپ ڈیسک ایپ انسٹال کریں</div><ol id="ims"></ol><button onclick="document.getElementById('im').classList.remove('on')">ٹھیک ہے</button></div></div>
 <script src="config.js"></script><script src="maria-cloud.js"></script>
 <script>
 const $=id=>document.getElementById(id),Q=new URLSearchParams(location.search);
@@ -116,6 +121,11 @@ async function start(){if(!(await audioUp()))return;if(ctx.state==='suspended')a
  ws.onclose=()=>{if(on){const e=LAST;stop(true);if(e)say('⚠️ مسئلہ: '+e+' — اسکرین شاٹ اسکول کو بھیجیں')}}}
 function stop(auto){on=false;if(ws){ws.onclose=null;try{ws.close()}catch(e){}ws=null}flush();$('btn').classList.remove('end');$('btn').innerHTML='📞 بات کریں <span class="en">Tap to call</span>';LAST='';say(auto?'کال ختم ہو گئی۔ دوبارہ بات کے لیے بٹن دبائیں':'شکریہ! دوبارہ بات کے لیے بٹن دبائیں')}
 $('btn').onclick=()=>on?stop():start();
+let DP=null;const iOS=/iphone|ipad|ipod/i.test(navigator.userAgent);
+if(matchMedia('(display-mode: standalone)').matches&&localStorage.getItem('pd_inst'))$('inst').style.display='none';
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();DP=e});addEventListener('appinstalled',()=>{localStorage.setItem('pd_inst','1');$('inst').style.display='none'});
+$('inst').onclick=async()=>{if(DP){DP.prompt();const r=await DP.userChoice;DP=null;if(r.outcome==='accepted')localStorage.setItem('pd_inst','1');return}
+ $('ims').innerHTML=iOS?'<li>Safari میں نیچے <b>Share</b> بٹن دبائیں</li><li><b>Add to Home Screen</b> چنیں</li><li><b>Add</b> دبائیں</li>':'<li>یہ لنک <b>Chrome</b> میں کھولیں</li><li>اوپر تین نقطوں <b>⋮</b> پر ٹیپ کریں</li><li><b>Install app</b> یا <b>Add to Home screen</b> چنیں</li>';$('im').classList.add('on')};
 $('send').onclick=async()=>{const t=$('tx').value.trim();if(!t)return;if(!on){await start();const w=setInterval(()=>{if(ws&&ws.readyState===1){clearInterval(w);ws.sendText(t)}},300);setTimeout(()=>clearInterval(w),15000)}else ws.sendText(t);$('tx').value=''};
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></body></html>
