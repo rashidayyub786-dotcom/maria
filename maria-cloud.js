@@ -20,7 +20,7 @@ class MariaSocket{
     ((sc.modelTurn&&sc.modelTurn.parts)||[]).forEach(p=>{if(p.inlineData&&p.inlineData.data){const b=atob(p.inlineData.data),u=new Uint8Array(b.length);
      for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);this.onmessage&&this.onmessage({data:u.buffer})}})}
    if(m.toolCall){const res=[];for(const fc of (m.toolCall.functionCalls||[])){let o;
-     if(this.opts.tools&&this.opts.tools[fc.name]){try{this.opts.tools[fc.name](fc.args||{})}catch(x){}res.push({id:fc.id,name:fc.name,response:{result:'ok'}});continue}
+     if(this.opts.tools&&this.opts.tools[fc.name]){let v;try{v=await this.opts.tools[fc.name](fc.args||{})}catch(x){v='error: '+x.message}res.push({id:fc.id,name:fc.name,response:{result:v===undefined?'ok':v}});continue}
      if(fc.name==='open_media'){this._text({type:'media',kind:(fc.args||{}).kind||'',query:(fc.args||{}).query||''});res.push({id:fc.id,name:fc.name,response:{result:'button shown'}});continue}
      try{o=(await mariaApi({...this.extra,action:'tool',pin:this.pin,name:fc.name,args:fc.args})).response}catch(x){o={result:'error'}}
      if(fc.name==='save_report')this._text({type:'saved'});res.push({id:fc.id,name:fc.name,response:o||{result:'ok'}})}
