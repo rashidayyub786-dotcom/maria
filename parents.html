@@ -35,6 +35,7 @@ ul{text-align:right;color:#5a6a8c;font-size:15px;margin:8px 0 0;padding-right:20
  <div id="st">بات شروع کرنے کے لیے سبز بٹن دبائیں</div>
  <button class="call" id="btn" aria-label="call">📞</button>
  <div class="row"><input id="tx" placeholder="یا یہاں لکھ کر بھیجیں…"><button id="send">بھیجیں</button></div>
+ <div id="nt" style="display:none;text-align:right;margin-top:14px;background:#f3f7ff;border-radius:14px;padding:10px 14px"><b>📢 تازہ اعلانات</b><ul id="ntl" style="margin-top:4px"></ul></div>
  <div class="ok" id="ok">✅ آپ کی بات محفوظ ہو گئی ہے اور انتظامیہ تک پہنچ گئی ہے۔ شکریہ!</div>
 </div>
 <div class="card" style="text-align:right">
@@ -49,16 +50,20 @@ const $=id=>document.getElementById(id),Q=new URLSearchParams(location.search);
 const PIN=Q.get('k')||localStorage.getItem('pdesk_k')||'';if(Q.get('k'))localStorage.setItem('pdesk_k',Q.get('k'));
 const SYS=`تم "سعد" ہو، التربیہ سکول سسٹم کے "والدین ہیلپ ڈیسک" کے نمائندے۔ تم مرد ہو، ہمیشہ مذکر صیغے بولو۔ تم ماریا یا اسٹاف رپورٹ اسسٹنٹ نہیں ہو۔ تم والدین سے بات کر رہے ہو، ٹیچر سے نہیں۔
 بہت عزت، نرمی اور ہمدردی سے مختصر جملوں میں اردو میں بات کرو۔ ایک وقت میں ایک ہی سوال پوچھو۔
-کام: والد/والدہ کی شکایت یا مشورہ سن کر یہ معلومات لو: والد/والدہ کا نام، بچے کا نام، کلاس اور سیکشن، کیمپس (گرلز، بوائز یا مونٹیسوری)، رابطہ نمبر (اگر دینا چاہیں)، اور مسئلہ کی پوری تفصیل۔
+تمہارے دو کام ہیں: (1) اسکول کی معلومات بتانا (نیچے دی گئی سرکاری معلومات سے)، (2) شکایت یا مشورہ لینا۔ شکایت کے لیے: والد/والدہ کی شکایت یا مشورہ سن کر یہ معلومات لو: والد/والدہ کا نام، بچے کا نام، کلاس اور سیکشن، کیمپس (گرلز، بوائز یا مونٹیسوری)، رابطہ نمبر (اگر دینا چاہیں)، اور مسئلہ کی پوری تفصیل۔
 آخر میں مختصر خلاصہ سنا کر تصدیق لو، پھر save_report ٹول کال کرو۔ رپورٹ کا متن اس طرح شروع ہو: "شکایت والدین | " پھر "فوری" یا "عام"، پھر سب معلومات۔
 اگر بات بچے کی حفاظت، مار پیٹ، ہراسانی، چوٹ یا صحت کی ہو تو اسے "فوری" لکھو اور والدین کو کہو کہ ساتھ ہی اسکول دفتر سے بھی فوراً رابطہ کریں۔
 اصول: کوئی وعدہ، فیصلہ یا سزا کی بات مت کرو۔ کسی ٹیچر یا دوسرے بچے کے بارے میں کوئی معلومات مت دو۔ فیس کی رقم کے بارے میں کہو کہ یہ سہولت جلد آ رہی ہے، ابھی دفتر سے معلوم کریں۔ محفوظ کرنے کے بعد شکریہ ادا کرو اور کہو کہ انتظامیہ جلد رابطہ کرے گی۔`;
-const START='(سسٹم) ایک والد یا والدہ نے ہیلپ ڈیسک کھولا ہے۔ سلام کرو، اپنا تعارف "سعد، والدین ہیلپ ڈیسک" کہہ کر کرو اور پوچھو کہ آج کس بارے میں بات کرنی ہے۔';
+const START='(سسٹم) ایک والد یا والدہ نے ہیلپ ڈیسک کھولا ہے۔ سلام کرو، اپنا تعارف "سعد، والدین ہیلپ ڈیسک" کہہ کر کرو اور پوچھو کہ آج کس بارے میں بات کرنی ہے: کوئی معلومات چاہیے یا شکایت/مشورہ دینا ہے۔';
+let NOTES=[];fetch('data/notices.json?'+Date.now()).then(r=>r.json()).then(d=>{const td=new Date().toISOString().slice(0,10);NOTES=(d.items||[]).filter(x=>!x.until||x.until>=td).map(x=>x.t);
+ if(NOTES.length){$('nt').style.display='block';NOTES.forEach(t=>{const li=document.createElement('li');li.textContent=t;$('ntl').appendChild(li)})}}).catch(()=>{});
 let LAST='',ws=null,ctx,stream,node,out,an,nextT=0,play=[],on=false;
 function say(t){$('st').textContent=t}
 if(!PIN){say('یہ لنک نامکمل ہے، اسکول سے درست لنک حاصل کریں');$('btn').disabled=true}
 function setup(st){const s=st.systemInstruction,t=s?(typeof s==='string'?s:((s.parts||[]).map(x=>x.text||'').join('\n'))):'';
- st.systemInstruction={parts:[{text:SYS+'\n\n--- ٹولز کے تکنیکی اصول (صرف save_report کے استعمال کے لیے) ---\n'+t}]};
+ const today=new Date().toLocaleDateString('ur-PK',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+ const kb='\n\nآج کی تاریخ: '+today+'\nاسکول کی طرف سے والدین کے لیے سرکاری معلومات (امتحانات، ڈیٹ شیٹ، چھٹیاں، تقریبات وغیرہ)۔ والدین پوچھیں تو صرف یہی معلومات واضح بتاؤ، اپنی طرف سے کوئی تاریخ یا بات مت گھڑو۔ جو بات یہاں نہیں اس کے لیے کہو کہ اسکول دفتر سے معلوم کر لیں:\n'+(NOTES.length?NOTES.map((t,i)=>(i+1)+'. '+t).join('\n'):'(ابھی کوئی اعلان نہیں)');
+ st.systemInstruction={parts:[{text:SYS+kb+'\n\n--- ٹولز کے تکنیکی اصول (صرف save_report کے استعمال کے لیے) ---\n'+t}]};
  const gc=st.generationConfig||(st.generationConfig={});gc.speechConfig=Object.assign({},gc.speechConfig||{},{voiceConfig:{prebuiltVoiceConfig:{voiceName:'Charon'}}});return st}
 async function audioUp(){if(ctx)return true;
  try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})}catch(e){say('مائیک کی اجازت دیں، یا نیچے لکھ کر بات کریں');return false}
