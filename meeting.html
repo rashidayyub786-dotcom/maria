@@ -74,8 +74,11 @@ const AGENTS=[
  {id:'youtube',ur:'یوٹیوب ایجنٹ',en:'YouTube Agent',ic:'▶️',ready:true,
   load:async()=>{try{const d=await (await fetch('data/youtube.json?'+Date.now())).json();YT=d;return{ok:true,...d}}catch(e){return{ok:false,msg:'یوٹیوب کی آج کی رپورٹ ابھی تیار نہیں ہوئی'}}},
   focus:d=>`تم "یوٹیوب ایجنٹ" ہو اور راشد صاحب کا یوٹیوب چینل Smart Ai Hacks PK سنبھالتی ہو اور ہدف کمائی (monetization) ہے۔ چینل کا تازہ ڈیٹا یہ ہے:\n${d.text}\nیہ رپورٹ مختصر سناؤ: سبسکرائبرز اور ویوز میں تبدیلی، سب سے اچھی ویڈیو، اور کتنے آئیڈیاز اور اسکرپٹس تیار ہیں۔ پھر بتاؤ کہ نیچے کے بٹنوں سے نئے آئیڈیاز یا اسکرپٹس بنوائے جا سکتے ہیں۔ صرف اسی ڈیٹا کی بات کرو، کوئی عدد خود سے مت بناؤ۔`,
-  acts:[['💡 آج کے آئیڈیاز','yt_ideas'],['✍️ آج کے اسکرپٹس','yt_scripts']]},
- {id:'editor',ur:'ایڈیٹر ایجنٹ',en:'Editor Agent',ic:'🎬',ready:false},
+  acts:[['💡 آج کے آئیڈیاز','yt_ideas'],['✍️ آج کے اسکرپٹس','yt_scripts'],['🎬 آج کی ویڈیو','yt_video']]},
+ {id:'editor',ur:'ایڈیٹر ایجنٹ',en:'Editor Agent',ic:'🎬',ready:true,
+  load:async()=>{try{const d=await (await fetch('data/youtube.json?'+Date.now())).json();YT=d;return{ok:true,...d}}catch(e){return{ok:false,msg:'آج کا ڈیٹا ابھی تیار نہیں'}}},
+  focus:d=>`تم "ایڈیٹر ایجنٹ" ہو اور یوٹیوب چینل کے لیے 3D اسٹک مین Shorts بناتی ہو۔ ${d.video?'آج کی ویڈیو: "'+d.video.title+'" — حالت: '+(d.video.status==='public'?'Public ہو چکی':'Private، دوپہر 1 بجے خود Public ہوگی'):'آج کی ویڈیو ابھی تیار نہیں ہوئی۔'} یہ مختصر بتاؤ اور کہو کہ نیچے "آج کی ویڈیو" بٹن سے دیکھی جا سکتی ہے۔ اگر سر کہیں کہ ویڈیو روک دو تو اسے task کے طور پر محفوظ کرو۔`,
+  acts:[['🎬 آج کی ویڈیو','yt_video']]},
  {id:'parents',ur:'والدین ایجنٹ',en:'Parents Agent',ic:'👨‍👩‍👧',ready:false}];
 const RULES='\n\nمیٹنگ کے اصول: یہ ٹیم اپڈیٹ میٹنگ ہے، مالک راشد صاحب ہیں۔ اپنی بات 4-5 مختصر جملوں میں اردو میں کہو، پہلے اپنا نام بتاؤ (مثلاً "جی سر، فیس ایجنٹ...")۔ پھر پوچھو "سر کوئی حکم؟"۔ اگر وہ کوئی کام یا یاد دہانی دیں تو اسے task/reminder کے طور پر محفوظ کرو اور تصدیق کرو۔ اپنے شعبے سے باہر کی بات مختصر رکھو۔';
 
@@ -132,7 +135,8 @@ async function begin(first=true){if(!(await audioUp()))return;if(ctx.state==='su
  if(first)pick(0)}
 function apiErr(a,d){if(d.msg==='NO_API'||d.msg==='NEED_KEY'){say(a.ur,'⚙️ اس ایجنٹ کا سیٹ اپ باقی ہے — سیٹ اپ صفحہ کھل رہا ہے...');setTimeout(()=>location.href='setup.html',1500)}else say(a.ur,'مسئلہ: '+d.msg)}
 let YT=null;const DONE=JSON.parse(localStorage.getItem('yt_done')||'[]');
-async function doAct(a,act,args){if(YT&&act.startsWith('yt_')){const it=(act==='yt_ideas'?YT.ideas:YT.scripts)||[];showList(it.map(x=>({...x,status:DONE.includes(x.id)?'done':(x.script?'script':'idea')})));
+async function doAct(a,act,args){if(act==='yt_video'){const v=YT&&YT.video;if(v&&v.url){say('ایڈیٹر ایجنٹ','🎬 '+v.title+' — '+(v.status==='public'?'Public ہو چکی':'ابھی Private ہے، دوپہر 1 بجے Public ہوگی'));window.open(v.url,'_blank')}else say('ایڈیٹر ایجنٹ','آج کی ویڈیو ابھی تیار نہیں ہوئی');return}
+ if(YT&&act.startsWith('yt_')){const it=(act==='yt_ideas'?YT.ideas:YT.scripts)||[];showList(it.map(x=>({...x,status:DONE.includes(x.id)?'done':(x.script?'script':'idea')})));
   say(a.ur,'📋 '+it.length+' '+(act==='yt_ideas'?'آئیڈیاز':'اسکرپٹس')+' نیچے ہیں');
   if(ws&&ws.sendText)ws.sendText('(سسٹم اطلاع) سر نے یہ فہرست کھولی ہے:\n'+it.map((x,i)=>(i+1)+'. '+x.title).join('\n')+'\nانہیں 2-3 جملوں میں مختصر بتاؤ۔');return}
 say(a.ur,'⏳ کام ہو رہا ہے، 20-40 سیکنڈ لگ سکتے ہیں...');const r=await agentsApi({action:act,pin:PIN,...args});

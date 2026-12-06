@@ -38,7 +38,9 @@ def fig(d,hip,torso=0.0,arms=((0.3,0.2),(-0.3,-0.2)),legs=((0.1,0),(-0.1,0)),col
     if prop:prop(d,J)
     el,hd=J['arm0'];limb(d,neck,el,th-4,col);limb(d,el,hd,th-4,col)
     ball(d,head,50*k,col);return J,head
+TINT=random.Random(spec.get('seed',7)).choice([(1,1,1),(1.1,0.95,0.9),(0.9,1,1.1),(1.05,0.9,1.1),(0.95,1.08,0.95)])
 def room(im,d,c1,c2,fl):
+    c1=sh(c1,1)*0+tuple(min(255,int(a*b)) for a,b in zip(c1,TINT));c2=tuple(min(255,int(a*b)) for a,b in zip(c2,TINT))
     a=np.linspace(0,1,FLOOR)[:,None,None];top=(np.array(c1)*(1-a)+np.array(c2)*a)
     im.paste(Image.fromarray(np.repeat(top,W,1).astype('uint8')),(0,0))
     b=np.linspace(0,1,H-FLOOR)[:,None,None];fb=(np.array(fl)*(1-0.4*b));im.paste(Image.fromarray(np.repeat(fb,W,1).astype('uint8')),(0,FLOOR))
@@ -94,7 +96,44 @@ def sc_lift(im,d,u,t):
         for j in range(10):a=j*PI/5+t;r=330+20*S(t*8);d.line([(540+r*C(a),640+r*S(a)),(540+(r+50)*C(a),640+(r+50)*S(a))],fill=(255,220,90),width=8)
 def sc_follow(im,d,u,t):
     room(im,d,(20,20,40),(60,40,100),(50,40,70));fig(d,(540,1275),torso=0,arms=((PI-0.4+0.25*S(t*8),0.2),(0.3,0.2)),legs=((0.15,0),(-0.15,0)))
-SC=dict(alarm=sc_alarm,phone=sc_phone,drop=sc_drop,getup=sc_getup,walk=sc_walk,stairs=sc_stairs,lift=sc_lift,follow=sc_follow)
+def sc_laptop(im,d,u,t):
+    room(im,d,(30,40,70),(60,70,110),(80,65,60));box(d,560,1230,1000,1270,(150,105,70),25);d.rectangle([600,1270,620,1500],fill=(110,80,55));d.rectangle([940,1270,960,1500],fill=(110,80,55))
+    d.polygon([(700,1230),(860,1230),(880,1100),(720,1100)],fill=(40,40,50));d.polygon([(728,1222),(852,1222),(868,1110),(736,1110)],fill=(110,200,255))
+    for r in range(220,30,-40):d.ellipse([800-r,1160-r,800+r,1160+r],fill=(110,200,255,10))
+    ty=6*S(t*25);box(d,380,1280,560,1310,(90,90,100),10);fig(d,(470,1275),torso=0.25,arms=((1.2+0.1*S(t*25),0.3),(1.3-0.1*S(t*25+1),0.2)),legs=((1.4,-1.4),(1.3,-1.4)),shadow=False)
+    for i in range(3):d.text((780+i*30,1060-((t*80+i*40)%120)),'1 0'[i] if i<3 else '',font=F(30),fill=(150,230,255,160))
+def bot(d,x,y,k=1.0,t=0):
+    box(d,x-55*k,y-130*k,x+55*k,y-30*k,(200,210,230),14);d.ellipse([x-30*k,y-105*k,x-10*k,y-85*k],fill=(60,220,255));d.ellipse([x+10*k,y-105*k,x+30*k,y-85*k],fill=(60,220,255))
+    d.line([(x,y-130*k),(x,y-160*k)],fill=(200,210,230),width=6);ball(d,(x,y-165*k),12*k,(255,90,90));box(d,x-45*k,y-25*k,x+45*k,y+60*k,(170,180,205),12)
+    d.line([(x-45*k,y),(x-90*k,y+30*k+15*S(t*10))],fill=(170,180,205),width=int(16*k));d.line([(x+45*k,y),(x+90*k,y+30*k-15*S(t*10))],fill=(170,180,205),width=int(16*k))
+def sc_robot(im,d,u,t):
+    room(im,d,(20,60,90),(40,110,150),(60,80,95));fig(d,(330,1275),torso=-0.05,arms=((PI-0.5,0.2),(0.3,0.2)),legs=((0.12,0),(-0.12,0)))
+    bot(d,720,1390+8*S(t*6),1.3,t)
+    for i in range(4):
+        y=1180-((t*240+i*90)%380);d.rounded_rectangle([860,y,950,y+60],10,fill=(255,255,255,200));d.line([(875,y+20),(935,y+20)],fill=(80,80,90),width=5);d.line([(875,y+38),(915,y+38)],fill=(80,80,90),width=5)
+def sc_think(im,d,u,t):
+    room(im,d,(50,40,80),(90,70,130),(70,60,75));fig(d,(540,1275),torso=0.02,arms=((PI-0.3,-2.6),(0.3,0.2)),legs=((0.12,0),(-0.12,0)))
+    k=ease(u*2);r=70*k
+    if k>0:
+        for j in range(12):a=j*PI/6+t;d.line([(540+(r+30)*C(a),760+(r+30)*S(a)),(540+(r+60)*C(a),760+(r+60)*S(a))],fill=(255,220,90,int(255*k)),width=7)
+        ball(d,(540,760),r,(255,215,80));box(d,515,760+r-5,565,760+r+30,(150,150,160),5)
+def sc_clock(im,d,u,t):
+    room(im,d,(60,30,40),(120,60,70),(70,50,55));cx,cy=540,820;ball(d,(cx,cy),190,(240,240,245));d.ellipse([cx-165,cy-165,cx+165,cy+165],fill=(250,250,252))
+    for j in range(12):a=j*PI/6;d.line([(cx+140*S(a),cy-140*C(a)),(cx+160*S(a),cy-160*C(a))],fill=(40,40,50),width=6)
+    a=t*3;d.line([(cx,cy),(cx+130*S(a),cy-130*C(a))],fill=(220,40,40),width=8);a=t*0.3;d.line([(cx,cy),(cx+90*S(a),cy-90*C(a))],fill=(30,30,40),width=12)
+    fig(d,(540,1300),torso=0.6,arms=((0.4,0.3),(-0.1,0.2)),legs=((0.6,-1.0),(-0.3,0.8)))
+def sc_books(im,d,u,t):
+    room(im,d,(40,70,60),(80,120,100),(90,75,60))
+    for i,c in enumerate([(200,60,60),(60,120,200),(230,180,60),(90,170,90),(160,80,180)]):box(d,700,1500-(i+1)*55,960,1500-i*55-2,c,18)
+    def bk(d,J):
+        a=J['arm0'][1];b=J['arm1'][1];x=(a[0]+b[0])/2;y=(a[1]+b[1])/2;d.polygon([(x-80,y-20),(x,y),(x,y-110),(x-80,y-130)],fill=(250,250,240));d.polygon([(x+80,y-20),(x,y),(x,y-110),(x+80,y-130)],fill=(235,235,225))
+    fig(d,(420,1275),torso=0.05,arms=((-1.6,-0.9),(-1.4,-1.0)),legs=((0.12,0),(-0.12,0)),prop=bk)
+def sc_coins(im,d,u,t):
+    room(im,d,(20,50,40),(40,100,70),(60,70,60));jx,jy=760,1500;d.rounded_rectangle([jx-110,jy-260,jx+110,jy],30,fill=(200,230,255,120),outline=(230,240,255),width=6)
+    lvl=int(200*u);d.rounded_rectangle([jx-100,jy-10-lvl,jx+100,jy-10],20,fill=(240,190,40))
+    for i in range(5):y=(t*700+i*150)%520+700;ball(d,(jx+(i-2)*25,min(y,jy-lvl-20)),24,(250,200,50))
+    fig(d,(400,1275),torso=0.05,arms=((1.3,0.4),(0.3,0.2)),legs=((0.12,0),(-0.12,0)))
+SC=dict(laptop=sc_laptop,robot=sc_robot,think=sc_think,clock=sc_clock,books=sc_books,coins=sc_coins,alarm=sc_alarm,phone=sc_phone,drop=sc_drop,getup=sc_getup,walk=sc_walk,stairs=sc_stairs,lift=sc_lift,follow=sc_follow)
 KW=set(k.lower() for k in spec.get('keywords',[]));A1=(255,204,51)
 def caption(d,txt,a,tt):
     words=txt.split();size=86 if len(txt)<34 else 72;f=F(size);rows=[[]]
