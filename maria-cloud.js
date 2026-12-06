@@ -25,7 +25,7 @@ class MariaSocket{
      try{o=(await mariaApi({...this.extra,action:'tool',pin:this.pin,name:fc.name,args:fc.args})).response}catch(x){o={result:'error'}}
      if(fc.name==='save_report')this._text({type:'saved'});res.push({id:fc.id,name:fc.name,response:o||{result:'ok'}})}
     if(g.readyState===1)g.send(JSON.stringify({toolResponse:{functionResponses:res}}))}};
-  g.onclose=e=>{const was=this.readyState;if(was!==1&&this._custom&&!this._fallback&&!this._closed){this._fallback=true;this._text({type:'fallback'});this._go();return}this.readyState=3;if(was!==1)this._text({type:'error',msg:(e.reason||'Gemini se rabta nahi hua').slice(0,120)});this.onclose&&this.onclose()};
+  g.onclose=e=>{const was=this.readyState;if(was!==1&&this._custom&&!this._fallback&&!this._closed){this._fallback=true;this._text({type:'fallback'});this._go();return}this.readyState=3;if(was!==1)this._text({type:'error',msg:((e.reason||'Gemini se rabta nahi hua')+' ('+e.code+')').slice(0,140)});this.onclose&&this.onclose()};
   this._timer=setTimeout(()=>this.close(),5*60*1000)}
  send(buf){if(this.readyState!==1||!this.g||this.g.readyState!==1)return;const u=new Uint8Array(buf);let s='';
   for(let i=0;i<u.length;i+=0x8000)s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));
