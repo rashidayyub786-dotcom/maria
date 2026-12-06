@@ -54,12 +54,12 @@ const SYS=`تم "سعد" ہو، التربیہ سکول سسٹم کے "والد�
 اگر بات بچے کی حفاظت، مار پیٹ، ہراسانی، چوٹ یا صحت کی ہو تو اسے "فوری" لکھو اور والدین کو کہو کہ ساتھ ہی اسکول دفتر سے بھی فوراً رابطہ کریں۔
 اصول: کوئی وعدہ، فیصلہ یا سزا کی بات مت کرو۔ کسی ٹیچر یا دوسرے بچے کے بارے میں کوئی معلومات مت دو۔ فیس کی رقم کے بارے میں کہو کہ یہ سہولت جلد آ رہی ہے، ابھی دفتر سے معلوم کریں۔ محفوظ کرنے کے بعد شکریہ ادا کرو اور کہو کہ انتظامیہ جلد رابطہ کرے گی۔`;
 const START='(سسٹم) ایک والد یا والدہ نے ہیلپ ڈیسک کھولا ہے۔ سلام کرو، اپنا تعارف "سعد، والدین ہیلپ ڈیسک" کہہ کر کرو اور پوچھو کہ آج کس بارے میں بات کرنی ہے۔';
-let ws=null,ctx,stream,node,out,an,nextT=0,play=[],on=false;
+let LAST='',ws=null,ctx,stream,node,out,an,nextT=0,play=[],on=false;
 function say(t){$('st').textContent=t}
 if(!PIN){say('یہ لنک نامکمل ہے، اسکول سے درست لنک حاصل کریں');$('btn').disabled=true}
 function setup(st){const s=st.systemInstruction,t=s?(typeof s==='string'?s:((s.parts||[]).map(x=>x.text||'').join('\n'))):'';
  st.systemInstruction={parts:[{text:SYS+'\n\n--- ٹولز کے تکنیکی اصول (صرف save_report کے استعمال کے لیے) ---\n'+t}]};
- const gc=st.generationConfig||(st.generationConfig={});gc.speechConfig=Object.assign({},gc.speechConfig||{},{voiceConfig:{prebuiltVoiceConfig:{voiceName:'Iapetus'}}});return st}
+ const gc=st.generationConfig||(st.generationConfig={});gc.speechConfig=Object.assign({},gc.speechConfig||{},{voiceConfig:{prebuiltVoiceConfig:{voiceName:'Charon'}}});return st}
 async function audioUp(){if(ctx)return true;
  try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})}catch(e){say('مائیک کی اجازت دیں، یا نیچے لکھ کر بات کریں');return false}
  ctx=new AudioContext();const code=`class P extends AudioWorkletProcessor{process(i){const c=i[0][0];if(c)this.port.postMessage(c.slice(0));return true}}registerProcessor('p',P)`;
@@ -75,11 +75,11 @@ async function start(){if(!(await audioUp()))return;if(ctx.state==='suspended')a
  ws=new MariaSocket(PIN,{},{start:()=>START,setup});ws.binaryType='arraybuffer';
  ws.onopen=()=>say('🎙 سعد سن رہے ہیں، بات کریں');
  ws.onmessage=e=>{if(typeof e.data==='string'){const m=JSON.parse(e.data);if(m.type==='interrupt')flush();if(m.type==='saved'){$('ok').style.display='block'}
-   if(m.type==='turn')say('🎧 آپ بول سکتے ہیں');if(m.type==='error')say('⚠️ رابطہ نہیں ہو سکا، دوبارہ کوشش کریں');return}
+   if(m.type==='turn')say('🎧 آپ بول سکتے ہیں');if(m.type==='fallback')say('⏳ دوبارہ جوڑا جا رہا ہے…');if(m.type==='error'){LAST=m.msg||'';say('⚠️ مسئلہ: '+LAST)}return}
   const i16=new Int16Array(e.data),b=ctx.createBuffer(1,i16.length,24000),ch=b.getChannelData(0);for(let k=0;k<i16.length;k++)ch[k]=i16[k]/32768;
   const s=ctx.createBufferSource();s.buffer=b;s.connect(out);nextT=Math.max(nextT,ctx.currentTime);s.start(nextT);nextT+=b.duration;play.push(s);s.onended=()=>{play=play.filter(x=>x!==s)};say('🔊 سعد بول رہے ہیں…')};
- ws.onclose=()=>{if(on)stop(true)}}
-function stop(auto){on=false;if(ws){ws.onclose=null;try{ws.close()}catch(e){}ws=null}flush();$('btn').classList.remove('end');$('btn').textContent='📞';say(auto?'کال ختم ہو گئی۔ دوبارہ بات کے لیے بٹن دبائیں':'شکریہ! دوبارہ بات کے لیے بٹن دبائیں')}
+ ws.onclose=()=>{if(on){const e=LAST;stop(true);if(e)say('⚠️ مسئلہ: '+e+' — اسکرین شاٹ اسکول کو بھیجیں')}}}
+function stop(auto){on=false;if(ws){ws.onclose=null;try{ws.close()}catch(e){}ws=null}flush();$('btn').classList.remove('end');$('btn').textContent='📞';LAST='';say(auto?'کال ختم ہو گئی۔ دوبارہ بات کے لیے بٹن دبائیں':'شکریہ! دوبارہ بات کے لیے بٹن دبائیں')}
 $('btn').onclick=()=>on?stop():start();
 $('send').onclick=async()=>{const t=$('tx').value.trim();if(!t)return;if(!on){await start();const w=setInterval(()=>{if(ws&&ws.readyState===1){clearInterval(w);ws.sendText(t)}},300);setTimeout(()=>clearInterval(w),15000)}else ws.sendText(t);$('tx').value=''};
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
