@@ -1,190 +1,199 @@
 <!DOCTYPE html>
-<html lang="ur" dir="rtl"><head><meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Maria AI · AI Team for Schools</title>
-<meta name="description" content="Maria AI — Urdu voice AI team for Pakistani schools: daily staff reports, fee follow-up, parent WhatsApp reminders, social media. Free demo.">
-<meta property="og:title" content="Maria AI · آپ کے اسکول کی اپنی AI ٹیم">
-<meta property="og:description" content="روزانہ رپورٹس، فیس، والدین کو یاد دہانی اور سوشل میڈیا، سب اردو آواز میں۔ مفت ڈیمو لیں۔">
-<meta property="og:image" content="poster.jpg"><meta name="theme-color" content="#05070f">
+<title>Maria AI · The AI Team for Schools</title>
+<meta name="description" content="Maria AI is a voice-first AI team for schools: daily staff reports, fee follow-up, parent WhatsApp reminders and social media — speaking fluent Urdu. Request a free demo.">
+<meta property="og:title" content="Maria AI · The AI Team for Schools">
+<meta property="og:description" content="Daily reports, fee follow-up, parent reminders and social media — run by AI agents that speak Urdu. Free demo.">
+<meta property="og:image" content="poster.jpg"><meta name="theme-color" content="#eef4ff">
 <link rel="icon" href="../maria-icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Orbitron:wght@500;700;900&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Orbitron:wght@600;800&family=Noto+Nastaliq+Urdu:wght@600&display=swap" rel="stylesheet">
 <style>
-:root{--cy:#00e5ff;--vi:#8c5bff;--gold:#ffc83c;--wa:#25d366;--bg:#05070f;--glass:rgba(16,26,52,.55);--line:rgba(0,229,255,.22)}
+:root{--ink:#0d1b3e;--sub:#5a6a8c;--cy:#00b8e6;--vi:#7c4dff;--grad:linear-gradient(90deg,#0aa5e8,#7c4dff);--wa:#1fbf5c;--card:rgba(255,255,255,.78);--line:rgba(60,110,220,.16)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;overflow-x:hidden}
-body{background:var(--bg);color:#e8f1ff;font-family:"Noto Nastaliq Urdu",serif;line-height:2}
-#bgc{position:fixed;inset:0;z-index:-2}
-body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 80% -10%,#1d3f8a66,transparent 55%),radial-gradient(ellipse at 0% 100%,#5a22b044,transparent 55%)}
-.en{font-family:Poppins,sans-serif;direction:ltr;line-height:1.5}
+body{background:#f3f7ff;color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;line-height:1.6}
+#bgc{position:fixed;inset:0;z-index:-1}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:
+ radial-gradient(ellipse 60% 50% at 85% 0%,#bfe9ff 0%,transparent 70%),radial-gradient(ellipse 55% 45% at 0% 35%,#e3d8ff 0%,transparent 70%),
+ radial-gradient(ellipse 60% 50% at 70% 100%,#d4f3ff 0%,transparent 70%),#f5f8ff}
 a{color:inherit;text-decoration:none}
-.shell{max-width:1100px;margin:auto;padding:14px 16px 110px}
-header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 4px 14px}
-.brand{display:flex;align-items:center;gap:12px;direction:ltr}
-.brand .av{width:44px;height:44px;border-radius:50%;padding:2px;background:conic-gradient(var(--cy),var(--vi),var(--cy));animation:spin 6s linear infinite}
-.brand .av img{width:100%;height:100%;border-radius:50%;object-fit:cover;animation:spin 6s linear infinite reverse}
-.brand b{font-family:Orbitron;font-weight:900;font-size:20px;letter-spacing:3px}.brand b span{color:var(--cy)}
-.brand small{display:block;font-family:Poppins;font-size:10px;color:#7f98c2;letter-spacing:1.5px}
-.status{font-family:Poppins;font-size:11px;color:#9feaff;border:1px solid var(--line);border-radius:20px;padding:4px 12px;display:flex;align-items:center;gap:6px;direction:ltr}
-.status i{width:7px;height:7px;border-radius:50%;background:var(--wa);box-shadow:0 0 8px var(--wa);animation:blink 1.6s infinite}
+.ur{font-family:"Noto Nastaliq Urdu",serif;direction:rtl;line-height:2}
+.shell{max-width:1120px;margin:auto;padding:14px 18px 100px}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 2px 14px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .av{width:46px;height:46px;border-radius:50%;padding:2px;background:conic-gradient(#0aa5e8,#7c4dff,#0aa5e8);animation:spin 6s linear infinite;box-shadow:0 6px 18px #7c4dff33}
+.brand .av img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid #fff;animation:spin 6s linear infinite reverse}
+.brand b{font-family:Orbitron;font-weight:800;font-size:20px;letter-spacing:3px}.brand b span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand small{display:block;font-size:10.5px;color:var(--sub);letter-spacing:1.6px;font-weight:600}
+.status{font-size:11.5px;font-weight:600;color:#0a7a3d;background:#dff8ea;border:1px solid #b6ecc9;border-radius:20px;padding:5px 12px;display:flex;align-items:center;gap:7px}
+.status i{width:7px;height:7px;border-radius:50%;background:var(--wa);animation:blink 1.6s infinite}
 @keyframes blink{50%{opacity:.3}}@keyframes spin{to{transform:rotate(360deg)}}
-.tabs{display:flex;gap:6px;padding:6px;border-radius:18px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(14px);overflow-x:auto;scrollbar-width:none;position:sticky;top:8px;z-index:10}
+.tabs{display:flex;gap:6px;padding:6px;border-radius:18px;background:rgba(255,255,255,.7);border:1px solid var(--line);backdrop-filter:blur(14px);overflow-x:auto;scrollbar-width:none;position:sticky;top:8px;z-index:10;box-shadow:0 8px 30px #2b4c9a14}
 .tabs::-webkit-scrollbar{display:none}
-.tab{flex:1 0 auto;border:0;background:transparent;color:#9fb6d6;font-family:inherit;font-size:15px;padding:6px 14px;border-radius:13px;cursor:pointer;white-space:nowrap;transition:.25s}
-.tab.on{color:#fff;background:linear-gradient(90deg,#0091ea,var(--vi));box-shadow:0 0 18px #00e5ff55}
-.tab.cta{color:#06210f;background:var(--wa)}.tab.cta.on{color:#fff;box-shadow:0 0 18px #25d36688}
-.pane{display:none;margin-top:16px;animation:in .45s ease}.pane.on{display:block}
+.tab{flex:1 0 auto;border:0;background:transparent;color:var(--sub);font-family:inherit;font-weight:600;font-size:14.5px;padding:9px 16px;border-radius:13px;cursor:pointer;white-space:nowrap;transition:.25s}
+.tab:hover{color:var(--ink)}
+.tab.on{color:#fff;background:var(--grad);box-shadow:0 6px 18px #5b6cff44}
+.tab.cta{color:#fff;background:var(--wa)}.tab.cta.on{box-shadow:0 6px 18px #1fbf5c55}
+.pane{display:none;margin-top:18px;animation:in .45s ease}.pane.on{display:block}
 @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.card{background:var(--glass);border:1px solid var(--line);border-radius:22px;backdrop-filter:blur(14px);padding:20px;position:relative;overflow:hidden}
-.kicker{font-family:Orbitron;font-size:11px;letter-spacing:3px;color:var(--cy);direction:ltr;text-align:right}
-h1{font-size:clamp(28px,4.6vw,46px);line-height:1.85;margin:6px 0}
-h1 em{font-style:normal;background:linear-gradient(90deg,var(--cy),var(--vi));-webkit-background-clip:text;background-clip:text;color:transparent}
-h2{font-size:clamp(22px,3vw,30px);margin:0 0 4px}
-.muted{color:#9fb6d6;font-size:15.5px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:9px 22px;border-radius:40px;font-weight:700;border:0;cursor:pointer;font-family:inherit;font-size:16px;transition:.2s}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;backdrop-filter:blur(16px);padding:24px;position:relative;box-shadow:0 14px 40px #2b4c9a14}
+.kicker{font-family:Orbitron;font-size:11px;letter-spacing:3px;font-weight:600;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.1;margin:10px 0 12px;letter-spacing:-1px;font-weight:800}
+h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(24px,3vw,32px);margin:6px 0 6px;letter-spacing:-.5px;font-weight:800}
+.muted{color:var(--sub);font-size:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:40px;font-weight:700;border:0;cursor:pointer;font-family:inherit;font-size:15.5px;transition:.2s}
 .btn:active{transform:scale(.97)}
-.btn.wa{background:var(--wa);color:#fff;box-shadow:0 8px 24px #25d36655}
-.btn.gh{background:#ffffff0d;border:1px solid #ffffff26;color:#fff}
+.btn.wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px #1fbf5c44}
+.btn.pr{background:var(--grad);color:#fff;box-shadow:0 10px 24px #5b6cff44}
+.btn.gh{background:#fff;border:1px solid var(--line);color:var(--ink)}
 .home{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
-.stat{border:1px solid var(--line);border-radius:16px;padding:10px;text-align:center;background:#00e5ff08}
-.stat b{display:block;font-family:Orbitron;font-size:24px;color:var(--cy);line-height:1.4;text-shadow:0 0 12px #00e5ff88}
-.stat span{font-size:13px;color:#b8c9e6}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:#3b4fa0;background:#eef1ff;border:1px solid #d9dfff;border-radius:20px;padding:4px 12px}
+.chip .ur{font-size:13px;line-height:1.6}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}
+.stat{border:1px solid var(--line);border-radius:16px;padding:12px;text-align:center;background:#fff}
+.stat b{display:block;font-family:Orbitron;font-size:24px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:12.5px;color:var(--sub);font-weight:600}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
-.device{position:relative;margin:auto;width:min(270px,70vw);aspect-ratio:9/16;border-radius:32px;padding:9px;background:#070b18;border:1px solid #00e5ff88;box-shadow:0 0 50px #00e5ff33,0 0 100px #8c5bff22}
-.device video,.device img{width:100%;height:100%;object-fit:cover;border-radius:24px;display:block;background:#000}
-.agents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
-.ag{min-width:0;border:1px solid var(--line);border-radius:18px;padding:14px;background:linear-gradient(160deg,#0f1d40aa,#0a1228aa);transition:.25s}
-.ag:hover{border-color:var(--cy);box-shadow:0 0 24px #00e5ff33;transform:translateY(-3px)}
-.ag .top{display:flex;align-items:center;gap:10px}
-.ag .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:22px;background:radial-gradient(circle at 35% 30%,#fff,#8fd3ff);box-shadow:0 0 14px #00e5ff66;flex:none;line-height:1}
-.ag h3{margin:0;font-size:19px;line-height:1.6}.ag h3 small{display:block;font-family:Poppins;font-size:11px;color:var(--cy);font-weight:500;direction:ltr;text-align:right}
-.ag p{margin:6px 0 0;font-size:14.5px;color:#b8c9e6;line-height:1.95}
-.ag.host{grid-column:1/-1;display:flex;align-items:center;gap:16px;background:linear-gradient(120deg,#1a2e66cc,#2b1766cc)}
-.ag.host img{width:74px;height:74px;border-radius:50%;border:2px solid var(--vi);box-shadow:0 0 24px #8c5bff99;flex:none}
-.soon{font-family:Poppins;font-size:10px;color:var(--gold);border:1px solid #ffc83c66;border-radius:10px;padding:0 8px;margin-right:auto}
-.dash{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
-.shots{display:flex;gap:12px;justify-content:center}
-.shots .device{width:min(180px,40vw);border-radius:24px;padding:6px}.shots .device img{border-radius:18px}
-.steps{display:grid;gap:10px}
-.step{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:10px 14px;background:#00e5ff06}
-.step b{font-family:Orbitron;font-size:20px;color:var(--cy);min-width:30px;text-align:center;line-height:1.9}
-.step h3{margin:0;font-size:17px;line-height:1.8}.step p{margin:0;color:#b8c9e6;font-size:14.5px}
-.bens{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
-.ben{border:1px solid var(--line);border-radius:14px;padding:8px 14px;font-size:15.5px;display:flex;gap:10px;align-items:center}.ben i{font-style:normal;color:var(--wa);font-family:Poppins}
-.proof{display:flex;gap:16px;align-items:center;margin-top:14px;border-color:#25d36655}
-.proof img{width:84px;flex:none;filter:drop-shadow(0 0 14px #ffc83c66)}
-.proof h3{margin:0;color:var(--gold);font-size:19px}
-.form{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
-.form label{font-size:14px;color:#9fb6d6;display:block}
-.form input,.form select{width:100%;margin-top:2px;padding:10px 12px;border-radius:12px;border:1px solid #00e5ff40;background:#030612aa;color:#fff;font-size:16px;font-family:Poppins;outline:none}
-.form input:focus{border-color:var(--cy);box-shadow:0 0 12px #00e5ff44}
+.device{position:relative;margin:auto;width:min(270px,70vw);aspect-ratio:9/16;border-radius:34px;padding:9px;background:#0b1226;box-shadow:0 30px 60px #2b4c9a40,0 0 0 1px #ffffff inset}
+.device video,.device img{width:100%;height:100%;object-fit:cover;border-radius:26px;display:block;background:#000}
+
+.agents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.ag{min-width:0;border:1px solid var(--line);border-radius:20px;padding:18px;background:#fff;transition:.25s}
+.ag:hover{transform:translateY(-4px);box-shadow:0 16px 34px #2b4c9a22;border-color:#7c4dff55}
+.ag .top{display:flex;align-items:center;gap:12px}
+.ag .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:23px;background:linear-gradient(135deg,#e2f5ff,#efe8ff);flex:none;line-height:1}
+.ag h3{margin:0;font-size:18px;line-height:1.25}.ag h3 small{display:block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:var(--vi);margin-top:2px}
+.ag p{margin:10px 0 0;font-size:14.5px;color:var(--sub)}
+.ag.host{grid-column:1/-1;display:flex;align-items:center;gap:18px;background:linear-gradient(120deg,#eaf7ff,#f1ebff)}
+.ag.host img{width:82px;height:82px;border-radius:50%;border:3px solid #fff;box-shadow:0 10px 24px #7c4dff44;flex:none}
+.ag .ur{font-size:14px;color:#6b5bd6;margin-left:6px}
+.soon{font-size:10.5px;font-weight:700;color:#b07800;background:#fff4d6;border-radius:10px;padding:2px 9px;margin-left:auto}
+.dash{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center}
+.shots{display:flex;gap:14px;justify-content:center}
+.shots .device{width:min(185px,40vw);border-radius:26px;padding:6px}.shots .device img{border-radius:20px}.shots .device:after{display:none}
+.steps{display:grid;gap:10px;margin-top:14px}
+.step{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:12px 16px;background:#fff}
+.step b{font-family:Orbitron;font-size:18px;min-width:30px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.step h3{margin:0;font-size:16px}.step p{margin:2px 0 0;color:var(--sub);font-size:14.5px}
+.bens{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.ben{border:1px solid var(--line);border-radius:16px;padding:14px 16px;background:#fff}
+.ben i{font-style:normal;font-size:22px}.ben h3{margin:6px 0 2px;font-size:16px}.ben p{margin:0;color:var(--sub);font-size:14px}
+.proof{display:flex;gap:18px;align-items:center;margin-top:16px;background:linear-gradient(120deg,#effcf4,#eef6ff)}
+.proof img{width:84px;flex:none;filter:drop-shadow(0 8px 14px #e0a00055)}
+.proof h3{margin:0;font-size:18px}
+.schools{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin-top:12px}
+.sch{border:1px solid var(--line);border-radius:18px;padding:14px 8px;text-align:center;background:#fff}
+.sch img{width:64px;height:64px;object-fit:contain;border-radius:50%;background:#fff;padding:4px;box-shadow:0 6px 16px #2b4c9a22}
+.sch .ini{width:64px;height:64px;margin:auto;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--grad);font-size:20px}
+.sch b{display:block;font-size:13px;line-height:1.35;margin-top:8px}.sch span{font-size:11.5px;color:var(--sub)}
+.sch .bd{display:inline-block;margin-top:5px;font-size:10px;font-weight:700;padding:1px 9px;border-radius:10px;background:#dff8ea;color:#0a7a3d}.sch .bd.demo{background:#e7f2ff;color:#1565c0}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.form label{font-size:13px;font-weight:600;color:var(--sub);display:block}
+.form input,.form select{width:100%;margin-top:4px;padding:12px 14px;border-radius:12px;border:1px solid #d3ddf3;background:#fff;color:var(--ink);font-size:16px;font-family:inherit;outline:none;transition:.2s}
+.form input:focus,.form select:focus{border-color:#7c4dff;box-shadow:0 0 0 4px #7c4dff1f}
 .full{grid-column:1/-1}
-.drop{border:1.5px dashed #00e5ff66;border-radius:14px;padding:12px;display:flex!important;align-items:center;gap:12px;cursor:pointer;background:#00e5ff08;color:#cfe8ff!important}
-.drop img{width:54px;height:54px;border-radius:12px;background:#fff;object-fit:contain;display:none}
-.msg{font-size:14px;color:#ff9e9e;min-height:20px}
-.contact{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
-.schools{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:12px}
-.sch{border:1px solid var(--line);border-radius:16px;padding:12px 8px;text-align:center;background:#00e5ff06}
-.sch img{width:64px;height:64px;object-fit:contain;border-radius:50%;background:#fff;padding:4px;box-shadow:0 0 14px #00e5ff44}
-.sch .ini{width:64px;height:64px;margin:auto;border-radius:50%;display:grid;place-items:center;font-family:Poppins;font-weight:700;color:var(--cy);border:2px solid var(--cy);font-size:20px}
-.sch b{display:block;font-family:Poppins;font-size:12.5px;line-height:1.4;margin-top:8px;direction:ltr}.sch span{font-size:11px;color:#8fa6c8;font-family:Poppins}
-.sch .bd{display:inline-block;margin-top:4px;font-size:10px;font-family:Poppins;padding:0 8px;border-radius:10px;background:#25d36622;color:var(--wa)}.sch .bd.demo{background:#00e5ff1a;color:var(--cy)}
-footer{text-align:center;color:#6f84a8;font-size:12px;margin-top:22px}
-.fab{position:fixed;bottom:18px;left:18px;z-index:20;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px #25d36688;animation:pulse 2s infinite}
+.drop{border:1.5px dashed #9fb3e6;border-radius:14px;padding:14px;display:flex!important;align-items:center;gap:12px;cursor:pointer;background:#f7f9ff;color:var(--ink)!important;font-size:14px!important}
+.drop img{width:54px;height:54px;border-radius:12px;background:#fff;object-fit:contain;display:none;border:1px solid #e3e8f5}
+.msg{font-size:14px;color:#d93025;min-height:20px;font-weight:600}
+.contact{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px}
+footer{text-align:center;color:#7a88a8;font-size:12.5px;margin-top:24px}
+.fab{position:fixed;bottom:18px;right:18px;z-index:20;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 24px #1fbf5c66;animation:pulse 2s infinite}
 .fab svg{width:28px;height:28px;fill:#fff}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 0 #25d36699}70%{box-shadow:0 0 0 16px #25d36600}}
-@media(max-width:800px){.home,.dash{grid-template-columns:1fr}.home>.card:first-child{text-align:center}.cta{justify-content:center}.kicker{text-align:center}
- .agents{grid-template-columns:repeat(2,minmax(0,1fr))}.ag .top{flex-direction:column;text-align:center}.ag h3 small{text-align:center}.ag p{text-align:center}.soon{margin:0}.ag.host{flex-direction:column;text-align:center}.bens,.form{grid-template-columns:1fr}.proof{flex-direction:column;text-align:center}
- .ag p{font-size:13.5px}.tab{font-size:14px;padding:5px 11px}.status{display:none}}
-@media(max-width:380px){.agents{grid-template-columns:1fr}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 #1fbf5c88}70%{box-shadow:0 0 0 16px #1fbf5c00}}
+@media(max-width:820px){.home,.dash{grid-template-columns:1fr}.home>.card:first-child{text-align:center}.cta{justify-content:center}
+ .agents{grid-template-columns:repeat(2,minmax(0,1fr))}.ag.host{flex-direction:column;text-align:center}.bens{grid-template-columns:1fr 1fr}.form{grid-template-columns:1fr}.proof{flex-direction:column;text-align:center}
+ .tab{font-size:13.5px;padding:8px 12px}.status{display:none}.card{padding:18px}}
+@media(max-width:420px){.agents,.bens{grid-template-columns:1fr}}
 </style></head><body>
 <canvas id="bgc"></canvas>
 <div class="shell">
 <header>
- <div class="brand"><div class="av"><img src="../avatar.jpg" alt=""></div><div><b>MARIA<span> AI</span></b><small>AI TEAM FOR SCHOOLS</small></div></div>
- <div class="status"><i></i>SYSTEM ONLINE</div>
+ <div class="brand"><div class="av"><img src="../avatar.jpg" alt=""></div><div><b>MARIA <span>AI</span></b><small>AI TEAM FOR SCHOOLS</small></div></div>
+ <div class="status"><i></i>All systems online</div>
 </header>
 
 <nav class="tabs">
- <button class="tab on" data-p="home">ہوم</button>
- <button class="tab" data-p="team">AI ٹیم</button>
- <button class="tab" data-p="dash">ڈیش بورڈ</button>
- <button class="tab" data-p="why">فائدے</button>
- <button class="tab cta" data-p="demo">مفت ڈیمو</button>
+ <button class="tab on" data-p="home">Home</button>
+ <button class="tab" data-p="team">AI Team</button>
+ <button class="tab" data-p="dash">Dashboard</button>
+ <button class="tab" data-p="why">Why Maria</button>
+ <button class="tab cta" data-p="demo">Free Demo</button>
 </nav>
 
 <section class="pane on" id="home"><div class="home">
  <div class="card">
-  <div class="kicker">URDU VOICE · AI AGENTS · MOBILE</div>
-  <h1>آپ کے اسکول کی اپنی <em>AI ٹیم</em></h1>
-  <p class="muted">ماریا اور اس کے ایجنٹس روزانہ رپورٹ، فیس، والدین کو یاد دہانی اور سوشل میڈیا سنبھالتے ہیں۔ آپ صرف بولیں، کام ہو جاتا ہے۔</p>
-  <div class="stats"><div class="stat"><b>6</b><span>AI ایجنٹس</span></div><div class="stat"><b>100%</b><span>اردو آواز</span></div><div class="stat"><b>24/7</b><span>صرف موبائل</span></div></div>
-  <div class="cta"><button class="btn wa" data-go="demo">✦ مفت ڈیمو لیں</button><button class="btn gh" data-go="team">ٹیم دیکھیں</button></div>
+  <span class="chip">🎙 Voice-first · Speaks <span class="ur">اردو</span></span>
+  <h1>Your school's own <em>AI team.</em></h1>
+  <p class="muted">Maria and her agents handle daily staff reports, fee follow-up, parent reminders and social media — all by voice, from your phone. You speak, the work gets done.</p>
+  <div class="stats"><div class="stat"><b>6</b><span>AI agents</span></div><div class="stat"><b>100%</b><span>Urdu voice</span></div><div class="stat"><b>0</b><span>software to install</span></div></div>
+  <div class="cta"><button class="btn pr" data-go="demo">Get a free demo →</button><button class="btn gh" data-go="team">Meet the team</button></div>
  </div>
  <div class="card" style="display:grid;place-items:center"><div class="device"><video src="promo.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video></div></div>
 </div></section>
 
 <section class="pane" id="team"><div class="card">
- <div class="kicker">MEET THE AGENTS</div><h2>ماریا کی AI ٹیم</h2><p class="muted" style="margin:0">ہر ایجنٹ کی اپنی آواز اور اپنا کام۔ روزانہ ایک میٹنگ میں سب رپورٹ دیتے ہیں</p>
+ <span class="kicker">MEET THE AGENTS</span><h2>One host. Six specialists.</h2><p class="muted" style="margin:0">Every agent has its own voice and job. Each morning they report to you in a short voice meeting.</p>
  <div class="agents">
-  <div class="ag host"><img src="../avatar.jpg" alt=""><div><h3>ماریا<small>HOST · AI CHIEF OF STAFF</small></h3><p>میٹنگ شروع کرتی ہیں اور ٹیم کو تیار کرتی ہیں۔ آپ "اگلا" کہیں تو اگلا ایجنٹ خود آ جاتا ہے، اور آپ کے دیے کام محفوظ رہتے ہیں۔</p></div></div>
-  <div class="ag"><div class="top"><div class="ic">📝</div><h3>احمد<small>REPORT AGENT</small></h3></div><p>ٹیچرز کی آواز والی روزانہ رپورٹس کا خلاصہ: مسائل، شکایات اور کس نے رپورٹ نہیں دی۔</p></div>
-  <div class="ag"><div class="top"><div class="ic">💰</div><h3>حسن<small>FEE AGENT</small></h3></div><p>آج کی وصولی، بقایا فیملیز اور پرانے بقایا جات کی واضح تصویر۔</p></div>
-  <div class="ag"><div class="top"><div class="ic">👨‍👩‍👧</div><h3>عمر<small>PARENTS AGENT</small></h3></div><p>ہر فیملی کے لیے عزت بھرا یاد دہانی پیغام تیار، ایک ٹیپ میں واٹس ایپ پر۔</p></div>
-  <div class="ag"><div class="top"><div class="ic">▶️</div><h3>زین<small>SOCIAL MEDIA AGENT</small></h3></div><p>فیس بک اور یوٹیوب کے لیے روزانہ پوسٹ آئیڈیاز اور کیپشن، تاکہ داخلے بڑھیں۔</p></div>
-  <div class="ag"><div class="top"><div class="ic">🎬</div><h3>علی<small>VIDEO AGENT</small></h3></div><p>داخلہ مہم، نتائج اور تقریبات کی ریلز، اردو آواز اور کیپشن کے ساتھ۔</p></div>
-  <div class="ag"><div class="top"><div class="ic">🎒</div><h3>بلال<small>ADMISSION AGENT</small></h3><span class="soon">SOON</span></div><p>داخلے کی انکوائریز کا جواب اور فالو اپ۔</p></div>
+  <div class="ag host"><img src="../avatar.jpg" alt=""><div><h3>Maria <span class="ur">ماریا</span><small>HOST · AI CHIEF OF STAFF</small></h3><p>Opens the meeting, gets the team ready and keeps track of every instruction you give. Say “next” and the next agent takes over.</p></div></div>
+  <div class="ag"><div class="top"><div class="ic">📝</div><h3>Ahmed<small>REPORT AGENT</small></h3></div><p>Summarises teachers' daily voice reports — issues, complaints and who hasn't reported yet.</p></div>
+  <div class="ag"><div class="top"><div class="ic">💰</div><h3>Hassan<small>FEE AGENT</small></h3></div><p>Today's collection, pending families and long-overdue balances at a glance.</p></div>
+  <div class="ag"><div class="top"><div class="ic">👨‍👩‍👧</div><h3>Umar<small>PARENTS AGENT</small></h3></div><p>A respectful, personalised reminder for every family — sent on WhatsApp in one tap.</p></div>
+  <div class="ag"><div class="top"><div class="ic">📣</div><h3>Zain<small>SOCIAL MEDIA AGENT</small></h3></div><p>Daily post ideas and captions for Facebook and YouTube that build trust and admissions.</p></div>
+  <div class="ag"><div class="top"><div class="ic">🎬</div><h3>Ali<small>VIDEO AGENT</small></h3></div><p>Admission, results and event reels with Urdu voice-over and captions.</p></div>
+  <div class="ag"><div class="top"><div class="ic">🎒</div><h3>Bilal<small>ADMISSION AGENT</small></h3><span class="soon">SOON</span></div><p>Answers admission enquiries and follows up with interested parents.</p></div>
  </div></div></section>
 
 <section class="pane" id="dash"><div class="card"><div class="dash">
  <div class="shots"><div class="device"><img src="panel.jpg" alt="Maria panel"></div><div class="device"><img src="dash.jpg" alt="Team meeting"></div></div>
  <div>
-  <div class="kicker">PRINCIPAL DASHBOARD</div><h2>ایک ڈیش بورڈ، پورا اسکول</h2>
-  <p class="muted">نہ کمپیوٹر، نہ سافٹ ویئر انسٹال۔ موبائل پر لنک کھولیں، ہوم اسکرین پر ایپ کی طرح لگا لیں۔</p>
+  <span class="kicker">PRINCIPAL DASHBOARD</span><h2>One dashboard. Your whole school.</h2>
+  <p class="muted" style="margin:0">No computer, no installation. Open the link on your phone and add it to your home screen like an app.</p>
   <div class="steps">
-   <div class="step"><b>01</b><div><h3>ٹیچرز رپورٹ بولتے ہیں</h3><p>ہر ٹیچر اپنی PIN سے ماریا کو اردو میں روزانہ رپورٹ دیتا ہے۔</p></div></div>
-   <div class="step"><b>02</b><div><h3>آپ میٹنگ کھولتے ہیں</h3><p>ماریا میٹنگ شروع کرتی ہیں، ہر ایجنٹ اپنی رپورٹ سناتا ہے۔</p></div></div>
-   <div class="step"><b>03</b><div><h3>آپ حکم دیتے ہیں</h3><p>کام محفوظ ہو جاتے ہیں، والدین کے پیغام تیار ملتے ہیں۔</p></div></div>
+   <div class="step"><b>01</b><div><h3>Teachers report by voice</h3><p>Each teacher uses a personal PIN and tells Maria the day's report in Urdu.</p></div></div>
+   <div class="step"><b>02</b><div><h3>You open the meeting</h3><p>Maria starts the meeting and each agent briefs you in its own voice.</p></div></div>
+   <div class="step"><b>03</b><div><h3>You give instructions</h3><p>Tasks are saved, parent messages are ready to send, content is prepared.</p></div></div>
   </div>
  </div></div></div></section>
 
 <section class="pane" id="why"><div class="card">
- <div class="kicker">WHY MARIA</div><h2>آپ کو کیا ملے گا</h2>
+ <span class="kicker">WHY MARIA</span><h2>Built for real schools.</h2>
  <div class="bens">
-  <div class="ben"><i>✓</i>روزانہ گھنٹوں کی بچت، ساری معلومات ایک جگہ</div>
-  <div class="ben"><i>✓</i>مکمل اردو، ہر ایجنٹ کی الگ آواز</div>
-  <div class="ben"><i>✓</i>فیس کی بہتر وصولی، والدین سے عزت والا رابطہ</div>
-  <div class="ben"><i>✓</i>آپ کے اسکول کا نام اور لوگو</div>
-  <div class="ben"><i>✓</i>ہر اسکول کا ڈیٹا الگ اور محفوظ</div>
-  <div class="ben"><i>✓</i>ایک سے زیادہ کیمپس کے لیے بھی</div>
+  <div class="ben"><i>⏱</i><h3>Hours saved daily</h3><p>Everything you need in one short meeting.</p></div>
+  <div class="ben"><i>🗣</i><h3>Native Urdu voice</h3><p>Natural conversation, a distinct voice per agent.</p></div>
+  <div class="ben"><i>💳</i><h3>Better fee recovery</h3><p>Polite, consistent follow-up with every family.</p></div>
+  <div class="ben"><i>🏫</i><h3>Your brand</h3><p>Your school's name and logo throughout.</p></div>
+  <div class="ben"><i>🔒</i><h3>Private by design</h3><p>Each school's data is kept separate.</p></div>
+  <div class="ben"><i>🏢</i><h3>Multi-campus</h3><p>One view across all your branches.</p></div>
  </div>
- <div class="card proof"><img src="../logo3d.png" alt="ATSS"><div><h3>التربیہ سکول سسٹم میں روزانہ چل رہا ہے</h3><p class="muted" style="margin:0">ہری پور کے تین کیمپسز میں ماریا روز کی رپورٹس، فیس اور والدین کے رابطے سنبھال رہی ہے۔ اب آپ کے اسکول کے لیے بھی۔</p></div></div>
- <div id="schwrap" style="margin-top:16px"><div class="kicker">SCHOOLS USING MARIA</div><h2 style="font-size:22px">ماریا استعمال کرنے والے اسکول</h2><div class="schools" id="schools"></div></div>
+ <div class="card proof"><img src="../logo3d.png" alt="ATSS"><div><h3>Running daily at Al-Tarbiyyah School System</h3><p class="muted" style="margin:4px 0 0">Across three campuses in Haripur, Maria handles daily reports, fees and parent communication — built by a school, for schools.</p></div></div>
+ <div id="schwrap" style="margin-top:20px"><span class="kicker">SCHOOLS USING MARIA</span><h2 style="font-size:22px">Trusted by schools</h2><div class="schools" id="schools"></div></div>
 </div></section>
 
 <section class="pane" id="demo"><div class="card">
- <div class="kicker">REQUEST FREE DEMO</div><h2>مفت ڈیمو کی درخواست</h2>
- <p class="muted" style="margin:0">تفصیل بھریں اور بھیجیں۔ منظوری کے بعد آپ کے اسکول کے نام اور لوگو والا ڈیمو لنک آپ کے واٹس ایپ پر آ جائے گا۔</p>
+ <span class="kicker">REQUEST A FREE DEMO</span><h2>See Maria working for your school.</h2>
+ <p class="muted" style="margin:0">Fill in your details. Once approved, a demo link with your school's name and logo is sent to your WhatsApp.</p>
  <div class="form">
-  <div class="full"><label>اسکول کا نام</label><input id="f_s" maxlength="60" placeholder="e.g. City Grammar School"></div>
-  <div><label>پرنسپل / مالک کا نام</label><input id="f_p" maxlength="40"></div>
-  <div><label>واٹس ایپ نمبر</label><input id="f_w" inputmode="tel" maxlength="16" placeholder="03xx-xxxxxxx"></div>
-  <div><label>شہر</label><input id="f_c" maxlength="30"></div>
-  <div><label>کیمپس</label><select id="f_k"><option>1</option><option>2</option><option>3</option><option>4+</option></select></div>
-  <label class="drop full" for="f_l"><img id="f_prev" alt=""><span id="f_lt">📤 اسکول کا لوگو اپلوڈ کریں (اختیاری)</span></label><input id="f_l" type="file" accept="image/*" hidden>
+  <div class="full"><label>School name</label><input id="f_s" maxlength="60" placeholder="e.g. City Grammar School"></div>
+  <div><label>Principal / owner name</label><input id="f_p" maxlength="40"></div>
+  <div><label>WhatsApp number</label><input id="f_w" inputmode="tel" maxlength="16" placeholder="03xx-xxxxxxx"></div>
+  <div><label>City</label><input id="f_c" maxlength="30"></div>
+  <div><label>Campuses</label><select id="f_k"><option>1</option><option>2</option><option>3</option><option>4+</option></select></div>
+  <label class="drop full" for="f_l"><img id="f_prev" alt=""><span id="f_lt">📤 Upload your school logo (optional)</span></label><input id="f_l" type="file" accept="image/*" hidden>
   <div class="full msg" id="f_msg"></div>
-  <div class="full"><button class="btn wa" id="f_go" style="width:100%">✦ درخواست بھیجیں</button></div>
+  <div class="full"><button class="btn wa" id="f_go" style="width:100%">Send request on WhatsApp</button></div>
  </div>
- <div class="contact"><a class="btn gh" data-wa href="#">💬 <span class="en">0334-3832766</span></a><a class="btn gh" href="tel:03169199383">📞 <span class="en">0316-9199383</span></a></div>
+ <div class="contact"><a class="btn gh" data-wa href="#">💬 WhatsApp 0334-3832766</a><a class="btn gh" href="tel:03169199383">📞 Call 0316-9199383</a></div>
 </div></section>
 
-<footer class="en">© 2026 Maria AI · by Al-Tarbiyyah School System, Haripur</footer>
+<footer>© 2026 Maria AI · by Al-Tarbiyyah School System, Haripur, Pakistan</footer>
 </div>
 <a class="fab" data-wa href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg></a>
 <script>
 const OWNER='923343832766',PANEL=new URL('../panel.html',location.href).href,$=id=>document.getElementById(id);
-document.querySelectorAll('[data-wa]').forEach(a=>{a.href='https://wa.me/'+OWNER+'?text='+encodeURIComponent('السلام علیکم! Maria AI کے بارے میں معلومات چاہیے۔');a.target='_blank'});
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href='https://wa.me/'+OWNER+'?text='+encodeURIComponent('Hello! I would like to know more about Maria AI for my school.');a.target='_blank'});
 function go(p){document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.p===p));document.querySelectorAll('.pane').forEach(x=>x.classList.toggle('on',x.id===p));
  if(p!=='home'){const v=document.querySelector('#home video');v&&v.pause()}history.replaceState(null,'','#'+p);scrollTo({top:0,behavior:'smooth'})}
 document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>go(t.dataset.p));document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
@@ -192,22 +201,22 @@ const h=location.hash.slice(1);if(h&&$(h))go(h);
 let LOGO='';
 $('f_l').onchange=e=>{const f=e.target.files[0];if(!f)return;const im=new Image();im.onload=()=>{const s=Math.min(1,110/Math.max(im.width,im.height)),c=document.createElement('canvas');
  c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);
- LOGO=c.toDataURL('image/jpeg',.6);$('f_prev').src=LOGO;$('f_prev').style.display='block';$('f_lt').textContent='✅ لوگو شامل ہو گیا'};im.src=URL.createObjectURL(f)};
+ LOGO=c.toDataURL('image/jpeg',.6);$('f_prev').src=LOGO;$('f_prev').style.display='block';$('f_lt').textContent='✅ Logo added'};im.src=URL.createObjectURL(f)};
 const b64=s=>btoa(unescape(encodeURIComponent(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
 $('f_go').onclick=()=>{const s=$('f_s').value.trim(),p=$('f_p').value.trim(),w=$('f_w').value.replace(/[^\d+]/g,''),c=$('f_c').value.trim(),k=$('f_k').value;
- if(!s||!p||w.length<10){$('f_msg').style.color='#ff9e9e';$('f_msg').textContent='براہ کرم اسکول کا نام، اپنا نام اور درست واٹس ایپ نمبر لکھیں۔';return}
+ if(!s||!p||w.length<10){$('f_msg').style.color='#d93025';$('f_msg').textContent='Please enter the school name, your name and a valid WhatsApp number.';return}
  const link=PANEL+'#req='+b64(JSON.stringify({s,p,w,c,k,l:LOGO}));
- const t=`🆕 *Maria AI · ڈیمو کی درخواست*\n\n🏫 اسکول: ${s}\n👤 پرنسپل: ${p}\n📱 واٹس ایپ: ${w}\n📍 شہر: ${c||'-'}\n🏢 کیمپس: ${k}\n🖼 لوگو: ${LOGO?'شامل ہے':'نہیں'}\n\n✅ منظوری کا لنک (صرف ایڈمن کے لیے):\n${link}`;
- open('https://wa.me/'+OWNER+'?text='+encodeURIComponent(t),'_blank');$('f_msg').style.color='#7dffb0';$('f_msg').textContent='✅ واٹس ایپ کھل گیا ہے، پیغام بھیج دیں۔ منظوری کے بعد ڈیمو لنک آپ کو مل جائے گا۔'};
+ const t=`🆕 *Maria AI · Demo request*\n\n🏫 School: ${s}\n👤 Principal: ${p}\n📱 WhatsApp: ${w}\n📍 City: ${c||'-'}\n🏢 Campuses: ${k}\n🖼 Logo: ${LOGO?'attached':'no'}\n\n✅ Approval link (admin only):\n${link}`;
+ open('https://wa.me/'+OWNER+'?text='+encodeURIComponent(t),'_blank');$('f_msg').style.color='#0a7a3d';$('f_msg').textContent='✅ WhatsApp opened — just press send. Your demo link will arrive after approval.'};
 fetch('../data/schools.json?'+Date.now()).then(r=>r.json()).then(d=>{const L=$('schools');(d.schools||[]).forEach(x=>{const e=document.createElement('div');e.className='sch';
  const ini=(x.name||'').split(/\s+/).map(w=>w[0]).join('').slice(0,3).toUpperCase();
  e.innerHTML=(x.logo?'<img alt="">':'<div class="ini"></div>')+'<b></b><span></span><br><span class="bd"></span>';
  if(x.logo)e.querySelector('img').src=x.logo;else e.querySelector('.ini').textContent=ini;
  e.querySelector('b').textContent=x.name;e.querySelector('span').textContent=x.city||'';const bd=e.querySelector('.bd');bd.textContent=x.status==='live'?'● LIVE':'DEMO';if(x.status!=='live')bd.classList.add('demo');L.appendChild(e)})}).catch(()=>{$('schwrap').style.display='none'});
-const cv=$('bgc'),g=cv.getContext('2d');let P=[];function rs(){cv.width=innerWidth;cv.height=innerHeight;P=Array.from({length:Math.min(60,Math.round(innerWidth/18))},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25}))}
+const cv=$('bgc'),g=cv.getContext('2d');let P=[];function rs(){cv.width=innerWidth;cv.height=innerHeight;P=Array.from({length:Math.min(50,Math.round(innerWidth/22))},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25}))}
 rs();addEventListener('resize',rs);
-(function f(){g.clearRect(0,0,cv.width,cv.height);for(const a of P){a.x=(a.x+a.vx+cv.width)%cv.width;a.y=(a.y+a.vy+cv.height)%cv.height;g.fillStyle='#00e5ff88';g.fillRect(a.x,a.y,1.6,1.6)}
- for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const d=Math.hypot(P[i].x-P[j].x,P[i].y-P[j].y);if(d<120){g.strokeStyle=`rgba(0,229,255,${.12*(1-d/120)})`;g.beginPath();g.moveTo(P[i].x,P[i].y);g.lineTo(P[j].x,P[j].y);g.stroke()}}
+(function f(){g.clearRect(0,0,cv.width,cv.height);for(const a of P){a.x=(a.x+a.vx+cv.width)%cv.width;a.y=(a.y+a.vy+cv.height)%cv.height;g.fillStyle='rgba(90,110,255,.35)';g.beginPath();g.arc(a.x,a.y,1.8,0,7);g.fill()}
+ for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const d=Math.hypot(P[i].x-P[j].x,P[i].y-P[j].y);if(d<130){g.strokeStyle=`rgba(90,120,255,${.14*(1-d/130)})`;g.beginPath();g.moveTo(P[i].x,P[i].y);g.lineTo(P[j].x,P[j].y);g.stroke()}}
  requestAnimationFrame(f)})();
 </script>
 </body></html>
