@@ -88,6 +88,18 @@
       "title": "Copy-Paste AI = Zero Learning 🧠",
       "hook": "You copied the AI answer. Did you learn anything?",
       "why": "سادہ 'Day' AI ٹپس کو صرف 20 سے 182 ویوز ملے، اس لیے AI کو سوچ اور عادت سے جوڑیں"
+    },
+    {
+      "id": "Y1206-6",
+      "title": "Your Phone Knows Your Habits Better Than You 📱",
+      "hook": "Check your screen time. That number is your real priority.",
+      "why": "عادت + ٹیک کا ملاپ، 'AI Won't Replace You' (1,067) اور ڈسپلن Shorts کی طرز پر"
+    },
+    {
+      "id": "Y1206-7",
+      "title": "Ask AI This One Question Before You Study 📚",
+      "hook": "Stop asking AI for answers. Ask it to quiz you.",
+      "why": "طلبہ والی AI ٹپ کو mindset کے ساتھ جوڑا تاکہ 'Day' سیریز سے بہتر چلے"
     }
   ],
   "scripts": [
@@ -133,5 +145,12 @@
     "url": "https://www.youtube.com/watch?v=4T8hzL2isnU",
     "status": "public",
     "date": "2026-12-06"
-  }
+  },
+  "requests": [
+    {
+      "topic": "AI Can Plan It. Only You Can Do It.",
+      "note": "Script Y1206-2 tayyar hai; agli 7 PM upload ke liye. Rashid sahib topic badalna chahein to yeh request badal dein.",
+      "from_task": "45659087"
+    }
+  ]
 }
