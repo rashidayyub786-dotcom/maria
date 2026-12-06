@@ -103,7 +103,10 @@ pre{background:rgba(2,10,28,.75);border:1px solid rgba(0,229,255,.15)}
  <div id="t2" class="hide"><div class="card"><b>🔔 Not reported yet</b>
   <div class="muted">Each button opens a ready reminder message in WhatsApp. Add phone numbers in the "Staff PINs" tab.</div><div id="miss"></div></div></div>
 
- <div id="t3" class="hide"><div class="card"><b>👥 Personal PIN for each staff member</b>
+ <div id="t3" class="hide"><div class="card"><b>🧑‍💼 Parents Help Desk link</b><div class="muted">Create a staff PIN named "Parents Desk" below, enter it here, then share the link with parents.</div>
+ <div style="display:flex;gap:8px;margin-top:8px"><input id="pdk" inputmode="numeric" placeholder="Parents Desk PIN" style="flex:1"><button class="btn sm" id="pdgo">Make link</button></div>
+ <pre id="pdout" class="hide" dir="auto"></pre><div id="pdact" class="hide"><button class="btn wa sm" id="pdwa">📲 Share on WhatsApp</button></div></div>
+ <div class="card"><b>👥 Personal PIN for each staff member</b>
   <div class="muted">With this PIN Maria recognises the caller and does not ask their name. The old shared staff PIN still works. ✔ = must report daily. Press 📲 PIN to send a staff member their PIN on WhatsApp (save first).</div>
   <table><thead><tr><th>Name</th><th>Role</th><th>Campus</th><th>WhatsApp</th><th>PIN</th><th>✔</th><th></th></tr></thead><tbody id="st"></tbody></table>
   <div style="margin-top:8px"><button class="btn gray sm" id="add">+ Add</button> <button class="btn" id="savest">Save</button> <span id="stmsg" class="muted"></span></div></div></div>
@@ -240,6 +243,10 @@ async function loadDemos(){const r=await api('demo_list');await webLoad();const 
    if(a==='wa'){location.href='https://wa.me/?text='+encodeURIComponent(dguide({...d,days:Math.max(1,Math.ceil(d.left_h/24))}));return}
    if(a==='demo_end'&&!confirm('End this demo now?'))return;const y=await api(a,{code:d.code});if(!y.ok)alert(y.msg);loadDemos()});L.appendChild(x)})}
 
+let pdmsg='';$('pdgo').onclick=()=>{const k=$('pdk').value.trim();if(!k){alert('Enter the PIN');return}const L=APP+'parents.html?k='+encodeURIComponent(k);
+ pdmsg=`السلام علیکم محترم والدین!\nالتربیہ سکول سسٹم کا *والدین ہیلپ ڈیسک* اب آن لائن ہے۔ اپنی شکایت یا مشورہ سعد سے اردو میں بول کر یا لکھ کر بتائیں، آپ کی بات سیدھی انتظامیہ تک پہنچے گی۔\n\n🔗 ${L}`;
+ $('pdout').textContent=pdmsg;$('pdout').classList.remove('hide');$('pdact').classList.remove('hide')};
+$('pdwa').onclick=()=>location.href='https://wa.me/?text='+encodeURIComponent(pdmsg);
 // ---- website schools list (data/schools.json via GitHub) ----
 let WEB=new Set();const GHU='https://api.github.com/repos/rashidayyub786-dotcom/maria/contents/data/schools.json';
 async function webLoad(){try{const d=await (await fetch('data/schools.json?'+Date.now())).json();WEB=new Set((d.schools||[]).map(x=>x.code).filter(Boolean))}catch(e){}}

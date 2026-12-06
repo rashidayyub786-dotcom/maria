@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1a3a">
+<title>والدین ہیلپ ڈیسک · التربیہ سکول سسٹم</title>
+<link rel="icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:"Noto Nastaliq Urdu",Tahoma,serif;color:#0d1b3e;background:linear-gradient(180deg,#eaf4ff,#f6f1ff);line-height:2}
+.app{max-width:520px;margin:auto;padding:16px 16px 40px;text-align:center}
+.hd{display:flex;align-items:center;gap:12px;justify-content:center}
+.hd img{width:64px}
+.hd b{font-size:22px;display:block;line-height:1.6}.hd small{font-family:Tahoma;font-size:11px;color:#5a6a8c;letter-spacing:1px}
+.card{background:#fff;border-radius:24px;padding:20px;margin-top:16px;box-shadow:0 14px 40px #2b4c9a1a;border:1px solid #dfe7fb}
+h1{font-size:26px;margin:4px 0}
+.muted{color:#5a6a8c;font-size:15px}
+.orb{width:150px;height:150px;margin:14px auto 6px;border-radius:50%;display:grid;place-items:center;font-size:64px;background:radial-gradient(circle at 35% 30%,#fff,#bfe3ff 60%,#9b8cff);box-shadow:0 12px 30px #5b6cff44;transition:.15s}
+.orb.talk{box-shadow:0 0 0 10px #00b8e622,0 0 50px #00b8e6aa}
+#st{font-size:16px;min-height:34px;color:#3b4fa0}
+.call{width:84px;height:84px;border-radius:50%;border:0;background:#1fbf5c;color:#fff;font-size:34px;box-shadow:0 10px 26px #1fbf5c66;cursor:pointer;margin-top:6px}
+.call.end{background:#e53935;box-shadow:0 10px 26px #e5393566}
+.row{display:flex;gap:8px;margin-top:14px}
+.row input{flex:1;padding:12px 14px;border-radius:14px;border:1px solid #cfd9f2;font-family:inherit;font-size:15px;direction:rtl}
+.row button{border:0;border-radius:14px;padding:0 18px;background:linear-gradient(90deg,#0aa5e8,#7c4dff);color:#fff;font-family:inherit;font-size:15px}
+.ok{background:#e6f9ee;border:1px solid #b6ecc9;color:#0a7a3d;border-radius:14px;padding:10px;margin-top:12px;display:none}
+.note{font-size:13px;color:#7a88a8;margin-top:14px}
+ul{text-align:right;color:#5a6a8c;font-size:15px;margin:8px 0 0;padding-right:20px}
+</style></head><body><div class="app">
+<div class="hd"><img src="logo3d.png" alt=""><div><b>التربیہ سکول سسٹم</b><small>PARENTS HELP DESK</small></div></div>
+<div class="card">
+ <h1>والدین ہیلپ ڈیسک</h1>
+ <div class="muted">سعد سے اردو میں بات کریں، اپنی شکایت یا مشورہ بتائیں۔ آپ کی بات سیدھی انتظامیہ تک پہنچے گی۔</div>
+ <div class="orb" id="orb">🧑‍💼</div>
+ <div id="st">بات شروع کرنے کے لیے سبز بٹن دبائیں</div>
+ <button class="call" id="btn" aria-label="call">📞</button>
+ <div class="row"><input id="tx" placeholder="یا یہاں لکھ کر بھیجیں…"><button id="send">بھیجیں</button></div>
+ <div class="ok" id="ok">✅ آپ کی بات محفوظ ہو گئی ہے اور انتظامیہ تک پہنچ گئی ہے۔ شکریہ!</div>
+</div>
+<div class="card" style="text-align:right">
+ <b>آپ یہاں یہ بتا سکتے ہیں:</b>
+ <ul><li>پڑھائی، ہوم ورک یا ڈائری سے متعلق شکایت</li><li>ٹرانسپورٹ، صفائی یا ڈسپلن کا مسئلہ</li><li>اسکول کو بہتر بنانے کا مشورہ</li></ul>
+ <div class="note">فیس کی معلومات جلد اسی ڈیسک پر دستیاب ہوں گی۔ فوری معاملے کے لیے اسکول دفتر سے رابطہ کریں۔</div>
+</div>
+</div>
+<script src="config.js"></script><script src="maria-cloud.js"></script>
+<script>
+const $=id=>document.getElementById(id),Q=new URLSearchParams(location.search);
+const PIN=Q.get('k')||localStorage.getItem('pdesk_k')||'';if(Q.get('k'))localStorage.setItem('pdesk_k',Q.get('k'));
+const SYS=`تم "سعد" ہو، التربیہ سکول سسٹم کے "والدین ہیلپ ڈیسک" کے نمائندے۔ تم مرد ہو، ہمیشہ مذکر صیغے بولو۔ تم ماریا یا اسٹاف رپورٹ اسسٹنٹ نہیں ہو۔ تم والدین سے بات کر رہے ہو، ٹیچر سے نہیں۔
+بہت عزت، نرمی اور ہمدردی سے مختصر جملوں میں اردو میں بات کرو۔ ایک وقت میں ایک ہی سوال پوچھو۔
+کام: والد/والدہ کی شکایت یا مشورہ سن کر یہ معلومات لو: والد/والدہ کا نام، بچے کا نام، کلاس اور سیکشن، کیمپس (گرلز، بوائز یا مونٹیسوری)، رابطہ نمبر (اگر دینا چاہیں)، اور مسئلہ کی پوری تفصیل۔
+آخر میں مختصر خلاصہ سنا کر تصدیق لو، پھر save_report ٹول کال کرو۔ رپورٹ کا متن اس طرح شروع ہو: "شکایت والدین | " پھر "فوری" یا "عام"، پھر سب معلومات۔
+اگر بات بچے کی حفاظت، مار پیٹ، ہراسانی، چوٹ یا صحت کی ہو تو اسے "فوری" لکھو اور والدین کو کہو کہ ساتھ ہی اسکول دفتر سے بھی فوراً رابطہ کریں۔
+اصول: کوئی وعدہ، فیصلہ یا سزا کی بات مت کرو۔ کسی ٹیچر یا دوسرے بچے کے بارے میں کوئی معلومات مت دو۔ فیس کی رقم کے بارے میں کہو کہ یہ سہولت جلد آ رہی ہے، ابھی دفتر سے معلوم کریں۔ محفوظ کرنے کے بعد شکریہ ادا کرو اور کہو کہ انتظامیہ جلد رابطہ کرے گی۔`;
+const START='(سسٹم) ایک والد یا والدہ نے ہیلپ ڈیسک کھولا ہے۔ سلام کرو، اپنا تعارف "سعد، والدین ہیلپ ڈیسک" کہہ کر کرو اور پوچھو کہ آج کس بارے میں بات کرنی ہے۔';
+let ws=null,ctx,stream,node,out,an,nextT=0,play=[],on=false;
+function say(t){$('st').textContent=t}
+if(!PIN){say('یہ لنک نامکمل ہے، اسکول سے درست لنک حاصل کریں');$('btn').disabled=true}
+function setup(st){const s=st.systemInstruction,t=s?(typeof s==='string'?s:((s.parts||[]).map(x=>x.text||'').join('\n'))):'';
+ st.systemInstruction={parts:[{text:SYS+'\n\n--- ٹولز کے تکنیکی اصول (صرف save_report کے استعمال کے لیے) ---\n'+t}]};
+ const gc=st.generationConfig||(st.generationConfig={});gc.speechConfig=Object.assign({},gc.speechConfig||{},{voiceConfig:{prebuiltVoiceConfig:{voiceName:'Iapetus'}}});return st}
+async function audioUp(){if(ctx)return true;
+ try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})}catch(e){say('مائیک کی اجازت دیں، یا نیچے لکھ کر بات کریں');return false}
+ ctx=new AudioContext();const code=`class P extends AudioWorkletProcessor{process(i){const c=i[0][0];if(c)this.port.postMessage(c.slice(0));return true}}registerProcessor('p',P)`;
+ await ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([code],{type:'application/javascript'})));
+ const src=ctx.createMediaStreamSource(stream);node=new AudioWorkletNode(ctx,'p');out=ctx.createGain();an=ctx.createAnalyser();an.fftSize=256;out.connect(an);an.connect(ctx.destination);
+ const ratio=ctx.sampleRate/16000;let buf=[];
+ node.port.onmessage=e=>{const d=e.data;for(let i=0;i<d.length/ratio;i++)buf.push(d[Math.floor(i*ratio)]);
+  if(buf.length>=1600&&ws&&ws.readyState===1){const o=new Int16Array(buf.length);for(let i=0;i<buf.length;i++)o[i]=Math.max(-1,Math.min(1,buf[i]))*32767;ws.send(o.buffer);buf=[]}};
+ src.connect(node);(function lp(){if(!ctx)return;const d=new Uint8Array(an.fftSize);an.getByteTimeDomainData(d);let s=0;for(const v of d){const x=(v-128)/128;s+=x*x}
+  $('orb').classList.toggle('talk',Math.sqrt(s/d.length)>.02);requestAnimationFrame(lp)})();return true}
+function flush(){play.forEach(s=>{try{s.stop()}catch(x){}});play=[];nextT=0}
+async function start(){if(!(await audioUp()))return;if(ctx.state==='suspended')await ctx.resume();on=true;$('btn').classList.add('end');$('btn').textContent='✖';say('رابطہ ہو رہا ہے…');
+ ws=new MariaSocket(PIN,{},{start:()=>START,setup});ws.binaryType='arraybuffer';
+ ws.onopen=()=>say('🎙 سعد سن رہے ہیں، بات کریں');
+ ws.onmessage=e=>{if(typeof e.data==='string'){const m=JSON.parse(e.data);if(m.type==='interrupt')flush();if(m.type==='saved'){$('ok').style.display='block'}
+   if(m.type==='turn')say('🎧 آپ بول سکتے ہیں');if(m.type==='error')say('⚠️ رابطہ نہیں ہو سکا، دوبارہ کوشش کریں');return}
+  const i16=new Int16Array(e.data),b=ctx.createBuffer(1,i16.length,24000),ch=b.getChannelData(0);for(let k=0;k<i16.length;k++)ch[k]=i16[k]/32768;
+  const s=ctx.createBufferSource();s.buffer=b;s.connect(out);nextT=Math.max(nextT,ctx.currentTime);s.start(nextT);nextT+=b.duration;play.push(s);s.onended=()=>{play=play.filter(x=>x!==s)};say('🔊 سعد بول رہے ہیں…')};
+ ws.onclose=()=>{if(on)stop(true)}}
+function stop(auto){on=false;if(ws){ws.onclose=null;try{ws.close()}catch(e){}ws=null}flush();$('btn').classList.remove('end');$('btn').textContent='📞';say(auto?'کال ختم ہو گئی۔ دوبارہ بات کے لیے بٹن دبائیں':'شکریہ! دوبارہ بات کے لیے بٹن دبائیں')}
+$('btn').onclick=()=>on?stop():start();
+$('send').onclick=async()=>{const t=$('tx').value.trim();if(!t)return;if(!on){await start();const w=setInterval(()=>{if(ws&&ws.readyState===1){clearInterval(w);ws.sendText(t)}},300);setTimeout(()=>clearInterval(w),15000)}else ws.sendText(t);$('tx').value=''};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
