@@ -86,6 +86,11 @@ html,body{margin:0;min-height:100%;background:radial-gradient(1200px 700px at 50
 <script>
 const $=id=>document.getElementById(id);
 let PIN=sessionStorage.getItem('maria_pin')||'',YT=null,PR=null;
+// ===== Demo mode (other schools): meeting.html?d=CODE =====
+const DEMO=new URLSearchParams(location.search).get('d')||'';let OWNER='راشد صاحب',DM=null;
+if(DEMO){PIN=sessionStorage.getItem('demo_pin_'+DEMO)||'';}
+const dmLoad=async()=>{try{DM=DM||await (await fetch('data/demo.json?'+Date.now())).json();return{ok:true,...DM}}catch(e){return{ok:false,msg:'Demo data not available'}}};
+const fx=x=>DEMO?String(x).split('راشد صاحب').join(OWNER):x;
 const DONE=JSON.parse(localStorage.getItem('yt_done')||'[]');
 const ytLoad=async()=>{try{const d=await (await fetch('data/youtube.json?'+Date.now())).json();YT=d;return{ok:true,...d}}catch(e){return{ok:false,msg:"Today's YouTube data is not ready yet"}}};
 const prLoad=async()=>{try{const d=await (await fetch('data/parents.json?'+Date.now())).json();PR=d;return{ok:true,...d}}catch(e){return{ok:true}}};
@@ -106,14 +111,26 @@ const AGENTS=[
   focus:d=>`تم "والدین ایجنٹ" ہو اور بقایا فیس والے والدین کو یاد دہانی بھجواتے ہو۔ فیس رجسٹر ${d.date||''} کو تازہ ہوا ہے۔ مختصر بتاؤ کہ نیچے "Reminder List" بٹن سے پرائیویٹ شیٹ کھلے گی، جس میں ہر فیملی کی بقایا اور وصول شدہ فیس لکھی ہے، سب سے زیادہ بقایا والے اوپر ہیں، اور ہر فیملی کے آگے WhatsApp بٹن ہے۔ کوئی نام، رقم یا گنتی خود سے مت بتاؤ۔`,
   acts:[['📋 Reminder List','pr_sheet']]},
  {id:'admission',nm:'بلال',name:'Bilal',en:'Admission Agent',ic:'🎒',ready:false}];
+if(DEMO){const A=id=>AGENTS.find(a=>a.id===id),NOTE=' یہ ڈیمو ہے، اس لیے یہ نمونے کا ڈیٹا ہے؛ اصل سسٹم میں اسکول کا اپنا ڈیٹا روزانہ خود آئے گا۔';
+ Object.assign(A('fee'),{load:dmLoad,acts:[['📋 Reminder List','dm_parents']],focus:d=>'تم "فیس ایجنٹ" ہو۔ صرف فیس کی بات کرو۔ یہ نمونے کی صورتحال مختصر بتاؤ:\n'+d.fee+'\nپھر بتاؤ کہ ہر فیملی کی تفصیل نیچے "Reminder List" میں ہے۔'+NOTE});
+ Object.assign(A('parents'),{load:dmLoad,acts:[['📋 Reminder List','dm_parents']],focus:d=>'تم "والدین ایجنٹ" ہو اور بقایا فیس والے والدین کے لیے پیار بھرے، عزت والے یاد دہانی پیغامات تیار کرتے ہو۔ نیچے "Reminder List" میں '+d.parents.length+' فیملیز کے تیار پیغامات ہیں، ہر ایک کے ساتھ WhatsApp بٹن ہے، بس ایک ٹیپ اور پیغام چلا جاتا ہے۔ یہ 3 جملوں میں بتاؤ۔'+NOTE});
+ Object.assign(A('youtube'),{en:'Social Media Agent',load:dmLoad,acts:[["💡 Today's Post Ideas",'dm_ideas']],focus:d=>'تم "سوشل میڈیا ایجنٹ" ہو اور اسکول کے فیس بک پیج اور یوٹیوب کے لیے روزانہ پوسٹس کے آئیڈیاز اور کیپشن تیار کرتے ہو، تاکہ داخلے بڑھیں اور والدین کا اعتماد بنے۔ آج کے آئیڈیاز:\n'+d.ideas.map((x,i)=>(i+1)+'. '+x.title).join('\n')+'\nمختصر بتاؤ اور کہو کہ تفصیل نیچے بٹن میں ہے۔'+NOTE});
+ Object.assign(A('editor'),{en:'Video Agent',load:dmLoad,acts:[],focus:d=>'تم "ویڈیو ایجنٹ" ہو۔ تم اسکول کی پروموشن کے لیے ریلز اور ویڈیوز بناتے ہو: داخلہ مہم، نتائج، تقریبات اور طلبہ کی کامیابیاں، اردو آواز اور کیپشن کے ساتھ۔ 3 جملوں میں بتاؤ کہ آج کون سی ویڈیو تیار کرنے کا ارادہ ہے: '+d.video+NOTE});
+ $('pin').placeholder='Principal PIN';}
 const RULES='\n\nمیٹنگ کے اصول: یہ ٹیم اپڈیٹ میٹنگ ہے، مالک راشد صاحب ہیں اور میزبان ماریا ہیں۔ اپنی بات 4-5 مختصر جملوں میں اردو میں کہو۔ پھر پوچھو "سر کوئی حکم؟"۔ اگر سر پچھلے ایجنٹ سے بات کرنا چاہیں تو back_agent کال کرو۔ اگر سر کوئی کام یا یاد دہانی دیں تو اسے task/reminder کے طور پر محفوظ کرو اور تصدیق کرو۔ جب سر کہیں کہ اور کوئی کام نہیں، یا "ٹھیک ہے"، "آگے"، "اگلا"، "next" کہیں، تو کہو "شکریہ سر" اور فوراً next_agent فنکشن کال کرو۔ اگر سر میٹنگ ختم کرنے کا کہیں تو end_meeting کال کرو۔';
 const ready=AGENTS.map((a,i)=>a.ready?i:-1).filter(i=>i>=0);
 const nameList=ready.map(i=>AGENTS[i].nm+' ('+AGENTS[i].en+')').join('، ');
 
 AGENTS.forEach((a,i)=>{const t=document.createElement('div');t.className='tile'+(a.ready?'':' soon');t.id='a_'+a.id;
  t.innerHTML=`<div class="orb">${a.ic}</div><span class="nm">${a.name}</span><span class="en">${a.en}</span>`;t.onclick=()=>jump(i);$('grid').appendChild(t)});
+if(DEMO){document.querySelector('.bar a.ic').href='demo.html?d='+encodeURIComponent(DEMO);
+ mariaApi({action:'demo_info',code:DEMO}).then(d=>{if(!d.ok||d.status!=='active'){document.body.innerHTML='<div style="min-height:100vh;display:grid;place-items:center;color:#eaf2ff;text-align:center;padding:24px"><h2>'+(d.status==='khatam'?'This demo has ended':'Demo not available')+'</h2></div>';return}
+  OWNER='پرنسپل صاحب';document.querySelector('.coinlbl').textContent=d.school.toUpperCase();document.title='Maria · '+d.school;
+  if(d.logo)document.querySelector('.coin .face img').src=d.logo;document.querySelector('.coin .back span').textContent=d.school.split(/\s+/).map(w=>w[0]).join('').slice(0,4).toUpperCase()}).catch(()=>{})}
 if(!PIN){$('login').classList.remove('hide');$('room').classList.add('hide')}
-$('go').onclick=async()=>{const p=$('pin').value.trim();const r=await mariaApi({action:'data',pin:p}).catch(()=>({ok:false,msg:'Internet problem'}));
+$('go').onclick=async()=>{const p=$('pin').value.trim();if(!p)return;
+ if(DEMO){PIN=p;sessionStorage.setItem('demo_pin_'+DEMO,p);$('login').classList.add('hide');$('room').classList.remove('hide');return}
+ const r=await mariaApi({action:'data',pin:p}).catch(()=>({ok:false,msg:'Internet problem'}));
  if(!r.ok){$('lmsg').textContent=r.msg||'Wrong PIN';return}PIN=p;sessionStorage.setItem('maria_pin',p);$('login').classList.add('hide');$('room').classList.remove('hide')};
 
 // ===== audio =====
@@ -165,8 +182,8 @@ async function run(k){const had=!!ws;si=k;const s=steps[k];if(!s)return;cur=s;cl
   sysText=`تم ماریا نہیں ہو۔ تمہارا نام ${a.nm} ہے، تم مرد ہو اور راشد صاحب کی ٹیم کے "${a.en}" ہو۔ ہمیشہ مذکر صیغے بولو (مثلاً "میں بتاتا ہوں")۔ اپنا تعارف "${a.nm}، ${a.en}" کہہ کر کرو۔ ماریا کی پوری روزانہ رپورٹ کبھی مت سناؤ، صرف اپنے شعبے کی بات کرو۔`;
   focus=f+RULES;say(label,'Connecting...')}
  if(had)await new Promise(r=>setTimeout(r,400));if(si!==myStep)return;
- ws=new MariaSocket(PIN,{},{start:b=>sysText+'\n\n'+focus+'\n\n(پس منظر کی معلومات — صرف ضرورت کے مطابق استعمال کرو، پوری مت سناؤ:)\n'+b,
-  setup:mkSetup(sysText+'\n'+focus,voice,decls),tools});
+ ws=new MariaSocket(PIN,DEMO?{demo:DEMO}:{},{start:b=>fx(sysText+'\n\n'+focus)+'\n\n(پس منظر کی معلومات — صرف ضرورت کے مطابق استعمال کرو، پوری مت سناؤ:)\n'+b,
+  setup:mkSetup(fx(sysText+'\n'+focus),voice,decls),tools});
  ws.binaryType='arraybuffer';
  ws.onopen=()=>say(label,'🎙 Live — speak anytime to give instructions');
  ws.onmessage=e=>{if(typeof e.data==='string'){const m=JSON.parse(e.data);
@@ -189,12 +206,14 @@ function endAll(){on=false;closeWs();clearInterval(tmI);try{stream.getTracks().f
 
 // ===== agent actions =====
 async function doAct(a,act){const L=a.name+' · '+a.en;
+ if(act==='dm_parents'&&DM){showList(DM.parents.map(p=>({title:p.name+' · '+p.cls+' · بقایا Rs '+p.due,why:p.msg,status:'wa',wa:'https://wa.me/?text='+encodeURIComponent(p.msg)})));say(L,'📋 Sample list — tap “WhatsApp ✉” to send');return}
+ if(act==='dm_ideas'&&DM){showList(DM.ideas.map(x=>({title:x.title,why:x.why,status:'idea',script:x.caption,hook:x.hook})));say(L,'💡 '+DM.ideas.length+' post ideas below');return}
  if(act==='pr_sheet'){if(PR&&PR.sheet){window.open(PR.sheet,'_blank');say(L,'📋 Opening sheet — tap “WhatsApp ✉” to send a ready message')}return}
  if(act==='yt_video'){const v=YT&&YT.video;if(v&&v.url){say(L,'🎬 '+v.title+' — '+(v.status==='public'?'Public':'Private, goes public at 1 PM'));window.open(v.url,'_blank')}else say(L,"Today's video is not ready yet");return}
  if(YT){const it=(act==='yt_ideas'?YT.ideas:YT.scripts)||[];showList(it.map(x=>({...x,status:DONE.includes(x.id)?'done':(x.script?'script':'idea')})));
   say(L,'📋 '+it.length+(act==='yt_ideas'?' ideas':' scripts')+' below');
   if(ws&&ws.sendText)ws.sendText('(سسٹم اطلاع) سر نے یہ فہرست کھولی ہے:\n'+it.map((x,i)=>(i+1)+'. '+x.title).join('\n')+'\nانہیں 2-3 جملوں میں مختصر بتاؤ۔')}}
-const STL={idea:'💡 Idea',script:'✍️ Script ready',done:'✅ Uploaded'};
+const STL={wa:'💬 Ready',idea:'💡 Idea',script:'✍️ Script ready',done:'✅ Uploaded'};
 function showList(items){const L=$('list');L.innerHTML=items&&items.length?'':'<div class="it">Nothing yet</div>';
  (items||[]).forEach(x=>{const d=document.createElement('div');d.className='it';
   d.innerHTML=`<span class="st"></span> <b></b><div class="why ur"></div>${x.script?'<details><summary>View script</summary><pre></pre></details>':''}<div style="margin-top:4px"></div>`;
@@ -202,7 +221,8 @@ function showList(items){const L=$('list');L.innerHTML=items&&items.length?'':'<
   if(x.script)d.querySelector('pre').textContent=`HOOK: ${x.hook}\n\n${x.script}\n\n— ON SCREEN —\n${x.onscreen||''}\n\n— DESCRIPTION —\n${x.description||''}\n\n${x.tags||''}`;
   const bx=d.lastElementChild;
   if(x.script){const c=document.createElement('button');c.textContent='📋 Copy';c.onclick=()=>{navigator.clipboard.writeText(x.title+'\n\n'+d.querySelector('pre').textContent);c.textContent='✅'};bx.appendChild(c)}
-  if(x.status!=='done'){const k=document.createElement('button');k.textContent='✔ Done';k.onclick=()=>{DONE.push(x.id);localStorage.setItem('yt_done',JSON.stringify(DONE));d.querySelector('.st').textContent=STL.done;k.remove()};bx.appendChild(k)}
+  if(x.wa){const w=document.createElement('a');w.href=x.wa;w.target='_blank';w.textContent='WhatsApp ✉';w.style.cssText='color:#25d366;font-weight:700;margin-left:8px';bx.appendChild(w)}
+  if(x.status!=='done'&&!x.wa&&!DEMO){const k=document.createElement('button');k.textContent='✔ Done';k.onclick=()=>{DONE.push(x.id);localStorage.setItem('yt_done',JSON.stringify(DONE));d.querySelector('.st').textContent=STL.done;k.remove()};bx.appendChild(k)}
   L.appendChild(d)})}
 
 // ===== controls =====

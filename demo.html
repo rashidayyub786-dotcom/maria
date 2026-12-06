@@ -69,11 +69,13 @@ input{font-size:18px;padding:8px}.call{width:62px;height:62px;margin:8px auto 2p
  <button class="call" id="btn" aria-label="call"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></button>
  <div class="hint" id="hint">Start call</div>
 </div>
+<a id="tmeet" href="#" style="display:inline-block;margin:14px auto 0;padding:10px 18px;border-radius:22px;background:#ffffff14;border:1px solid #3cc8ff66;color:#cfe8ff;text-decoration:none;font-size:14px">👥 Team Meeting (Principal)</a>
 <div class="foot">© 2026 Al-Tarbiyyah School System (ATSS) · Haripur · AI Daily Report System</div>
 <script src="config.js"></script><script src="maria-cloud.js"></script>
 <script>
 const DEMO=new URLSearchParams(location.search).get('d')||localStorage.getItem('maria_demo')||'';
 if(DEMO)localStorage.setItem('maria_demo',DEMO);
+document.addEventListener('DOMContentLoaded',()=>{const t=document.getElementById('tmeet');if(t)t.href='meeting.html?d='+encodeURIComponent(DEMO)});
 document.addEventListener('DOMContentLoaded',async()=>{const q=s=>document.querySelector(s);let d;
  try{d=await mariaApi({action:'demo_info',code:DEMO})}catch(e){d={ok:false,msg:'Internet problem'}}
  if(!d.ok||d.status!=='active'){document.body.innerHTML=`<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#eaf2ff;font-family:Tahoma;padding:24px"><div><h2>${d.school||''}</h2><h1 style="color:#ffd54f">${d.ok?(d.status==='band'?'Demo paused':'Demo has ended'):(d.msg||'Demo not found')}</h1><p style="font-size:18px;line-height:1.9">Maria AI Assistant آپ کو کیسی لگی؟<br>مکمل ورژن کے لیے ہم سے رابطہ کریں۔</p></div></div>`;return}
