@@ -4,44 +4,74 @@
 <meta name="theme-color" content="#0b1a3a">
 <title>والدین ہیلپ ڈیسک · التربیہ سکول سسٹم</title>
 <link rel="icon" href="icon-192.png">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Plus+Jakarta+Sans:wght@600;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;font-family:"Noto Nastaliq Urdu",Tahoma,serif;color:#0d1b3e;background:linear-gradient(180deg,#eaf4ff,#f6f1ff);line-height:2}
-.app{max-width:520px;margin:auto;padding:16px 16px 40px;text-align:center}
-.hd{display:flex;align-items:center;gap:12px;justify-content:center}
-.hd img{width:64px}
-.hd b{font-size:22px;display:block;line-height:1.6}.hd small{font-family:Tahoma;font-size:11px;color:#5a6a8c;letter-spacing:1px}
-.card{background:#fff;border-radius:24px;padding:20px;margin-top:16px;box-shadow:0 14px 40px #2b4c9a1a;border:1px solid #dfe7fb}
-h1{font-size:26px;margin:4px 0}
-.muted{color:#5a6a8c;font-size:15px}
-.orb{width:150px;height:150px;margin:14px auto 6px;border-radius:50%;display:grid;place-items:center;font-size:64px;background:radial-gradient(circle at 35% 30%,#fff,#bfe3ff 60%,#9b8cff);box-shadow:0 12px 30px #5b6cff44;transition:.15s}
-.orb.talk{box-shadow:0 0 0 10px #00b8e622,0 0 50px #00b8e6aa}
-#st{font-size:16px;min-height:34px;color:#3b4fa0}
-.call{width:84px;height:84px;border-radius:50%;border:0;background:#1fbf5c;color:#fff;font-size:34px;box-shadow:0 10px 26px #1fbf5c66;cursor:pointer;margin-top:6px}
-.call.end{background:#e53935;box-shadow:0 10px 26px #e5393566}
-.row{display:flex;gap:8px;margin-top:14px}
-.row input{flex:1;padding:12px 14px;border-radius:14px;border:1px solid #cfd9f2;font-family:inherit;font-size:15px;direction:rtl}
-.row button{border:0;border-radius:14px;padding:0 18px;background:linear-gradient(90deg,#0aa5e8,#7c4dff);color:#fff;font-family:inherit;font-size:15px}
-.ok{background:#e6f9ee;border:1px solid #b6ecc9;color:#0a7a3d;border-radius:14px;padding:10px;margin-top:12px;display:none}
-.note{font-size:13px;color:#7a88a8;margin-top:14px}
-ul{text-align:right;color:#5a6a8c;font-size:15px;margin:8px 0 0;padding-right:20px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden}
+body{font-family:"Noto Nastaliq Urdu",Tahoma,serif;color:#0d1b3e;background:linear-gradient(180deg,#eef4ff,#f5f0ff)}
+.app{max-width:480px;margin:auto;height:100dvh;display:flex;flex-direction:column;padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px}
+.en{font-family:"Plus Jakarta Sans",sans-serif;direction:ltr}
+/* hero */
+.hero{position:relative;border-radius:24px;padding:14px 12px 12px;color:#fff;text-align:center;overflow:hidden;flex:none;
+ background:radial-gradient(circle at 50% 0%,#24489a 0%,#0e1f4d 55%,#070f2a 100%);box-shadow:0 14px 34px #0e1f4d55}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#3cc8ff10 0 1px,transparent 1px 32px),repeating-linear-gradient(0deg,#3cc8ff10 0 1px,transparent 1px 32px)}
+.coinwrap{position:relative;width:82px;height:82px;margin:10px auto 6px;transform-style:preserve-3d;perspective:600px}
+.ring{position:absolute;inset:-8px;border-radius:50%;border:2px solid #3cc8ff88;box-shadow:0 0 16px #3cc8ff66;animation:spin 6s linear infinite}
+.ring.r2{inset:-16px;border:1px dashed #b06bff99;animation-duration:10s;animation-direction:reverse}
+.ring.r3{inset:-3px;border:3px solid transparent;border-top-color:#ffd23f;border-bottom-color:#ffd23f;animation-duration:2.5s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.coin{position:absolute;inset:0;transform-style:preserve-3d;animation:flip 7s linear infinite}
+@keyframes flip{to{transform:rotateY(360deg)}}
+.face{position:absolute;inset:0;border-radius:50%;backface-visibility:hidden;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 30%,#fff,#dfe9ff 45%,#9fb4e8);box-shadow:0 0 26px #3cc8ff99,inset 0 -6px 14px #0004}
+.face img{width:80%}.face.back{transform:rotateY(180deg);background:radial-gradient(circle at 35% 30%,#2b3d7a,#0d1534)}
+.face.back span{font-family:"Plus Jakarta Sans";font-weight:800;font-size:18px;letter-spacing:2px;color:#3cc8ff;text-shadow:0 0 10px #3cc8ff}
+.sn{position:relative;font-size:26px;font-weight:700;line-height:1.9;background:linear-gradient(90deg,#ffe08a,#ffc83c,#fff1c4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.se{position:relative;font-size:10.5px;letter-spacing:3px;font-weight:800;color:#bfe9ff;margin-top:-4px}
+.sl{position:relative;font-size:12.5px;color:#cfdcff;margin-top:2px;line-height:1.9}
+/* desk */
+.desk{flex:1;min-height:0;background:#fff;border-radius:24px;border:1px solid #dfe7fb;box-shadow:0 14px 34px #2b4c9a1a;padding:12px 14px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}
+.tt{display:flex;align-items:center;gap:8px;justify-content:center}
+.tt h1{font-size:21px;margin:0;line-height:1.8}.tt .en{font-size:10px;letter-spacing:2px;color:#7c4dff;font-weight:800;border:1px solid #d9cfff;border-radius:10px;padding:1px 8px}
+.agent{position:relative;width:108px;height:108px;border-radius:50%;padding:4px;background:conic-gradient(#0aa5e8,#7c4dff,#ff6ec7,#0aa5e8);animation:spin 8s linear infinite;flex:none}
+.agent .in{width:100%;height:100%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#eaf6ff,#c9dcff 60%,#a99bff);display:grid;place-items:center;animation:spin 8s linear infinite reverse}
+.agent svg{width:62%}
+.agent.talk{box-shadow:0 0 0 8px #00b8e622,0 0 40px #00b8e6aa}
+.an{font-size:15px;line-height:1.7}.an b{color:#3b4fa0}
+#st{font-size:13.5px;color:#5a6a8c;min-height:24px;line-height:1.8}
+.call{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:300px;height:56px;border:0;border-radius:30px;background:linear-gradient(90deg,#17b35a,#1fd170);color:#fff;font-family:inherit;font-size:17px;box-shadow:0 10px 24px #1fbf5c55;cursor:pointer;animation:glow 2s infinite}
+.call .en{font-size:12px;opacity:.85}
+.call.end{background:linear-gradient(90deg,#d93025,#ef5350);box-shadow:0 10px 24px #e5393555;animation:none}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 #1fbf5c77}70%{box-shadow:0 0 0 14px #1fbf5c00}}
+.chips{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.chips span{font-size:12px;background:#f1f5ff;border:1px solid #dfe7fb;border-radius:14px;padding:0 10px;line-height:2;color:#3b4fa0}
+.nt{width:100%;background:#fff8e6;border:1px solid #ffe3a3;border-radius:14px;padding:4px 12px;text-align:right;max-height:72px;overflow:auto;display:none;font-size:13px;line-height:1.9}
+.nt b{color:#9a6b00}
+.row{display:flex;gap:8px;width:100%}
+.row input{flex:1;min-width:0;padding:10px 12px;border-radius:14px;border:1px solid #cfd9f2;font-family:inherit;font-size:14px;direction:rtl;background:#f9fbff}
+.row button{border:0;border-radius:14px;padding:0 16px;background:linear-gradient(90deg,#0aa5e8,#7c4dff);color:#fff;font-family:inherit;font-size:14px}
+.ok{width:100%;background:#e6f9ee;border:1px solid #b6ecc9;color:#0a7a3d;border-radius:14px;padding:4px 10px;display:none;font-size:13.5px}
+@media(max-height:700px){.coinwrap{width:64px;height:64px;margin:6px auto 2px}.sn{font-size:22px}.sl{display:none}.agent{width:88px;height:88px}.call{height:50px}.nt{max-height:56px}}
 </style></head><body><div class="app">
-<div class="hd"><img src="logo3d.png" alt=""><div><b>التربیہ سکول سسٹم</b><small>PARENTS HELP DESK</small></div></div>
-<div class="card">
- <h1>والدین ہیلپ ڈیسک</h1>
- <div class="muted">سعد سے اردو میں بات کریں، اپنی شکایت یا مشورہ بتائیں۔ آپ کی بات سیدھی انتظامیہ تک پہنچے گی۔</div>
- <div class="orb" id="orb">🧑‍💼</div>
- <div id="st">بات شروع کرنے کے لیے سبز بٹن دبائیں</div>
- <button class="call" id="btn" aria-label="call">📞</button>
- <div class="row"><input id="tx" placeholder="یا یہاں لکھ کر بھیجیں…"><button id="send">بھیجیں</button></div>
- <div id="nt" style="display:none;text-align:right;margin-top:14px;background:#f3f7ff;border-radius:14px;padding:10px 14px"><b>📢 تازہ اعلانات</b><ul id="ntl" style="margin-top:4px"></ul></div>
- <div class="ok" id="ok">✅ آپ کی بات محفوظ ہو گئی ہے اور انتظامیہ تک پہنچ گئی ہے۔ شکریہ!</div>
+<div class="hero">
+ <div class="coinwrap"><div class="ring r2"></div><div class="ring"></div><div class="ring r3"></div>
+  <div class="coin"><div class="face"><img src="logo3d.png" alt="ATSS"></div><div class="face back"><span>ATSS</span></div></div></div>
+ <div class="sn">التربیہ سکول سسٹم</div>
+ <div class="se en">AL-TARBIYYAH SCHOOL SYSTEM</div>
+ <div class="sl">✦ ہر بچہ مستقبل کا ستارہ ✦</div>
 </div>
-<div class="card" style="text-align:right">
- <b>آپ یہاں یہ بتا سکتے ہیں:</b>
- <ul><li>پڑھائی، ہوم ورک یا ڈائری سے متعلق شکایت</li><li>ٹرانسپورٹ، صفائی یا ڈسپلن کا مسئلہ</li><li>اسکول کو بہتر بنانے کا مشورہ</li></ul>
- <div class="note">فیس کی معلومات جلد اسی ڈیسک پر دستیاب ہوں گی۔ فوری معاملے کے لیے اسکول دفتر سے رابطہ کریں۔</div>
+<div class="desk">
+ <div class="tt"><h1>والدین ہیلپ ڈیسک</h1><span class="en">HELP DESK</span></div>
+ <div class="agent" id="orb"><div class="in"><svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="25" r="11" fill="#1e3a8a"/><path d="M12 56c2-11 10-17 20-17s18 6 20 17" fill="#1e3a8a"/>
+  <path d="M17 27a15 15 0 0 1 30 0" stroke="#0aa5e8" stroke-width="4" stroke-linecap="round"/><rect x="13" y="25" width="7" height="11" rx="3" fill="#0aa5e8"/><rect x="44" y="25" width="7" height="11" rx="3" fill="#0aa5e8"/>
+  <path d="M47 36c0 5-4 7-9 7" stroke="#0aa5e8" stroke-width="3" stroke-linecap="round"/><circle cx="37" cy="43" r="2.5" fill="#7c4dff"/></svg></div></div>
+ <div class="an"><b>سعد</b>، آپ کا ہیلپ ڈیسک نمائندہ · اردو میں بات کریں</div>
+ <div id="st">نیچے بٹن دبا کر بات شروع کریں</div>
+ <button class="call" id="btn" aria-label="call">📞 بات کریں <span class="en">Tap to call</span></button>
+ <div class="chips"><span>شکایت</span><span>مشورہ</span><span>امتحانات</span><span>چھٹیاں</span><span>اعلانات</span></div>
+ <div class="nt" id="nt"><b>📢 تازہ اعلانات</b><div id="ntl"></div></div>
+ <div class="ok" id="ok">✅ آپ کی بات محفوظ ہو گئی اور انتظامیہ تک پہنچ گئی۔ شکریہ!</div>
+ <div class="row"><input id="tx" placeholder="یا یہاں لکھ کر بھیجیں…"><button id="send">بھیجیں</button></div>
 </div>
 </div>
 <script src="config.js"></script><script src="maria-cloud.js"></script>
@@ -56,7 +86,7 @@ const SYS=`تم "سعد" ہو، التربیہ سکول سسٹم کے "والد�
 اصول: کوئی وعدہ، فیصلہ یا سزا کی بات مت کرو۔ کسی ٹیچر یا دوسرے بچے کے بارے میں کوئی معلومات مت دو۔ فیس کی رقم کے بارے میں کہو کہ یہ سہولت جلد آ رہی ہے، ابھی دفتر سے معلوم کریں۔ محفوظ کرنے کے بعد شکریہ ادا کرو اور کہو کہ انتظامیہ جلد رابطہ کرے گی۔`;
 const START='(سسٹم) ایک والد یا والدہ نے ہیلپ ڈیسک کھولا ہے۔ سلام کرو، اپنا تعارف "سعد، والدین ہیلپ ڈیسک" کہہ کر کرو اور پوچھو کہ آج کس بارے میں بات کرنی ہے: کوئی معلومات چاہیے یا شکایت/مشورہ دینا ہے۔';
 let NOTES=[];fetch('data/notices.json?'+Date.now()).then(r=>r.json()).then(d=>{const td=new Date().toISOString().slice(0,10);NOTES=(d.items||[]).filter(x=>!x.until||x.until>=td).map(x=>x.t);
- if(NOTES.length){$('nt').style.display='block';NOTES.forEach(t=>{const li=document.createElement('li');li.textContent=t;$('ntl').appendChild(li)})}}).catch(()=>{});
+ if(NOTES.length){$('nt').style.display='block';NOTES.forEach(t=>{const li=document.createElement('div');li.textContent='• '+t;$('ntl').appendChild(li)})}}).catch(()=>{});
 let LAST='',ws=null,ctx,stream,node,out,an,nextT=0,play=[],on=false;
 function say(t){$('st').textContent=t}
 if(!PIN){say('یہ لنک نامکمل ہے، اسکول سے درست لنک حاصل کریں');$('btn').disabled=true}
@@ -76,7 +106,7 @@ async function audioUp(){if(ctx)return true;
  src.connect(node);(function lp(){if(!ctx)return;const d=new Uint8Array(an.fftSize);an.getByteTimeDomainData(d);let s=0;for(const v of d){const x=(v-128)/128;s+=x*x}
   $('orb').classList.toggle('talk',Math.sqrt(s/d.length)>.02);requestAnimationFrame(lp)})();return true}
 function flush(){play.forEach(s=>{try{s.stop()}catch(x){}});play=[];nextT=0}
-async function start(){if(!(await audioUp()))return;if(ctx.state==='suspended')await ctx.resume();on=true;$('btn').classList.add('end');$('btn').textContent='✖';say('رابطہ ہو رہا ہے…');
+async function start(){if(!(await audioUp()))return;if(ctx.state==='suspended')await ctx.resume();on=true;$('btn').classList.add('end');$('btn').innerHTML='✖ کال ختم کریں';say('رابطہ ہو رہا ہے…');
  ws=new MariaSocket(PIN,{},{start:()=>START,setup});ws.binaryType='arraybuffer';
  ws.onopen=()=>say('🎙 سعد سن رہے ہیں، بات کریں');
  ws.onmessage=e=>{if(typeof e.data==='string'){const m=JSON.parse(e.data);if(m.type==='interrupt')flush();if(m.type==='saved'){$('ok').style.display='block'}
@@ -84,7 +114,7 @@ async function start(){if(!(await audioUp()))return;if(ctx.state==='suspended')a
   const i16=new Int16Array(e.data),b=ctx.createBuffer(1,i16.length,24000),ch=b.getChannelData(0);for(let k=0;k<i16.length;k++)ch[k]=i16[k]/32768;
   const s=ctx.createBufferSource();s.buffer=b;s.connect(out);nextT=Math.max(nextT,ctx.currentTime);s.start(nextT);nextT+=b.duration;play.push(s);s.onended=()=>{play=play.filter(x=>x!==s)};say('🔊 سعد بول رہے ہیں…')};
  ws.onclose=()=>{if(on){const e=LAST;stop(true);if(e)say('⚠️ مسئلہ: '+e+' — اسکرین شاٹ اسکول کو بھیجیں')}}}
-function stop(auto){on=false;if(ws){ws.onclose=null;try{ws.close()}catch(e){}ws=null}flush();$('btn').classList.remove('end');$('btn').textContent='📞';LAST='';say(auto?'کال ختم ہو گئی۔ دوبارہ بات کے لیے بٹن دبائیں':'شکریہ! دوبارہ بات کے لیے بٹن دبائیں')}
+function stop(auto){on=false;if(ws){ws.onclose=null;try{ws.close()}catch(e){}ws=null}flush();$('btn').classList.remove('end');$('btn').innerHTML='📞 بات کریں <span class="en">Tap to call</span>';LAST='';say(auto?'کال ختم ہو گئی۔ دوبارہ بات کے لیے بٹن دبائیں':'شکریہ! دوبارہ بات کے لیے بٹن دبائیں')}
 $('btn').onclick=()=>on?stop():start();
 $('send').onclick=async()=>{const t=$('tx').value.trim();if(!t)return;if(!on){await start();const w=setInterval(()=>{if(ws&&ws.readyState===1){clearInterval(w);ws.sendText(t)}},300);setTimeout(()=>clearInterval(w),15000)}else ws.sendText(t);$('tx').value=''};
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
