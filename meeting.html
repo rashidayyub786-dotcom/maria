@@ -127,7 +127,7 @@ if(DEMO){document.querySelector('.bar a.ic').href='demo.html?d='+encodeURICompon
  mariaApi({action:'demo_info',code:DEMO}).then(d=>{if(!d.ok||d.status!=='active'){document.body.innerHTML='<div style="min-height:100vh;display:grid;place-items:center;color:#eaf2ff;text-align:center;padding:24px"><h2>'+(d.status==='khatam'?'This demo has ended':'Demo not available')+'</h2></div>';return}
   OWNER='پرنسپل صاحب';document.querySelector('.coinlbl').textContent=d.school.toUpperCase();document.title='Maria · '+d.school;
   const ini=d.school.split(/\s+/).map(w=>w[0]).join('').slice(0,4).toUpperCase(),fi=document.querySelector('.coin .face img');
-  if(d.logo)fi.src=d.logo;else{const f=fi.parentNode;f.innerHTML='<span style="font-size:34px;font-weight:800;letter-spacing:2px;color:#3cc8ff;text-shadow:0 0 14px #3cc8ff">'+ini+'</span>'}
+  if(d.logo)fi.src=d.logo;else{const f=fi.parentNode;f.style.background='radial-gradient(circle at 35% 30%,#1b3a6b,#0a1730 70%)';f.innerHTML='<span style="font-size:34px;font-weight:800;letter-spacing:2px;color:#3cc8ff;text-shadow:0 0 14px #3cc8ff">'+ini+'</span>'}
   document.querySelector('.sub').textContent='AI Chief of Staff · '+d.school;document.querySelector('.coin .back span').textContent=d.school.split(/\s+/).map(w=>w[0]).join('').slice(0,4).toUpperCase()}).catch(()=>{})}
 if(!PIN){$('login').classList.remove('hide');$('room').classList.add('hide')}
 $('go').onclick=async()=>{const p=$('pin').value.trim();if(!p)return;
