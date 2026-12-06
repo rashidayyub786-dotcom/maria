@@ -1,2 +1,19 @@
-{"note":"Schools shown on the website (only with their permission). logo = path or data URL.",
-"schools":[{"name":"Al-Tarbiyyah School System","ur":"التربیہ سکول سسٹم","city":"Haripur","logo":"../logo3d.png","status":"live"}]}
+{
+ "note": "Schools shown on the website (only with their permission). logo = path or data URL.",
+ "schools": [
+  {
+   "name": "Al-Tarbiyyah School System",
+   "ur": "التربیہ سکول سسٹم",
+   "city": "Haripur",
+   "logo": "../logo3d.png",
+   "status": "live"
+  },
+  {
+   "name": "Young Leaders Model School",
+   "logo": "",
+   "city": "",
+   "status": "demo",
+   "code": "7f0b94"
+  }
+ ]
+}
