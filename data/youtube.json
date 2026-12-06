@@ -1,137 +1,137 @@
 {
- "date": "2026-12-05",
- "channel": "Smart Ai Hacks PK",
- "handle": "@smartaihackspk",
- "channel_id": "UCHBTcN_TENZidg6in84cfHg",
- "subs": 23,
- "views": 4944,
- "videos": 17,
- "recent": [
-  {
-   "title": "AI Won't Replace You. This Will.",
-   "date": "2026-12-05",
-   "views": 414,
-   "likes": 21
+  "date": "2026-12-06",
+  "channel": "Smart Ai Hacks PK",
+  "handle": "@smartaihackspk",
+  "channel_id": "UCHBTcN_TENZidg6in84cfHg",
+  "subs": 24,
+  "views": 4944,
+  "videos": 17,
+  "recent": [
+    {
+      "title": "AI Won't Replace You. This Will.",
+      "date": "2026-12-05",
+      "views": 1067,
+      "likes": 30
+    },
+    {
+      "title": "10 FREE AI Tools Every Student & Teacher Must Use in 2026 (long)",
+      "date": "2026-12-04",
+      "views": 5,
+      "likes": 2
+    },
+    {
+      "title": "1% Better Every Day = 37x",
+      "date": "2026-12-04",
+      "views": 995,
+      "likes": 49
+    },
+    {
+      "title": "Day 7: AI Planned My Whole Week in 30 Seconds",
+      "date": "2026-12-04",
+      "views": 167,
+      "likes": 9
+    },
+    {
+      "title": "Comfort Is a Slow Trap",
+      "date": "2026-12-03",
+      "views": 610,
+      "likes": 35
+    },
+    {
+      "title": "Day 6: 5 FREE AI Tools Every Student Needs",
+      "date": "2026-12-03",
+      "views": 22,
+      "likes": 9
+    }
+  ],
+  "best": [
+    {
+      "title": "Start Before You're Ready",
+      "views": 1395
+    },
+    {
+      "title": "Feelings Fade, Habits Stay",
+      "views": 1320
+    },
+    {
+      "title": "AI Won't Replace You. This Will.",
+      "views": 1067
+    }
+  ],
+  "ideas": [
+    {
+      "id": "Y1206-1",
+      "title": "The Snooze Button Is Your First Lost Battle ⏰",
+      "hook": "You lost today's first battle at 6:01 AM.",
+      "why": "عادت اور ڈسپلن والے Shorts (1,395 اور 1,320 ویوز) چینل پر سب سے آگے ہیں"
+    },
+    {
+      "id": "Y1206-2",
+      "title": "AI Can Plan It. Only You Can Do It. 🤖",
+      "hook": "AI wrote my perfect plan in ten seconds. Then nothing happened.",
+      "why": "AI + mindset والی 'AI Won't Replace You' ایک دن میں 414 سے 1,067 ویوز پر پہنچ گئی"
+    },
+    {
+      "id": "Y1206-3",
+      "title": "The Gym Was Empty. He Went Anyway. 🏋️",
+      "hook": "No one was watching. That's exactly why it counted.",
+      "why": "'Feelings Fade, Habits Stay' کو 1,320 ویوز اور 68 لائکس ملے، یہ اسی پیغام کی حقیقی صورت ہے"
+    },
+    {
+      "id": "Y1206-4",
+      "title": "Nobody Is Coming to Save You 🚪",
+      "hook": "You're waiting for someone to push you. No one is coming.",
+      "why": "'Start Before You're Ready' (1,395 ویوز) جیسا سیدھا تنبیہی انداز سب سے زیادہ چلا"
+    },
+    {
+      "id": "Y1206-5",
+      "title": "Copy-Paste AI = Zero Learning 🧠",
+      "hook": "You copied the AI answer. Did you learn anything?",
+      "why": "سادہ 'Day' AI ٹپس کو صرف 20 سے 182 ویوز ملے، اس لیے AI کو سوچ اور عادت سے جوڑیں"
+    }
+  ],
+  "scripts": [
+    {
+      "id": "Y1206-2",
+      "title": "AI Can Plan It. Only You Can Do It. 🤖",
+      "hook": "AI wrote my perfect plan in ten seconds. Then nothing happened.",
+      "why": "AI + mindset والی 'AI Won't Replace You' ایک دن میں 414 سے 1,067 ویوز پر پہنچ گئی",
+      "script": "AI wrote my perfect plan in ten seconds.\nThen nothing happened.\nThe plan sat in a chat window.\nI scrolled my phone instead.\nAI can plan your day.\nIt can't get you off the couch.\nThat part is still yours.\nFollow for one smart hack daily.",
+      "onscreen": "PLAN: 10 SECONDS ✅\nACTION: 0 ❌\nAI plans. YOU do.",
+      "description": "AI can plan your whole day, but only you can do it.\nOne AI + mindset hack daily at 7 PM.",
+      "tags": "#shorts, #ai, #mindset, #discipline, #productivity, #chatgpt, #selfimprovement, #smartaihacks"
+    },
+    {
+      "id": "Y1206-1",
+      "title": "The Snooze Button Is Your First Lost Battle ⏰",
+      "hook": "You lost today's first battle at 6:01 AM.",
+      "why": "عادت اور ڈسپلن والے Shorts (1,395 اور 1,320 ویوز) چینل پر سب سے آگے ہیں",
+      "script": "You lost today's first battle at 6:01 AM.\nThe alarm rang. You hit snooze.\nFive more minutes became thirty.\nNow you're rushing and already behind.\nWin the first battle.\nFeet on the floor. No debate.\nThe day follows the morning.\nFollow for one habit daily.",
+      "onscreen": "SNOOZE = FIRST LOSS ⏰\nFEET ON THE FLOOR\nWin the morning.",
+      "description": "The snooze button is the first battle of your day.\nOne habit hack daily at 7 PM.",
+      "tags": "#shorts, #discipline, #morningroutine, #habits, #mindset, #selfimprovement, #motivation, #smartaihacks"
+    },
+    {
+      "id": "Y1206-3",
+      "title": "The Gym Was Empty. He Went Anyway. 🏋️",
+      "hook": "No one was watching. That's exactly why it counted.",
+      "why": "'Feelings Fade, Habits Stay' کو 1,320 ویوز اور 68 لائکس ملے، یہ اسی پیغام کی حقیقی صورت ہے",
+      "script": "No one was watching. That's exactly why it counted.\nThe gym was empty at 6 AM.\nNo likes. No claps. No one cheering.\nHe trained anyway.\nSmall wins in private build big results in public.\nShow up when nobody sees.\nThat's where winners are made.\nFollow for one habit daily.",
+      "onscreen": "NO ONE WATCHING 👀\nHE WENT ANYWAY\nPrivate wins → public results",
+      "description": "The wins nobody sees are the ones that change you.\nOne mindset hack daily at 7 PM.",
+      "tags": "#shorts, #discipline, #consistency, #habits, #mindset, #gymmotivation, #selfimprovement, #smartaihacks"
+    }
+  ],
+  "targets": {
+    "subs_3m": 1000,
+    "note": "فروری 2027 سے نئے چینلز کے لیے 8,000 watch hours یا 90 دن میں 2 کروڑ Shorts ویوز"
   },
-  {
-   "title": "10 FREE AI Tools Every Student & Teacher Must Use in 2026 (long)",
-   "date": "2026-12-04",
-   "views": 4,
-   "likes": 2
-  },
-  {
-   "title": "1% Better Every Day = 37x",
-   "date": "2026-12-04",
-   "views": 992,
-   "likes": 49
-  },
-  {
-   "title": "Day 7: AI Planned My Whole Week in 30 Seconds",
-   "date": "2026-12-04",
-   "views": 155,
-   "likes": 9
-  },
-  {
-   "title": "Comfort Is a Slow Trap",
-   "date": "2026-12-03",
-   "views": 605,
-   "likes": 34
-  },
-  {
-   "title": "Day 6: 5 FREE AI Tools Every Student Needs",
-   "date": "2026-12-03",
-   "views": 21,
-   "likes": 9
+  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 24 (کل سے +1) · کل ویوز: 4,944 (کوئی تبدیلی نہیں، چینل کا کل نمبر ابھی اپ ڈیٹ نہیں ہوا؛ ویڈیوز کا مجموعہ 6,061) · ویڈیوز: 17 (برابر)\nتازہ ترین ویڈیو 'AI Won't Replace You. This Will.' — 1,067 ویوز اور 30 لائکس (کل 414 تھے)\nسب سے بہتر: 'Start Before You're Ready' 1,395 · 'Feelings Fade, Habits Stay' 1,320 · 'AI Won't Replace You' 1,067\nاہم سبق: AI + mindset کا ملاپ ایک دن میں 1,000 سے اوپر گیا، جبکہ 'Day' سیریز کی AI ٹپس صرف 20 سے 182 ویوز پر ہیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 24 (2.4%)، فروری کے آخر تک روزانہ تقریباً 12 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: آج کی 'Discipline Beats Motivation' پہلے ہی private اپ لوڈ ہو چکی ہے، اس لیے آج نئی نہیں بنی",
+  "video": {
+    "id": "4T8hzL2isnU",
+    "title": "Discipline Beats Motivation. Every Time.",
+    "url": "https://www.youtube.com/watch?v=4T8hzL2isnU",
+    "status": "private",
+    "date": "2026-12-06"
   }
- ],
- "best": [
-  {
-   "title": "Start Before You're Ready",
-   "views": 1390
-  },
-  {
-   "title": "Feelings Fade, Habits Stay",
-   "views": 1319
-  },
-  {
-   "title": "1% Better Every Day = 37x",
-   "views": 992
-  }
- ],
- "ideas": [
-  {
-   "id": "Y1205-1",
-   "title": "Discipline Beats Motivation. Every Time. 💪",
-   "hook": "Motivation lies to you every single morning.",
-   "why": "Mindset والے Shorts (1,390 اور 1,319 ویوز) چینل پر سب سے زیادہ چلے ہیں"
-  },
-  {
-   "id": "Y1205-2",
-   "title": "People Using AI Will Replace You 🤖",
-   "hook": "AI won't take your job. Someone using it will.",
-   "why": "آج کی ویڈیو 3 گھنٹے میں 414 ویوز لے چکی ہے، AI + mindset کا ملاپ کام کر رہا ہے"
-  },
-  {
-   "id": "Y1205-3",
-   "title": "The 2-Minute Rule That Kills Laziness ⏱️",
-   "hook": "If it takes two minutes, do it now.",
-   "why": "عادت والے موضوعات (1% Better) کو 992 ویوز ملے، یہ اسی طرز کا ہے"
-  },
-  {
-   "id": "Y1205-4",
-   "title": "Your Phone Is Stealing Your Future 📱",
-   "hook": "How many times did you check your phone today?",
-   "why": "'Comfort Is a Slow Trap' جیسی تنبیہی ویڈیو کو 605 ویوز ملے"
-  },
-  {
-   "id": "Y1205-5",
-   "title": "1 AI Prompt That Plans Your Whole Day 🗓️",
-   "hook": "Copy this one prompt and your day is planned.",
-   "why": "AI ٹپس کو مختصر اور واضح فائدے کے ساتھ دکھائیں، Day سیریز کی ویڈیوز کو کم ویوز ملے"
-  }
- ],
- "scripts": [
-  {
-   "id": "Y1205-1",
-   "title": "Discipline Beats Motivation. Every Time. 💪",
-   "hook": "Motivation lies to you every single morning.",
-   "why": "Mindset والے Shorts (1,390 اور 1,319 ویوز) چینل پر سب سے زیادہ چلے ہیں",
-   "script": "Motivation lies to you every single morning.\nIt shows up when it wants.\nIt leaves when things get hard.\nDiscipline doesn't care how you feel.\nIt just shows up.\nWinners don't wait to feel ready.\nThey do it anyway.\nFollow for one hack a day.",
-   "onscreen": "MOTIVATION ❌\nDISCIPLINE ✅\nShow up anyway.",
-   "description": "Motivation fades. Discipline stays.\nOne smart habit every day at 7 PM.",
-   "tags": "#shorts, #discipline, #motivation, #selfimprovement, #mindset, #success, #habits, #smartaihacks"
-  },
-  {
-   "id": "Y1205-2",
-   "title": "People Using AI Will Replace You 🤖",
-   "hook": "AI won't take your job. Someone using it will.",
-   "why": "آج کی ویڈیو 3 گھنٹے میں 414 ویوز لے چکی ہے، AI + mindset کا ملاپ کام کر رہا ہے",
-   "script": "AI won't take your job.\nSomeone using AI will.\nThey write faster.\nThey learn faster.\nThey finish in one hour what takes you a day.\nThe gap is growing every week.\nStart learning one AI tool today.\nFollow, I share one daily.",
-   "onscreen": "AI ❌ won't replace you\nAI USERS ✅ will\nLearn 1 tool today",
-   "description": "The real threat isn't AI. It's people who use it.\nA new AI hack every day at 7 PM.",
-   "tags": "#shorts, #ai, #artificialintelligence, #futureofwork, #aitools, #career, #productivity, #smartaihacks"
-  },
-  {
-   "id": "Y1205-3",
-   "title": "The 2-Minute Rule That Kills Laziness ⏱️",
-   "hook": "If it takes two minutes, do it now.",
-   "why": "عادت والے موضوعات (1% Better) کو 992 ویوز ملے، یہ اسی طرز کا ہے",
-   "script": "If it takes two minutes, do it now.\nReply to that message.\nWash that cup.\nOpen that book.\nSmall tasks pile up and kill your energy.\nThe two-minute rule kills laziness before it starts.\nTry it today.\nFollow for one hack a day.",
-   "onscreen": "THE 2-MINUTE RULE ⏱️\n< 2 min? DO IT NOW\nNo more piles",
-   "description": "One tiny rule that kills procrastination.\nNew smart habit daily at 7 PM.",
-   "tags": "#shorts, #productivity, #habits, #procrastination, #selfimprovement, #lifehacks, #mindset, #smartaihacks"
-  }
- ],
- "targets": {
-  "subs_3m": 1000,
-  "note": "فروری 2027 سے نئے چینلز کے لیے 8,000 watch hours یا 90 دن میں 2 کروڑ Shorts ویوز"
- },
- "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 23 · کل ویوز: 4,944 · ویڈیوز: 17\nآج شام 7 بجے والی ویڈیو 'AI Won't Replace You' تقریباً 3 گھنٹے میں 414 ویوز اور 21 لائکس لے چکی ہے\nسب سے بہتر: 'Start Before You're Ready' — 1,390 ویوز، اور 'Feelings Fade, Habits Stay' — 1,319 ویوز\nاہم سبق: mindset اور عادت والے Shorts 600 سے 1,400 ویوز لیتے ہیں، جبکہ 'Day' سیریز والی AI ٹپس صرف 20 سے 180، اور لمبی ویڈیو کو 4 ویوز\nتجویز: ہر روز ایک mindset Short اور اس کے ساتھ AI کا تعلق جوڑیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز · آج کے آئیڈیاز 5 · تیار اسکرپٹس 3",
- "video": {
-  "id": "4T8hzL2isnU",
-  "title": "Discipline Beats Motivation. Every Time.",
-  "url": "https://www.youtube.com/watch?v=4T8hzL2isnU",
-  "status": "private",
-  "date": "2026-12-06"
- }
 }
