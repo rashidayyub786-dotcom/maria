@@ -71,6 +71,7 @@ h2{font-size:clamp(24px,3vw,32px);margin:6px 0 6px;letter-spacing:-.5px;font-wei
 .ag.host img{width:82px;height:82px;border-radius:50%;border:3px solid #fff;box-shadow:0 10px 24px #7c4dff44;flex:none}
 .ag .ur{font-size:14px;color:#6b5bd6;margin-left:6px}
 .soon{font-size:10.5px;font-weight:700;color:#b07800;background:#fff4d6;border-radius:10px;padding:2px 9px;margin-left:auto}
+.hd2{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:center}
 .dash{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center}
 .shots{display:flex;gap:14px;justify-content:center}
 .shots .device{width:min(185px,40vw);border-radius:26px;padding:6px}.shots .device img{border-radius:20px}.shots .device:after{display:none}
@@ -112,7 +113,7 @@ footer{text-align:center;color:#7a88a8;font-size:12.5px;margin-top:24px}
 .fab{position:fixed;bottom:18px;right:18px;z-index:20;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 24px #1fbf5c66;animation:pulse 2s infinite}
 .fab svg{width:28px;height:28px;fill:#fff}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 #1fbf5c88}70%{box-shadow:0 0 0 16px #1fbf5c00}}
-@media(max-width:820px){.hd{display:none}.tab.cta{display:none}.tab{flex:1 1 auto}
+@media(max-width:820px){.hd2{grid-template-columns:1fr;text-align:center}.hd2 .stats{margin:14px 0}.hd{display:none}.tab.cta{display:none}.tab{flex:1 1 auto}
  .bbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border-top:1px solid var(--line);box-shadow:0 -8px 24px #2b4c9a1a}
  .bbar .btn{flex:1;padding:12px 10px}.bbar .btn.wa{flex:1.4}.fab{bottom:86px}.shell{padding-bottom:120px}.home,.dash{grid-template-columns:1fr}.home>.card:first-child{text-align:center}.cta{justify-content:center}
  .agents{grid-template-columns:repeat(2,minmax(0,1fr))}.ag.host{flex-direction:column;text-align:center}.bens{grid-template-columns:1fr 1fr}.form{grid-template-columns:1fr}.proof{flex-direction:column;text-align:center}
@@ -139,14 +140,23 @@ footer{text-align:center;color:#7a88a8;font-size:12.5px;margin-top:24px}
   <span class="chip">🎙 Voice-first · Speaks <span class="ur">اردو</span></span>
   <h1>Your school's own <em>AI team.</em></h1>
   <p class="muted">Maria and her agents handle daily staff reports, fee follow-up, parent reminders and social media — all by voice, from your phone. You speak, the work gets done.</p>
-  <div class="stats"><div class="stat"><b>6</b><span>AI agents</span></div><div class="stat"><b>100%</b><span>Urdu voice</span></div><div class="stat"><b>0</b><span>software to install</span></div></div>
+  <div class="stats"><div class="stat"><b>7</b><span>AI agents</span></div><div class="stat"><b>100%</b><span>Urdu voice</span></div><div class="stat"><b>0</b><span>software to install</span></div></div>
   <div class="cta"><button class="btn pr" data-go="demo">Get a free demo →</button><button class="btn gh inst">⬇ Install Maria app</button></div>
  </div>
  <div class="card" style="display:grid;place-items:center"><div class="device"><video src="promo.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video></div></div>
+</div>
+<div class="card hd2" style="margin-top:18px"><div>
+  <span class="chip">✨ NEW · For parents</span>
+  <h2 style="margin-top:10px">Parents Help Desk</h2>
+  <p class="muted">Parents can now talk to <b>Saad</b>, the school's AI help desk agent, in Urdu — by voice or text, any time. They can register a complaint or suggestion that goes straight to the principal, and ask about exams, date sheets, holidays and announcements. The school updates the information from the principal's dashboard.</p>
+  <div class="stats" style="grid-template-columns:repeat(3,1fr)"><div class="stat"><b>24/7</b><span>available</span></div><div class="stat"><b>Voice</b><span>or text</span></div><div class="stat"><b>Direct</b><span>to principal</span></div></div>
+  <button class="btn pr" data-go="demo">Get it for your school →</button>
+ </div>
+ <div class="device" style="width:min(240px,62vw)"><video src="helpdesk.mp4" poster="helpdesk.jpg" controls playsinline preload="metadata"></video></div>
 </div></section>
 
 <section class="pane" id="team"><div class="card">
- <span class="kicker">MEET THE AGENTS</span><h2>One host. Six specialists.</h2><p class="muted" style="margin:0">Every agent has its own voice and job. Each morning they report to you in a short voice meeting.</p>
+ <span class="kicker">MEET THE AGENTS</span><h2>One host. Seven specialists.</h2><p class="muted" style="margin:0">Every agent has its own voice and job. Each morning they report to you in a short voice meeting.</p>
  <div class="agents">
   <div class="ag host"><img src="../avatar.jpg" alt=""><div><h3>Maria <span class="ur">ماریا</span><small>HOST · AI CHIEF OF STAFF</small></h3><p>Opens the meeting, gets the team ready and keeps track of every instruction you give. Say “next” and the next agent takes over.</p></div></div>
   <div class="ag"><div class="top"><div class="ic">📝</div><h3>Ahmed<small>REPORT AGENT</small></h3></div><p>Summarises teachers' daily voice reports — issues, complaints and who hasn't reported yet.</p></div>
@@ -154,6 +164,7 @@ footer{text-align:center;color:#7a88a8;font-size:12.5px;margin-top:24px}
   <div class="ag"><div class="top"><div class="ic">👨‍👩‍👧</div><h3>Umar<small>PARENTS AGENT</small></h3></div><p>A respectful, personalised reminder for every family — sent on WhatsApp in one tap.</p></div>
   <div class="ag"><div class="top"><div class="ic">📣</div><h3>Zain<small>SOCIAL MEDIA AGENT</small></h3></div><p>Daily post ideas and captions for Facebook and YouTube that build trust and admissions.</p></div>
   <div class="ag"><div class="top"><div class="ic">🎬</div><h3>Ali<small>VIDEO AGENT</small></h3></div><p>Admission, results and event reels with Urdu voice-over and captions.</p></div>
+  <div class="ag"><div class="top"><div class="ic">🎧</div><h3>Saad<small>PARENTS HELP DESK</small></h3></div><p>Talks to parents in Urdu — takes complaints and suggestions for the principal and answers questions about exams, holidays and notices.</p></div>
   <div class="ag"><div class="top"><div class="ic">🎒</div><h3>Bilal<small>ADMISSION AGENT</small></h3><span class="soon">SOON</span></div><p>Answers admission enquiries and follows up with interested parents.</p></div>
  </div></div></section>
 
@@ -209,7 +220,7 @@ footer{text-align:center;color:#7a88a8;font-size:12.5px;margin-top:24px}
 const OWNER='923343832766',PANEL=new URL('../panel.html',location.href).href,$=id=>document.getElementById(id);
 document.querySelectorAll('[data-wa]').forEach(a=>{a.href='https://wa.me/'+OWNER+'?text='+encodeURIComponent('Hello! I would like to know more about Maria AI for my school.');a.target='_blank'});
 function go(p){document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.p===p));document.querySelectorAll('.pane').forEach(x=>x.classList.toggle('on',x.id===p));
- if(p!=='home'){const v=document.querySelector('#home video');v&&v.pause()}history.replaceState(null,'','#'+p);scrollTo({top:0,behavior:'smooth'})}
+ if(p!=='home'){document.querySelectorAll('#home video').forEach(v=>v.pause())}history.replaceState(null,'','#'+p);scrollTo({top:0,behavior:'smooth'})}
 document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>go(t.dataset.p));document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
 const h=location.hash.slice(1);if(h&&$(h))go(h);
 let LOGO='';
