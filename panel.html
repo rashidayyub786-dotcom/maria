@@ -227,17 +227,30 @@ function dguide(d){const link=`${APP}demo.html?d=${d.code}`;
  return `السلام علیکم!\n${d.school} کے لیے *Maria AI Assistant* کا ${d.days} دن کا مفت Demo تیار ہے۔\n\n🧑‍💼 پرنسپل ڈیش بورڈ (ٹیم میٹنگ): ${APP}meeting.html?d=${d.code}\n👩‍🏫 ٹیچرز کی رپورٹ کا لنک: ${link}\n👩‍🏫 اسٹاف PIN: ${d.staff_pin}\n🧑‍💼 پرنسپل PIN: ${d.owner_pin}\n\n*طریقہ:*\n1️⃣ لنک فون پر Chrome میں کھولیں۔\n2️⃣ ٹیچرز: اسٹاف PIN لکھ کر 📞 دبائیں اور Maria کو اردو میں آج کی رپورٹ دیں (حاضری، ڈسپلن، ڈائری، شکایات، فیس)۔\n3️⃣ پرنسپل: اپنی PIN سے کال کریں، Maria پورے دن کی رپورٹ سنائے گی۔\n4️⃣ app کی طرح رکھنے کے لیے: Chrome مینو ⋮ ← Add to Home screen۔\n\n🎧 earphones سے آواز بہتر آتی ہے۔\n⏳ Demo ${d.days} دن بعد خود بند ہو جائے گا۔ مکمل ورژن کے لیے ہم سے رابطہ کریں۔`}
 $('dmake').onclick=async()=>{const school=$('dsch').value.trim();if(!school){alert('Enter the school name');return}$('dmake').disabled=true;
  const r=await api('demo_create',{school,days:$('ddays').value,logo:dlogo});$('dmake').disabled=false;if(!r.ok){alert(r.msg);return}
- dph=waNum($('dphone').value);$('dphone').value='';$('dreq').classList.add('hide');REQ=null;dmsg=dguide(r);$('dout').textContent=dmsg;$('dout').classList.remove('hide');$('dact').classList.remove('hide');$('dsch').value='';dlogo='';$('dprev').style.display='none';$('dlogo').value='';loadDemos()};
+ if(localStorage.getItem('gh_tok')&&r.code)webSchool(r.code,r.school||school,true);dph=waNum($('dphone').value);$('dphone').value='';$('dreq').classList.add('hide');REQ=null;dmsg=dguide(r);$('dout').textContent=dmsg;$('dout').classList.remove('hide');$('dact').classList.remove('hide');$('dsch').value='';dlogo='';$('dprev').style.display='none';$('dlogo').value='';loadDemos()};
 let dph='';const waNum=x=>{x=(x||'').replace(/\D/g,'');if(x.startsWith('00'))x=x.slice(2);if(x.startsWith('0'))x='92'+x.slice(1);return x.length>=11?x:''};
 $('dwa').onclick=()=>location.href='https://wa.me/'+dph+'?text='+encodeURIComponent(dmsg);
 $('dcopy').onclick=()=>{navigator.clipboard.writeText(dmsg);$('dcopy').textContent='✅ Copied'};
-async function loadDemos(){const r=await api('demo_list');const L=$('dlist');L.innerHTML=r.demos&&r.demos.length?'':'<div class="muted">No demos yet</div>';
+async function loadDemos(){const r=await api('demo_list');await webLoad();const L=$('dlist');L.innerHTML=r.demos&&r.demos.length?'':'<div class="muted">No demos yet</div>';
  (r.demos||[]).forEach(d=>{const st={active:['● Active','#81c784'],khatam:['● Expired','#ef9a9a'],band:['● Paused','#ffd54f']}[d.status];const x=document.createElement('div');x.className='rep';
   x.innerHTML=`<b></b> <span style="color:${st[1]}">${st[0]}</span><div class="muted">Expires ${esc(d.expires)} · ${d.left_h} h left · Calls today ${d.calls} · Reports ${d.reports}<br>Staff PIN ${esc(d.staff_pin)} · Principal PIN ${esc(d.owner_pin)}</div>
-  <div style="margin-top:4px"><button class="btn sm" data-a="demo_extend">+1 day</button> <button class="btn gray sm" data-a="${d.status==='band'?'demo_enable':'demo_disable'}">${d.status==='band'?'Resume':'Pause'}</button> <button class="btn gray sm" data-a="demo_end">End now</button> <button class="btn wa sm" data-a="wa">📲 Resend</button></div>`;
-  x.querySelector('b').textContent=d.school;
-  x.querySelectorAll('button').forEach(b=>b.onclick=async()=>{const a=b.dataset.a;if(a==='wa'){location.href='https://wa.me/?text='+encodeURIComponent(dguide({...d,days:Math.max(1,Math.ceil(d.left_h/24))}));return}
+  <div style="margin-top:4px"><button class="btn sm" data-a="demo_extend">+1 day</button> <button class="btn gray sm" data-a="${d.status==='band'?'demo_enable':'demo_disable'}">${d.status==='band'?'Resume':'Pause'}</button> <button class="btn gray sm" data-a="demo_end">End now</button> <button class="btn wa sm" data-a="wa">📲 Resend</button> <button class="btn gray sm" data-a="web">🌐 Website</button></div>`;
+  x.querySelector('b').textContent=d.school;if(WEB.has(d.code))x.querySelector('[data-a=web]').textContent='🌐 On website ✓';
+  x.querySelectorAll('button').forEach(b=>b.onclick=async()=>{const a=b.dataset.a;if(a==='web'){b.disabled=true;const on=WEB.has(d.code);const ok=await webSchool(d.code,d.school,!on);b.disabled=false;if(ok){alert(on?'Removed from website':'Added to website ✅ (shows in 1–2 minutes)');loadDemos()}return}
+   if(a==='wa'){location.href='https://wa.me/?text='+encodeURIComponent(dguide({...d,days:Math.max(1,Math.ceil(d.left_h/24))}));return}
    if(a==='demo_end'&&!confirm('End this demo now?'))return;const y=await api(a,{code:d.code});if(!y.ok)alert(y.msg);loadDemos()});L.appendChild(x)})}
+
+// ---- website schools list (data/schools.json via GitHub) ----
+let WEB=new Set();const GHU='https://api.github.com/repos/rashidayyub786-dotcom/maria/contents/data/schools.json';
+async function webLoad(){try{const d=await (await fetch('data/schools.json?'+Date.now())).json();WEB=new Set((d.schools||[]).map(x=>x.code).filter(Boolean))}catch(e){}}
+function ghTok(){let t=localStorage.getItem('gh_tok');if(!t){t=prompt('One-time setup: paste your GitHub token (maria repo, Contents: Read and write)');if(t){t=t.trim();localStorage.setItem('gh_tok',t)}}return t}
+async function webSchool(code,name,add){const t=ghTok();if(!t)return false;const h={Authorization:'Bearer '+t,Accept:'application/vnd.github+json'};
+ try{let logo='';if(add){const i=await mariaApi({action:'demo_info',code}).catch(()=>({}));logo=i.logo||''}
+  const g=await fetch(GHU,{headers:h});if(!g.ok){if(g.status===401||g.status===403)localStorage.removeItem('gh_tok');alert('GitHub error '+g.status+(g.status===401?' — token wrong/expired, try again':''));return false}
+  const j=await g.json(),data=JSON.parse(decodeURIComponent(escape(atob(j.content.replace(/\n/g,'')))));
+  data.schools=(data.schools||[]).filter(x=>x.code!==code);if(add)data.schools.push({name,logo,city:'',status:'demo',code});
+  const p=await fetch(GHU,{method:'PUT',headers:h,body:JSON.stringify({message:(add?'Website: add ':'Website: remove ')+name,content:btoa(unescape(encodeURIComponent(JSON.stringify(data,null,1)))),sha:j.sha})});
+  if(!p.ok){alert('GitHub error '+p.status);return false}add?WEB.add(code):WEB.delete(code);return true}catch(e){alert('Internet problem');return false}}
 
 // ---- media (tilawat / naat / song) ----
 function showMedia(m){const q=encodeURIComponent(m.query||m.kind||'');const el=$('media');el.classList.remove('hide');
