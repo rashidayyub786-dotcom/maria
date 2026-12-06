@@ -1,105 +1,126 @@
 <!DOCTYPE html>
-<html lang="ur" dir="rtl"><head><meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#1c1c1e">
-<title>Maria AI — ٹیم میٹنگ</title>
+<meta name="theme-color" content="#05070f">
+<title>Maria AI — Team Meeting</title>
 <link rel="manifest" href="panel-manifest.json"><link rel="icon" href="maria-icon-192.png">
 <style>
 *{box-sizing:border-box}
-html,body{margin:0;height:100%;background:#1c1c1e;color:#f2f2f7;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
-.app{max-width:560px;margin:auto;min-height:100%;display:flex;flex-direction:column;padding:10px 10px calc(10px + env(safe-area-inset-bottom))}
+html,body{margin:0;min-height:100%;background:radial-gradient(1200px 700px at 50% -10%,#14204a 0%,#070a18 55%,#03040b 100%);color:#eef3ff;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.app{max-width:560px;margin:auto;padding:10px 10px calc(14px + env(safe-area-inset-bottom))}
 .bar{display:flex;align-items:center;gap:8px;margin-bottom:10px}
-.pill{background:#2c2c2e;border-radius:20px;padding:8px 14px;font-size:14px;display:flex;align-items:center;gap:6px}
-.ic{width:38px;height:38px;border-radius:50%;background:#2c2c2e;border:0;color:#fff;font-size:16px;display:flex;align-items:center;justify-content:center;text-decoration:none}
-.sp{flex:1}
-.timer{font-size:13px;color:#aeaeb2;direction:ltr}
-.me{position:relative;border-radius:16px;overflow:hidden;background:#0b1a33 url(logo.png) center/90px no-repeat;height:30vh;min-height:170px;border:2px solid transparent;transition:border-color .15s}
-.me video{width:100%;height:100%;object-fit:cover;transform:scaleX(-1);display:block}
-.lbl{position:absolute;bottom:8px;right:10px;background:#0009;border-radius:8px;padding:2px 8px;font-size:12px}
-.me.talk,.tile.talk{border-color:#8ab4f8}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
-.tile{position:relative;background:#2c2c2e;border-radius:14px;height:118px;border:2px solid transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;transition:border-color .15s}
-.tile .orb{width:58px;height:58px;border-radius:50%;background:#f4ead9;display:flex;align-items:center;justify-content:center;font-size:28px;transition:box-shadow .1s,transform .1s}
-.tile .nm{position:absolute;bottom:7px;right:10px;font-size:13px;font-weight:600}
-.tile .en{position:absolute;bottom:8px;left:10px;font-size:10px;color:#8e8e93;direction:ltr}
-.tile.soon{opacity:.55}.tile.soon:after{content:"جلد";position:absolute;top:7px;left:8px;font-size:10px;background:#48484a;border-radius:6px;padding:1px 6px}
-.tile.on .orb{box-shadow:0 0 0 3px #f28b82}
-.tile.on:before{content:"🎙";position:absolute;top:6px;right:8px;font-size:13px}
-.cap{background:#000;border-radius:12px;padding:9px 12px;margin-top:8px;min-height:58px}
-.cap small{display:block;color:#aeaeb2;font-size:11px;margin-bottom:2px}
-.cap div{font-size:15px;line-height:1.6}
-.ctl{display:flex;gap:8px;margin-top:10px;direction:ltr}
-.ctl button{flex:1;height:48px;border:0;border-radius:24px;background:#3a3a3c;color:#fff;font-size:18px}
-.ctl button.off{background:#f2f2f7;color:#1c1c1e}
-.ctl .end{flex:1.6;background:#ea4335}
-.start{width:100%;margin-top:10px;height:52px;border:0;border-radius:26px;background:#1a73e8;color:#fff;font-size:17px;font-weight:600}
-.login{background:#2c2c2e;border-radius:16px;padding:16px;margin-top:20px}
-.login input{width:100%;font-size:17px;padding:10px;border-radius:10px;border:1px solid #48484a;background:#1c1c1e;color:#fff;margin:10px 0;direction:ltr;text-align:center}
-.hide{display:none!important}
-.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.acts button{border:0;border-radius:16px;background:#3a3a3c;color:#fff;padding:8px 12px;font-size:14px}
-.list .it{background:#2c2c2e;border-radius:12px;padding:10px;margin-top:8px;font-size:14px;line-height:1.7}
-.list .it b{direction:ltr;display:block;text-align:left}.list pre{white-space:pre-wrap;direction:ltr;text-align:left;font-family:inherit;background:#1c1c1e;border-radius:8px;padding:8px;margin:6px 0}
-.list .st{font-size:11px;border-radius:6px;padding:1px 6px;background:#48484a}.list button{border:0;border-radius:12px;background:#48484a;color:#fff;padding:5px 10px;font-size:12px;margin-left:4px}
-.left{text-align:center;margin-top:30vh;color:#aeaeb2}
+.pill{background:#ffffff12;border:1px solid #ffffff1f;border-radius:20px;padding:7px 14px;font-size:14px;letter-spacing:.3px}
+.ic{width:38px;height:38px;border-radius:50%;background:#ffffff12;border:1px solid #ffffff1f;color:#fff;font-size:16px;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.sp{flex:1}.timer{font-size:13px;color:#9fb0d8;font-variant-numeric:tabular-nums}
+.hero{position:relative;height:250px;border-radius:20px;overflow:hidden;border:1px solid #3cc8ff33;background:
+ repeating-linear-gradient(90deg,#3cc8ff0f 0 1px,transparent 1px 40px),repeating-linear-gradient(0deg,#3cc8ff0f 0 1px,transparent 1px 40px),#060b1d;display:flex;align-items:center;justify-content:space-around;perspective:900px}
+.hero:after{content:"";position:absolute;left:0;right:0;height:60px;top:-60px;background:linear-gradient(#3cc8ff00,#3cc8ff22,#3cc8ff00);animation:scan 4s linear infinite}
+@keyframes scan{to{top:260px}}
+.coinwrap{position:relative;width:150px;height:150px;transform-style:preserve-3d}
+.ring{position:absolute;inset:-14px;border-radius:50%;border:2px solid #3cc8ff88;box-shadow:0 0 18px #3cc8ff66,inset 0 0 18px #3cc8ff44;animation:spin 6s linear infinite}
+.ring.r2{inset:-28px;border:1px dashed #b06bff99;animation-duration:10s;animation-direction:reverse}
+.ring.r3{inset:-4px;border:3px solid transparent;border-top-color:#ffd23f;border-bottom-color:#ffd23f;animation-duration:2.5s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.coin{position:absolute;inset:0;transform-style:preserve-3d;animation:flip 7s linear infinite}
+@keyframes flip{to{transform:rotateY(360deg)}}
+.face{position:absolute;inset:0;border-radius:50%;backface-visibility:hidden;display:flex;align-items:center;justify-content:center;
+ background:radial-gradient(circle at 35% 30%,#ffffff 0%,#dfe9ff 45%,#9fb4e8 100%);box-shadow:0 0 30px #3cc8ff99,inset 0 -8px 18px #0004}
+.face img{width:78%}.face.back{transform:rotateY(180deg);background:radial-gradient(circle at 35% 30%,#2b3d7a,#0d1534)}
+.face.back span{font-weight:800;font-size:30px;letter-spacing:3px;color:#3cc8ff;text-shadow:0 0 12px #3cc8ff}
+.coinlbl{position:absolute;bottom:-44px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:9px;letter-spacing:1px;color:#9fd8ff}
+.maria{position:relative;width:118px;height:118px;border-radius:50%;padding:4px;background:conic-gradient(#3cc8ff,#b06bff,#3cc8ff);animation:spin 5s linear infinite}
+.maria img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;animation:spin 5s linear infinite reverse}
+.mwrap{position:relative;text-align:center}
+.mwrap .nm{margin-top:10px;font-weight:700;letter-spacing:2px;color:#7fe0ff;font-size:14px}.mwrap .sub{font-size:11px;color:#9fb0d8}
+.mwrap.talk .maria{box-shadow:0 0 0 6px #3cc8ff33,0 0 40px #3cc8ffaa}
+.cam{position:absolute;right:8px;bottom:8px;width:84px;height:112px;border-radius:12px;overflow:hidden;border:2px solid #ffffff55;display:none;z-index:2}
+.cam video{width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px}
+.tile{position:relative;background:#ffffff0d;border:1px solid #ffffff1a;border-radius:16px;height:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;transition:.15s}
+.tile .orb{width:50px;height:50px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#bcd2ff 55%,#5b77c2);display:flex;align-items:center;justify-content:center;font-size:24px;transition:transform .1s,box-shadow .1s}
+.tile .nm{margin-top:8px;font-size:13px;font-weight:700}.tile .en{font-size:10px;color:#9fb0d8}
+.tile.soon{opacity:.45}.tile.soon:after{content:"Soon";position:absolute;top:6px;left:8px;font-size:9px;background:#ffffff22;border-radius:6px;padding:1px 6px}
+.tile.on{border-color:#3cc8ff;box-shadow:0 0 0 1px #3cc8ff66,0 0 22px #3cc8ff33}
+.tile.done:before{content:"✓";position:absolute;top:6px;right:9px;font-size:12px;color:#6ee7a8}
+.cap{background:#00000066;border:1px solid #ffffff14;border-radius:14px;padding:9px 12px;margin-top:10px;min-height:58px}
+.cap small{display:block;color:#7fe0ff;font-size:11px;letter-spacing:1px;margin-bottom:2px}.cap div{font-size:14px;line-height:1.6}
+.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.acts button{border:1px solid #ffffff22;border-radius:16px;background:#ffffff12;color:#fff;padding:8px 12px;font-size:13px}
+.list .it{background:#ffffff0d;border-radius:12px;padding:10px;margin-top:8px;font-size:14px;line-height:1.7}
+.list pre{white-space:pre-wrap;font-family:inherit;background:#00000055;border-radius:8px;padding:8px;margin:6px 0}
+.list .st{font-size:11px;border-radius:6px;padding:1px 6px;background:#ffffff22}.list button{border:0;border-radius:12px;background:#ffffff22;color:#fff;padding:5px 10px;font-size:12px;margin-right:4px}
+.ctl{display:flex;gap:8px;margin-top:12px}
+.ctl button{flex:1;height:50px;border:1px solid #ffffff22;border-radius:25px;background:#ffffff12;color:#fff;font-size:18px}
+.ctl button.off{background:#eef3ff;color:#05070f}.ctl .end{flex:1.5;background:#ea4335;border-color:#ea4335}
+.start{width:100%;margin-top:12px;height:54px;border:0;border-radius:27px;background:linear-gradient(90deg,#1a73e8,#7b4dff);color:#fff;font-size:17px;font-weight:600;letter-spacing:.4px;box-shadow:0 6px 24px #3c6cff55}
+.login{background:#ffffff0d;border-radius:16px;padding:16px;margin-top:20px}
+.login input{width:100%;font-size:17px;padding:10px;border-radius:10px;border:1px solid #ffffff33;background:#00000055;color:#fff;margin:10px 0;text-align:center}
+.hide{display:none!important}.left{text-align:center;margin-top:28vh;color:#9fb0d8}
+.ur{direction:rtl;text-align:right}
 </style></head><body><div class="app">
 
-<div class="bar"><a class="ic" href="panel.html" title="Panel">→</a><div class="pill">🗓️ ٹیم اپڈیٹ میٹنگ</div><div class="sp"></div><span class="timer" id="tm"></span>
+<div class="bar"><a class="ic" href="panel.html" title="Panel">←</a><div class="pill">🗓️ Team Update Meeting</div><div class="sp"></div><span class="timer" id="tm"></span>
  <button class="ic" id="spk" title="Speaker">🔊</button></div>
 
-<div class="login hide" id="login"><div>اپنی Owner PIN لکھیں</div>
- <input id="pin" type="password" inputmode="numeric" placeholder="PIN"><button class="start" id="go">میٹنگ کھولیں</button><div id="lmsg" style="color:#f28b82;margin-top:8px"></div></div>
+<div class="login hide" id="login"><div>Enter your Owner PIN</div>
+ <input id="pin" type="password" inputmode="numeric" placeholder="PIN"><button class="start" id="go">Open Meeting</button><div id="lmsg" style="color:#ff8a80;margin-top:8px"></div></div>
 
 <div id="room">
- <div class="me" id="me"><video id="cam" autoplay playsinline muted class="hide"></video><span class="lbl">آپ</span></div>
+ <div class="hero">
+  <div class="coinwrap"><div class="ring r2"></div><div class="ring"></div><div class="ring r3"></div>
+   <div class="coin"><div class="face"><img src="logo3d.png" alt="ATSS"></div><div class="face back"><span>ATSS</span></div></div>
+   <div class="coinlbl">AL-TARBIYYAH SCHOOL SYSTEM</div></div>
+  <div class="mwrap" id="mw"><div class="maria"><img src="avatar.jpg" alt="Maria"></div><div class="nm">MARIA</div><div class="sub">AI Chief of Staff · Host</div></div>
+  <div class="cam" id="camw"><video id="cam" autoplay playsinline muted></video></div>
+ </div>
  <div class="grid" id="grid"></div>
- <div class="cap"><small id="who">Maria AI</small><div id="txt">"میٹنگ شروع کریں" دبائیں — ایجنٹ ایک ایک کر کے رپورٹ دیں گے۔ کسی بھی ایجنٹ پر ٹیپ کر کے براہِ راست بات کریں۔</div></div>
+ <div class="cap"><small id="who">MARIA</small><div id="txt">Tap “Start Meeting”. Maria will host the meeting and take a report from each agent by voice. You can also tap any agent to talk to them directly.</div></div>
  <div class="acts" id="acts"></div><div class="list" id="list"></div>
- <button class="start" id="startb">▶ میٹنگ شروع کریں</button>
+ <button class="start" id="startb">▶ Start Meeting</button>
  <div class="ctl hide" id="ctl">
-  <button id="bcam" title="Camera">📷</button><button id="bmic" title="Mic">🎙️</button><button id="bnext" title="Next agent">⏭</button><button class="end" id="bend" title="End">📞</button></div>
+  <button id="bcam" title="Camera">📷</button><button id="bmic" title="Mic">🎙️</button><button id="bnext" title="Next">⏭</button><button class="end" id="bend" title="End">📞</button></div>
 </div>
-<div class="left hide" id="left"><div style="font-size:20px;color:#fff">آپ میٹنگ سے نکل گئے</div><div>ٹیم اپڈیٹ میٹنگ</div><button class="start" style="max-width:260px" onclick="location.reload()">دوبارہ شامل ہوں</button></div>
+<div class="left hide" id="left"><div style="font-size:20px;color:#fff">You left the meeting</div><div>Team Update Meeting</div><button class="start" style="max-width:260px" onclick="location.reload()">Rejoin</button></div>
 </div>
 
 <script src="config.js"></script><script src="maria-cloud.js"></script>
 <script>
 const $=id=>document.getElementById(id);
-// ===== Agents (one by one, more will be switched on later) =====
+let PIN=sessionStorage.getItem('maria_pin')||'',YT=null,PR=null;
+const DONE=JSON.parse(localStorage.getItem('yt_done')||'[]');
+const ytLoad=async()=>{try{const d=await (await fetch('data/youtube.json?'+Date.now())).json();YT=d;return{ok:true,...d}}catch(e){return{ok:false,msg:"Today's YouTube data is not ready yet"}}};
+const prLoad=async()=>{try{const d=await (await fetch('data/parents.json?'+Date.now())).json();PR=d;return{ok:true,...d}}catch(e){return{ok:true}}};
+// ===== Agents (male team, Maria hosts) =====
 const AGENTS=[
- {id:'report',ur:'رپورٹ ایجنٹ',en:'Report Agent',ic:'📝',ready:true,nm:'علینہ',voice:'Aoede',
-  focus:'تم "رپورٹ ایجنٹ" ہو۔ صرف آج کی اسٹاف رپورٹس کا مختصر خلاصہ دو: کس کیمپس سے کیا رپورٹ آئی، اہم مسائل اور شکایات، اور کس نے ابھی رپورٹ نہیں دی۔ فیس کی تفصیل مت بتاؤ، وہ فیس ایجنٹ بتائے گی۔'},
- {id:'fee',ur:'فیس ایجنٹ',en:'Fee Agent',ic:'💰',ready:true,nm:'صوفیہ',voice:'Leda',
-  load:async()=>{try{const d=await (await fetch('data/parents.json?'+Date.now())).json();PR=d;return{ok:true,...d}}catch(e){return{ok:true}}},
-  focus:d=>''+'تم "فیس ایجنٹ" ہو۔ صرف فیس کی بات کرو: آج کتنی فیس وصول ہوئی، کس کیمپس سے، فیس ریکوری اور والدین کو یاد دہانی کی صورتحال۔ آج کی اسٹاف رپورٹس میں فیس کی جو وصولی آئی ہو وہ بتاؤ، اور کہو کہ ہر فیملی کی بقایا اور وصولی کی تفصیل نیچے "یاد دہانی کی فہرست" میں ہے۔ اسکول کی کل فیس یا کل بقایا کا کوئی مجموعی عدد مت بتاؤ۔ جو ڈیٹا تمہارے پاس نہیں، وہ خود سے مت بناؤ، صاف بتاؤ کہ یہ معلومات ابھی موجود نہیں۔',
-  acts:[['📋 یاد دہانی کی فہرست','pr_sheet']]},
- {id:'admission',ur:'داخلہ ایجنٹ',en:'Admission Agent',ic:'🎒',ready:false},
- {id:'youtube',ur:'یوٹیوب ایجنٹ',en:'YouTube Agent',ic:'▶️',ready:true,nm:'غزل',voice:'Zephyr',
-  load:async()=>{try{const d=await (await fetch('data/youtube.json?'+Date.now())).json();YT=d;return{ok:true,...d}}catch(e){return{ok:false,msg:'یوٹیوب کی آج کی رپورٹ ابھی تیار نہیں ہوئی'}}},
-  focus:d=>`تم "یوٹیوب ایجنٹ" ہو اور راشد صاحب کا یوٹیوب چینل Smart Ai Hacks PK سنبھالتی ہو اور ہدف کمائی (monetization) ہے۔ چینل کا تازہ ڈیٹا یہ ہے:\n${d.text}\nیہ رپورٹ مختصر سناؤ: سبسکرائبرز اور ویوز میں تبدیلی، سب سے اچھی ویڈیو، اور کتنے آئیڈیاز اور اسکرپٹس تیار ہیں۔ پھر بتاؤ کہ نیچے کے بٹنوں سے نئے آئیڈیاز یا اسکرپٹس بنوائے جا سکتے ہیں۔ صرف اسی ڈیٹا کی بات کرو، کوئی عدد خود سے مت بناؤ۔`,
-  acts:[['💡 آج کے آئیڈیاز','yt_ideas'],['✍️ آج کے اسکرپٹس','yt_scripts'],['🎬 آج کی ویڈیو','yt_video']]},
- {id:'editor',ur:'ایڈیٹر ایجنٹ',en:'Editor Agent',ic:'🎬',ready:true,nm:'زارا',voice:'Callirrhoe',
-  load:async()=>{try{const d=await (await fetch('data/youtube.json?'+Date.now())).json();YT=d;return{ok:true,...d}}catch(e){return{ok:false,msg:'آج کا ڈیٹا ابھی تیار نہیں'}}},
-  focus:d=>`تم "ایڈیٹر ایجنٹ" ہو اور یوٹیوب چینل کے لیے 3D اسٹک مین Shorts بناتی ہو۔ ${d.video?'آج کی ویڈیو: "'+d.video.title+'" — حالت: '+(d.video.status==='public'?'Public ہو چکی':'Private، دوپہر 1 بجے خود Public ہوگی'):'آج کی ویڈیو ابھی تیار نہیں ہوئی۔'} یہ مختصر بتاؤ اور کہو کہ نیچے "آج کی ویڈیو" بٹن سے دیکھی جا سکتی ہے۔ اگر سر کہیں کہ ویڈیو روک دو تو اسے task کے طور پر محفوظ کرو۔`,
-  acts:[['🎬 آج کی ویڈیو','yt_video']]},
- {id:'parents',ur:'والدین ایجنٹ',en:'Parents Agent',ic:'👨‍👩‍👧',ready:true,nm:'ہانیہ',voice:'Despina',
-  load:async()=>{try{const d=await (await fetch('data/parents.json?'+Date.now())).json();PR=d;return{ok:true,...d}}catch(e){return{ok:false,msg:'فیس کی فہرست ابھی تیار نہیں'}}},
-  focus:d=>`تم "والدین ایجنٹ" ہو اور بقایا فیس والے والدین کو یاد دہانی بھجواتی ہو۔ فیس رجسٹر ${d.date} کو تازہ ہوا ہے۔ مختصر بتاؤ کہ نیچے "یاد دہانی کی فہرست" بٹن سے پرائیویٹ شیٹ کھلے گی، جس میں ہر فیملی کی بقایا اور وصول شدہ فیس لکھی ہے، سب سے زیادہ بقایا والے اوپر ہیں، اور ہر فیملی کے آگے WhatsApp بٹن ہے۔ کوئی نام، رقم یا گنتی خود سے مت بتاؤ۔`,
-  acts:[['📋 یاد دہانی کی فہرست','pr_sheet']]}];
-let PR=null;
-const RULES='\n\nمیٹنگ کے اصول: یہ ٹیم اپڈیٹ میٹنگ ہے، مالک راشد صاحب ہیں۔ اپنی بات 4-5 مختصر جملوں میں اردو میں کہو، پہلے اپنا نام بتاؤ (مثلاً "جی سر، فیس ایجنٹ...")۔ پھر پوچھو "سر کوئی حکم؟"۔ اگر وہ کوئی کام یا یاد دہانی دیں تو اسے task/reminder کے طور پر محفوظ کرو اور تصدیق کرو۔ اپنے شعبے سے باہر کی بات مختصر رکھو۔';
+ {id:'report',nm:'احمد',name:'Ahmed',en:'Report Agent',ic:'📝',voice:'Charon',ready:true,
+  focus:'تم "رپورٹ ایجنٹ" ہو۔ صرف آج کی اسٹاف رپورٹس کا مختصر خلاصہ دو: کس کیمپس سے کیا رپورٹ آئی، اہم مسائل اور شکایات، اور کس نے ابھی رپورٹ نہیں دی۔ فیس کی تفصیل مت بتاؤ، وہ حسن بتائیں گے۔'},
+ {id:'fee',nm:'حسن',name:'Hassan',en:'Fee Agent',ic:'💰',voice:'Orus',ready:true,load:prLoad,
+  focus:d=>'تم "فیس ایجنٹ" ہو۔ صرف فیس کی بات کرو: آج کی اسٹاف رپورٹس میں فیس کی جو وصولی آئی ہو وہ بتاؤ، اور کہو کہ ہر فیملی کی بقایا اور وصولی کی تفصیل نیچے "Reminder List" میں ہے۔ اسکول کی کل فیس یا کل بقایا کا کوئی مجموعی عدد مت بتاؤ۔ جو ڈیٹا تمہارے پاس نہیں، وہ خود سے مت بناؤ۔',
+  acts:[['📋 Reminder List','pr_sheet']]},
+ {id:'youtube',nm:'زین',name:'Zain',en:'YouTube Agent',ic:'▶️',voice:'Puck',ready:true,load:ytLoad,
+  focus:d=>`تم "یوٹیوب ایجنٹ" ہو اور راشد صاحب کا یوٹیوب چینل Smart Ai Hacks PK سنبھالتے ہو، ہدف کمائی (monetization) ہے۔ چینل کا تازہ ڈیٹا:\n${d.text}\nمختصر سناؤ: سبسکرائبرز اور ویوز میں تبدیلی، سب سے اچھی ویڈیو، اور کتنے آئیڈیاز اور اسکرپٹس تیار ہیں۔ صرف اسی ڈیٹا کی بات کرو، کوئی عدد خود سے مت بناؤ۔`,
+  acts:[["💡 Today's Ideas",'yt_ideas'],["✍️ Today's Scripts",'yt_scripts'],["🎬 Today's Video",'yt_video']]},
+ {id:'editor',nm:'علی',name:'Ali',en:'Editor Agent',ic:'🎬',voice:'Fenrir',ready:true,load:ytLoad,
+  focus:d=>`تم "ایڈیٹر ایجنٹ" ہو اور یوٹیوب چینل کے لیے 3D اسٹک مین Shorts بناتے ہو۔ ${d.video?'آج کی ویڈیو: "'+d.video.title+'" — حالت: '+(d.video.status==='public'?'Public ہو چکی':'Private، دوپہر 1 بجے خود Public ہوگی'):'آج کی ویڈیو ابھی تیار نہیں ہوئی۔'} یہ مختصر بتاؤ اور کہو کہ نیچے "Today's Video" بٹن سے دیکھی جا سکتی ہے۔ اگر سر کہیں کہ ویڈیو روک دو تو اسے task کے طور پر محفوظ کرو۔`,
+  acts:[["🎬 Today's Video",'yt_video']]},
+ {id:'parents',nm:'عمر',name:'Umar',en:'Parents Agent',ic:'👨‍👩‍👧',voice:'Algenib',ready:true,load:prLoad,
+  focus:d=>`تم "والدین ایجنٹ" ہو اور بقایا فیس والے والدین کو یاد دہانی بھجواتے ہو۔ فیس رجسٹر ${d.date||''} کو تازہ ہوا ہے۔ مختصر بتاؤ کہ نیچے "Reminder List" بٹن سے پرائیویٹ شیٹ کھلے گی، جس میں ہر فیملی کی بقایا اور وصول شدہ فیس لکھی ہے، سب سے زیادہ بقایا والے اوپر ہیں، اور ہر فیملی کے آگے WhatsApp بٹن ہے۔ کوئی نام، رقم یا گنتی خود سے مت بتاؤ۔`,
+  acts:[['📋 Reminder List','pr_sheet']]},
+ {id:'admission',nm:'بلال',name:'Bilal',en:'Admission Agent',ic:'🎒',ready:false}];
+const RULES='\n\nمیٹنگ کے اصول: یہ ٹیم اپڈیٹ میٹنگ ہے، مالک راشد صاحب ہیں اور میزبان ماریا ہیں۔ اپنی بات 4-5 مختصر جملوں میں اردو میں کہو۔ پھر پوچھو "سر کوئی حکم؟"۔ اگر سر کوئی کام یا یاد دہانی دیں تو اسے task/reminder کے طور پر محفوظ کرو اور تصدیق کرو۔ جب سر کہیں کہ اور کوئی کام نہیں، یا "ٹھیک ہے"، "آگے"، "اگلا"، "next" کہیں، تو کہو "شکریہ سر" اور فوراً next_agent فنکشن کال کرو۔ اگر سر میٹنگ ختم کرنے کا کہیں تو end_meeting کال کرو۔';
+const ready=AGENTS.map((a,i)=>a.ready?i:-1).filter(i=>i>=0);
+const nameList=ready.map(i=>AGENTS[i].nm+' ('+AGENTS[i].en+')').join('، ');
 
-let PIN=sessionStorage.getItem('maria_pin')||'';
 AGENTS.forEach((a,i)=>{const t=document.createElement('div');t.className='tile'+(a.ready?'':' soon');t.id='a_'+a.id;
- t.innerHTML=`<div class="orb">${a.ic}</div><span class="nm">${a.ur}</span><span class="en">${a.en}</span>`;t.onclick=()=>pick(i);$('grid').appendChild(t)});
+ t.innerHTML=`<div class="orb">${a.ic}</div><span class="nm">${a.name}</span><span class="en">${a.en}</span>`;t.onclick=()=>jump(i);$('grid').appendChild(t)});
 if(!PIN){$('login').classList.remove('hide');$('room').classList.add('hide')}
-$('go').onclick=async()=>{const p=$('pin').value.trim();const r=await mariaApi({action:'data',pin:p}).catch(()=>({ok:false,msg:'انٹرنیٹ کا مسئلہ'}));
- if(!r.ok){$('lmsg').textContent=r.msg||'غلط PIN';return}PIN=p;sessionStorage.setItem('maria_pin',p);$('login').classList.add('hide');$('room').classList.remove('hide')};
+$('go').onclick=async()=>{const p=$('pin').value.trim();const r=await mariaApi({action:'data',pin:p}).catch(()=>({ok:false,msg:'Internet problem'}));
+ if(!r.ok){$('lmsg').textContent=r.msg||'Wrong PIN';return}PIN=p;sessionStorage.setItem('maria_pin',p);$('login').classList.add('hide');$('room').classList.remove('hide')};
 
 // ===== audio =====
-let ctx,stream,node,outG,anOut,anIn,ws,cur=-1,on=false,muted=false,spk=true,nextT=0,play=[],t0=0,tmI;
+let ctx,stream,node,outG,anOut,anIn,ws=null,on=false,muted=false,spk=true,nextT=0,play=[],t0=0,tmI,cur=null,lastErr='';
 function say(who,txt){$('who').textContent=who;$('txt').textContent=txt}
 async function audioUp(){if(ctx)return true;
- try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})}catch(e){say('Maria AI','براہِ کرم مائیک کی اجازت دیں');return false}
+ try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})}catch(e){say('MARIA','Please allow microphone access');return false}
  ctx=new AudioContext();const code=`class P extends AudioWorkletProcessor{process(i){const c=i[0][0];if(c)this.port.postMessage(c.slice(0));return true}}registerProcessor('p',P)`;
  await ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([code],{type:'application/javascript'})));
  const src=ctx.createMediaStreamSource(stream);node=new AudioWorkletNode(ctx,'p');anIn=ctx.createAnalyser();anIn.fftSize=256;src.connect(anIn);
@@ -109,78 +130,90 @@ async function audioUp(){if(ctx)return true;
   if(buf.length>=1600&&ws&&ws.readyState===1){const o=new Int16Array(buf.length);for(let i=0;i<buf.length;i++)o[i]=Math.max(-1,Math.min(1,buf[i]))*32767;ws.send(o.buffer);buf=[]}};
  src.connect(node);loop();return true}
 function lvl(an){const d=new Uint8Array(an.fftSize);an.getByteTimeDomainData(d);let s=0;for(const v of d){const x=(v-128)/128;s+=x*x}return Math.min(1,Math.sqrt(s/d.length)*5)}
-function loop(){if(!ctx)return;const o=lvl(anOut),m=muted?0:lvl(anIn);
- document.querySelectorAll('.tile').forEach((t,i)=>{const sp=i===cur&&o>.04;t.classList.toggle('talk',sp);const b=t.querySelector('.orb');
-  b.style.transform=sp?`scale(${1+o*.15})`:'';b.style.boxShadow=sp?`0 0 0 3px #f28b82,0 0 ${10+o*30}px #f28b82`:''});
- $('me').classList.toggle('talk',m>.08);requestAnimationFrame(loop)}
+function loop(){if(!ctx)return;const o=lvl(anOut);
+ document.querySelectorAll('.tile').forEach((t,i)=>{const sp=cur&&cur.type==='agent'&&cur.i===i&&o>.04;const b=t.querySelector('.orb');
+  b.style.transform=sp?`scale(${1+o*.18})`:'';b.style.boxShadow=sp?`0 0 ${10+o*30}px #3cc8ff`:''});
+ $('mw').classList.toggle('talk',!!(cur&&cur.type==='host'&&o>.04));requestAnimationFrame(loop)}
 function flush(){play.forEach(s=>{try{s.stop()}catch(x){}});play=[];nextT=0}
-
-// ===== agent session =====
 function closeWs(){if(ws){ws.onclose=null;try{ws.close()}catch(e){}ws=null}flush()}
-async function pick(i){const a=AGENTS[i];
- if(!a.ready){say(a.ur,'یہ ایجنٹ اگلے مرحلے میں بنے گا، ان شاء اللہ۔');return}
- if(!on){await begin(false);if(!on)return}
- const had=!!ws;closeWs();cur=i;lastErr='';document.querySelectorAll('.tile').forEach((t,k)=>t.classList.toggle('on',k===i));
- $('acts').innerHTML='';$('list').innerHTML='';let f=a.focus;
- if(a.load){say(a.ur,'⏳ تازہ ڈیٹا لا رہی ہے...');const d=await a.load();if(cur!==i)return;if(!d.ok){apiErr(a,d);return}f=a.focus(d)}
- (a.acts||[]).forEach(([t,act,args])=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>doAct(a,act,args);$('acts').appendChild(b)});
- say(a.ur,'جڑ رہی ہے...');if(had)await new Promise(r=>setTimeout(r,1200));if(cur!==i)return;
- const who=`تم ماریا نہیں ہو۔ تمہارا نام ${a.nm} ہے، تم ماریا کی ٹیم کی ایک لڑکی ہو اور راشد صاحب کی "${a.ur}" ہو۔ ہمیشہ مؤنث صیغے بولو (مثلاً "میں بتاتی ہوں"، "میں نے دیکھا ہے"، "میں کر دوں گی")۔ اپنا تعارف "${a.nm}، ${a.ur}" کہہ کر کرو۔ ماریا کی پوری روزانہ رپورٹ کبھی مت سناؤ، صرف اپنے شعبے کی بات کرو۔`;
- ws=new MariaSocket(PIN,{},{
-  start:s=>who+'\n\n'+f+RULES+'\n\n(پس منظر کی معلومات — صرف ضرورت کے مطابق استعمال کرو، پوری مت سناؤ:)\n'+s,
-  setup:st=>{const sys=st.systemInstruction;const t=sys?(typeof sys==='string'?sys:((sys.parts||[]).map(x=>x.text||'').join('\n'))):'';
-    st.systemInstruction={parts:[{text:who+'\n'+f+RULES+'\n\n--- پس منظر (ماریا کا ڈیٹا اور ٹولز کے اصول؛ اس میں جہاں ماریا لکھا ہے وہاں تم '+a.nm+' ہو) ---\n'+t}]};
-    const gc=st.generationConfig||(st.generationConfig={});gc.speechConfig=Object.assign({},gc.speechConfig||{},{voiceConfig:{prebuiltVoiceConfig:{voiceName:a.voice}}});return st}});ws.binaryType='arraybuffer';
- ws.onopen=()=>say(a.ur,'🎙 بات جاری ہے — آپ بیچ میں بول کر حکم دے سکتے ہیں');
+const drained=()=>new Promise(r=>{const w=()=>{if(!ctx||ctx.currentTime>=nextT-0.05)r();else setTimeout(w,150)};w()});
+
+// ===== meeting flow: Maria hosts, agents report one by one =====
+let steps=[],si=-1,busy=false;
+function build(){steps=[{type:'host',k:'intro'}];ready.forEach((i,n)=>{if(n>0)steps.push({type:'host',k:'bridge',prev:ready[n-1],next:i});steps.push({type:'agent',i})});steps.push({type:'host',k:'end'})}
+const TOOLS_AGENT=[{name:'next_agent',description:'Call when Rashid sir says there is no more work with you, or says theek hai / aagay / agla / next.'},{name:'end_meeting',description:'Call when sir asks to end the meeting.'}];
+const TOOLS_HOST=[{name:'next_agent',description:'Call to bring in the next agent (after the intro, or when sir says yes / haan / next / agla).'},{name:'back_agent',description:'Call when sir wants to talk to the previous agent again.'},{name:'end_meeting',description:'Call when sir asks to end the meeting.'}];
+async function advance(d){if(busy||si+d>=steps.length||si+d<0)return;busy=true;await drained();await new Promise(r=>setTimeout(r,350));busy=false;if(on)run(Math.max(0,Math.min(steps.length-1,si+d)))}
+function jump(i){const a=AGENTS[i];if(!a.ready){say(a.name+' · '+a.en,'This agent is coming in the next phase, in sha Allah.');return}
+ if(!steps.length)build();const k=steps.findIndex(s=>s.type==='agent'&&s.i===i);if(!on){begin(k);return}run(k)}
+function mkSetup(sysText,voice,decls){return st=>{const sys=st.systemInstruction;const t=sys?(typeof sys==='string'?sys:((sys.parts||[]).map(x=>x.text||'').join('\n'))):'';
+ st.systemInstruction={parts:[{text:sysText+'\n\n--- پس منظر (ماریا کا ڈیٹا اور ٹولز کے اصول) ---\n'+t}]};
+ if(voice){const gc=st.generationConfig||(st.generationConfig={});gc.speechConfig=Object.assign({},gc.speechConfig||{},{voiceConfig:{prebuiltVoiceConfig:{voiceName:voice}}})}
+ st.tools=(st.tools||[]).concat([{functionDeclarations:decls}]);return st}}
+async function run(k){const had=!!ws;si=k;const s=steps[k];if(!s)return;cur=s;closeWs();lastErr='';$('acts').innerHTML='';$('list').innerHTML='';
+ document.querySelectorAll('.tile').forEach((t,j)=>{t.classList.toggle('on',s.type==='agent'&&j===s.i)});
+ const myStep=k;let label,sysText,voice=null,decls,focus='';
+ const tools={next_agent:()=>{markDone();advance(1)},back_agent:()=>advance(-2),end_meeting:()=>{const e=steps.length-1;if(si!==e){busy=true;drained().then(()=>{busy=false;if(on)run(e)})}}};
+ if(s.type==='host'){label='MARIA · Host';decls=TOOLS_HOST;
+  sysText='تم ماریا ہو، راشد صاحب کی AI چیف آف اسٹاف اور اس ٹیم میٹنگ کی میزبان۔ ہمیشہ مؤنث صیغے بولو۔ بہت مختصر بولو (1-2 جملے)۔ خود کوئی رپورٹ مت سناؤ، رپورٹیں ایجنٹس دیں گے۔';
+  if(s.k==='intro')focus=`سر کو سلام کرو، بتاؤ کہ آج کی میٹنگ میں ٹیم تیار ہے: ${nameList}۔ پھر کہو "پہلے ${AGENTS[ready[0]].nm} رپورٹ دیں گے" اور فوراً next_agent کال کرو۔`;
+  else if(s.k==='bridge')focus=`ابھی ${AGENTS[s.prev].nm} (${AGENTS[s.prev].en}) نے رپورٹ دی ہے۔ صرف یہ پوچھو: "سر، اگر ${AGENTS[s.prev].nm} سے اور کوئی کام نہیں تو میں ${AGENTS[s.next].nm} سے رپورٹ لوں؟" اگر سر ہاں، جی، ٹھیک ہے، آگے یا next کہیں تو next_agent کال کرو۔ اگر سر ${AGENTS[s.prev].nm} سے دوبارہ بات کرنا چاہیں تو back_agent کال کرو۔ اگر میٹنگ ختم کرنے کا کہیں تو end_meeting کال کرو۔`;
+  else focus='سب ایجنٹس کی رپورٹ مکمل ہو گئی ہے۔ سر کا شکریہ ادا کرو، 2 جملوں میں بتاؤ کہ آج کی میٹنگ مکمل ہوئی اور جو کام سر نے دیے وہ tasks میں محفوظ ہیں، پھر خدا حافظ کہو۔';
+  say(label,'Connecting...');
+ }else{const a=AGENTS[s.i];label=a.name+' · '+a.en;voice=a.voice;decls=TOOLS_AGENT;
+  let f=a.focus;if(a.load){say(label,'Loading latest data...');const d=await a.load();if(si!==myStep)return;if(!d.ok){say(label,'⚠️ '+d.msg);return}f=a.focus(d)}
+  (a.acts||[]).forEach(([t,act])=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>doAct(a,act);$('acts').appendChild(b)});
+  sysText=`تم ماریا نہیں ہو۔ تمہارا نام ${a.nm} ہے، تم مرد ہو اور راشد صاحب کی ٹیم کے "${a.en}" ہو۔ ہمیشہ مذکر صیغے بولو (مثلاً "میں بتاتا ہوں")۔ اپنا تعارف "${a.nm}، ${a.en}" کہہ کر کرو۔ ماریا کی پوری روزانہ رپورٹ کبھی مت سناؤ، صرف اپنے شعبے کی بات کرو۔`;
+  focus=f+RULES;say(label,'Connecting...')}
+ if(had)await new Promise(r=>setTimeout(r,900));if(si!==myStep)return;
+ ws=new MariaSocket(PIN,{},{start:b=>sysText+'\n\n'+focus+'\n\n(پس منظر کی معلومات — صرف ضرورت کے مطابق استعمال کرو، پوری مت سناؤ:)\n'+b,
+  setup:mkSetup(sysText+'\n'+focus,voice,decls),tools});
+ ws.binaryType='arraybuffer';
+ ws.onopen=()=>say(label,'🎙 Live — speak anytime to give instructions');
  ws.onmessage=e=>{if(typeof e.data==='string'){const m=JSON.parse(e.data);
    if(m.type==='interrupt')flush();
-   if(m.type==='fallback'){say(a.ur,'⚠️ الگ آواز کی اجازت نہیں ملی، عام آواز میں جڑ رہی ہے...');return}
-   if(m.type==='turn')say(a.ur,'✔ سن رہی ہوں… حکم دیں، یا ⏭ دبا کر اگلے ایجنٹ پر جائیں');
-   if(m.type==='saved')say(a.ur,'✅ محفوظ ہو گیا');
-   if(m.type==='error'){lastErr=m.msg||'';say(a.ur,'⚠️ مسئلہ: '+lastErr)}return}
-  const i16=new Int16Array(e.data),b=ctx.createBuffer(1,i16.length,24000),ch=b.getChannelData(0);for(let k=0;k<i16.length;k++)ch[k]=i16[k]/32768;
-  const s=ctx.createBufferSource();s.buffer=b;s.connect(outG);nextT=Math.max(nextT,ctx.currentTime);s.start(nextT);nextT+=b.duration;play.push(s);s.onended=()=>{play=play.filter(x=>x!==s)}};
- ws.onclose=()=>{if(on&&cur===i)say(a.ur,lastErr?'⚠️ مسئلہ: '+lastErr+' — دوبارہ ٹیپ کریں':'کال ختم ہوئی — دوبارہ ٹیپ کریں یا ⏭ دبائیں')}}
-let lastErr='';
-async function begin(first=true){if(!(await audioUp()))return;if(ctx.state==='suspended')await ctx.resume();
- on=true;$('startb').classList.add('hide');$('ctl').classList.remove('hide');t0=Date.now();clearInterval(tmI);
+   if(m.type==='fallback'){say(label,'⚠️ Custom voice not allowed — connecting with default voice (use ⏭ to move on)');return}
+   if(m.type==='turn')say(label,s.type==='host'?'🎧 Maria is listening...':'🎧 Listening — give an instruction, or say “next”');
+   if(m.type==='saved')say(label,'✅ Saved');
+   if(m.type==='error'){lastErr=m.msg||'';say(label,'⚠️ Problem: '+lastErr)}return}
+  const i16=new Int16Array(e.data),b=ctx.createBuffer(1,i16.length,24000),ch=b.getChannelData(0);for(let k2=0;k2<i16.length;k2++)ch[k2]=i16[k2]/32768;
+  const src=ctx.createBufferSource();src.buffer=b;src.connect(outG);nextT=Math.max(nextT,ctx.currentTime);src.start(nextT);nextT+=b.duration;play.push(src);src.onended=()=>{play=play.filter(x=>x!==src)}};
+ ws.onclose=()=>{if(on&&si===myStep){if(s.type==='host'&&s.k==='end'){finish();return}say(label,lastErr?'⚠️ Problem: '+lastErr+' — tap to retry':'Call ended — tap an agent or press ⏭')}}}
+function markDone(){if(cur&&cur.type==='agent')$('a_'+AGENTS[cur.i].id).classList.add('done')}
+function finish(){say('MARIA','✅ Meeting complete. Tap any agent to talk again, or 📞 to leave.')}
+async function begin(k=0){if(!(await audioUp()))return;if(ctx.state==='suspended')await ctx.resume();
+ on=true;build();$('startb').classList.add('hide');$('ctl').classList.remove('hide');t0=Date.now();clearInterval(tmI);
  tmI=setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$('tm').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},1000);
- if(first)pick(0)}
-function apiErr(a,d){if(d.msg==='NO_API'||d.msg==='NEED_KEY'){say(a.ur,'⚙️ اس ایجنٹ کا سیٹ اپ باقی ہے — سیٹ اپ صفحہ کھل رہا ہے...');setTimeout(()=>location.href='setup.html',1500)}else say(a.ur,'مسئلہ: '+d.msg)}
-let YT=null;const DONE=JSON.parse(localStorage.getItem('yt_done')||'[]');
-async function doAct(a,act,args){if(act==='pr_sheet'){if(PR&&PR.sheet){window.open(PR.sheet,'_blank');say(a.ur,'📋 شیٹ کھل رہی ہے — WhatsApp ✉ پر ٹیپ کریں، پیغام تیار ملے گا')}return}
- if(act==='yt_video'){const v=YT&&YT.video;if(v&&v.url){say('ایڈیٹر ایجنٹ','🎬 '+v.title+' — '+(v.status==='public'?'Public ہو چکی':'ابھی Private ہے، دوپہر 1 بجے Public ہوگی'));window.open(v.url,'_blank')}else say('ایڈیٹر ایجنٹ','آج کی ویڈیو ابھی تیار نہیں ہوئی');return}
- if(YT&&act.startsWith('yt_')){const it=(act==='yt_ideas'?YT.ideas:YT.scripts)||[];showList(it.map(x=>({...x,status:DONE.includes(x.id)?'done':(x.script?'script':'idea')})));
-  say(a.ur,'📋 '+it.length+' '+(act==='yt_ideas'?'آئیڈیاز':'اسکرپٹس')+' نیچے ہیں');
-  if(ws&&ws.sendText)ws.sendText('(سسٹم اطلاع) سر نے یہ فہرست کھولی ہے:\n'+it.map((x,i)=>(i+1)+'. '+x.title).join('\n')+'\nانہیں 2-3 جملوں میں مختصر بتاؤ۔');return}
-say(a.ur,'⏳ کام ہو رہا ہے، 20-40 سیکنڈ لگ سکتے ہیں...');const r=await agentsApi({action:act,pin:PIN,...args});
- if(!r.ok){apiErr(a,r);return}
- if(act==='yt_list'){showList(r.items);say(a.ur,'📋 تازہ فہرست نیچے ہے');return}
- say(a.ur,'✅ '+r.text.split('\n')[0]);showList(r.items);
- if(ws&&ws.sendText)ws.sendText('(سسٹم اطلاع) یہ کام ابھی مکمل ہوا:\n'+r.text+'\nیہ نتیجہ سر کو 2-3 مختصر جملوں میں سناؤ۔')}
-const STL={idea:'💡 آئیڈیا',script:'✍️ اسکرپٹ تیار',done:'✅ اپلوڈ ہو گیا',skip:'⏭ چھوڑ دیا'};
-function showList(items){const L=$('list');L.innerHTML=items&&items.length?'':'<div class="it">ابھی کچھ نہیں</div>';
- (items||[]).forEach(x=>{const d=document.createElement('div');d.className='it';
-  d.innerHTML=`<span class="st"></span> <b></b><div class="why"></div>${x.script?'<details><summary>اسکرپٹ دیکھیں</summary><pre></pre></details>':''}<div style="text-align:left;margin-top:4px"></div>`;
-  d.querySelector('.st').textContent=STL[x.status]||x.status;d.querySelector('b').textContent=x.title;d.querySelector('.why').textContent=x.why||'';
-  if(x.script)d.querySelector('pre').textContent=`HOOK: ${x.hook}\n\n${x.script}\n\n— ON SCREEN —\n${x.onscreen||''}\n\n— DESCRIPTION —\n${x.description||''}\n\n${x.tags||''}`;
-  const bx=d.lastElementChild;
-  if(x.script){const c=document.createElement('button');c.textContent='📋 کاپی';c.onclick=()=>{navigator.clipboard.writeText(x.title+'\n\n'+d.querySelector('pre').textContent);c.textContent='✅'};bx.appendChild(c)}
-  if(x.status!=='done'){const k=document.createElement('button');k.textContent='✔ ہو گیا';k.onclick=async()=>{DONE.push(x.id);localStorage.setItem('yt_done',JSON.stringify(DONE));const r={ok:true};if(r.ok){x.status='done';d.querySelector('.st').textContent=STL.done;k.remove()}};bx.appendChild(k)}
-  L.appendChild(d)})}
-function nextAgent(){for(let k=cur+1;k<AGENTS.length;k++)if(AGENTS[k].ready){pick(k);return}
- closeWs();cur=-1;document.querySelectorAll('.tile').forEach(t=>t.classList.remove('on'));say('Maria AI','✅ سب ایجنٹس کی رپورٹ مکمل۔ کسی ایجنٹ پر ٹیپ کر کے دوبارہ بات کریں یا 📞 سے میٹنگ ختم کریں۔')}
+ run(k)}
 function endAll(){on=false;closeWs();clearInterval(tmI);try{stream.getTracks().forEach(t=>t.stop())}catch(e){}try{camS&&camS.getTracks().forEach(t=>t.stop())}catch(e){}
  try{ctx.close()}catch(e){}ctx=null;$('room').classList.add('hide');$('left').classList.remove('hide')}
 
+// ===== agent actions =====
+async function doAct(a,act){const L=a.name+' · '+a.en;
+ if(act==='pr_sheet'){if(PR&&PR.sheet){window.open(PR.sheet,'_blank');say(L,'📋 Opening sheet — tap “WhatsApp ✉” to send a ready message')}return}
+ if(act==='yt_video'){const v=YT&&YT.video;if(v&&v.url){say(L,'🎬 '+v.title+' — '+(v.status==='public'?'Public':'Private, goes public at 1 PM'));window.open(v.url,'_blank')}else say(L,"Today's video is not ready yet");return}
+ if(YT){const it=(act==='yt_ideas'?YT.ideas:YT.scripts)||[];showList(it.map(x=>({...x,status:DONE.includes(x.id)?'done':(x.script?'script':'idea')})));
+  say(L,'📋 '+it.length+(act==='yt_ideas'?' ideas':' scripts')+' below');
+  if(ws&&ws.sendText)ws.sendText('(سسٹم اطلاع) سر نے یہ فہرست کھولی ہے:\n'+it.map((x,i)=>(i+1)+'. '+x.title).join('\n')+'\nانہیں 2-3 جملوں میں مختصر بتاؤ۔')}}
+const STL={idea:'💡 Idea',script:'✍️ Script ready',done:'✅ Uploaded'};
+function showList(items){const L=$('list');L.innerHTML=items&&items.length?'':'<div class="it">Nothing yet</div>';
+ (items||[]).forEach(x=>{const d=document.createElement('div');d.className='it';
+  d.innerHTML=`<span class="st"></span> <b></b><div class="why ur"></div>${x.script?'<details><summary>View script</summary><pre></pre></details>':''}<div style="margin-top:4px"></div>`;
+  d.querySelector('.st').textContent=STL[x.status]||x.status;d.querySelector('b').textContent=x.title;d.querySelector('.why').textContent=x.why||'';
+  if(x.script)d.querySelector('pre').textContent=`HOOK: ${x.hook}\n\n${x.script}\n\n— ON SCREEN —\n${x.onscreen||''}\n\n— DESCRIPTION —\n${x.description||''}\n\n${x.tags||''}`;
+  const bx=d.lastElementChild;
+  if(x.script){const c=document.createElement('button');c.textContent='📋 Copy';c.onclick=()=>{navigator.clipboard.writeText(x.title+'\n\n'+d.querySelector('pre').textContent);c.textContent='✅'};bx.appendChild(c)}
+  if(x.status!=='done'){const k=document.createElement('button');k.textContent='✔ Done';k.onclick=()=>{DONE.push(x.id);localStorage.setItem('yt_done',JSON.stringify(DONE));d.querySelector('.st').textContent=STL.done;k.remove()};bx.appendChild(k)}
+  L.appendChild(d)})}
+
 // ===== controls =====
 let camS=null;
-$('startb').onclick=()=>begin(true);
-$('bnext').onclick=nextAgent;
+$('startb').onclick=()=>begin(0);
+$('bnext').onclick=()=>{if(!on)return;busy=false;flush();markDone();run(Math.min(steps.length-1,si+1))};
 $('bend').onclick=endAll;
 $('bmic').onclick=()=>{muted=!muted;$('bmic').classList.toggle('off',muted);$('bmic').textContent=muted?'🔇':'🎙️'};
 $('spk').onclick=()=>{spk=!spk;if(outG)outG.gain.value=spk?1:0;$('spk').textContent=spk?'🔊':'🔈'};
-$('bcam').onclick=async()=>{if(camS){camS.getTracks().forEach(t=>t.stop());camS=null;$('cam').classList.add('hide');$('bcam').classList.remove('off');return}
- try{camS=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user'}});$('cam').srcObject=camS;$('cam').classList.remove('hide');$('bcam').classList.add('off')}catch(e){say('Maria AI','کیمرہ کی اجازت نہیں ملی')}};
+$('bcam').onclick=async()=>{if(camS){camS.getTracks().forEach(t=>t.stop());camS=null;$('camw').style.display='none';$('bcam').classList.remove('off');return}
+ try{camS=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user'}});$('cam').srcObject=camS;$('camw').style.display='block';$('bcam').classList.add('off')}catch(e){say('MARIA','Camera permission denied')}};
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></body></html>
