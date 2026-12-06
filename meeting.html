@@ -73,7 +73,7 @@ html,body{margin:0;min-height:100%;background:radial-gradient(1200px 700px at 50
   <div class="cam" id="camw"><video id="cam" autoplay playsinline muted></video></div>
  </div>
  <div class="grid" id="grid"></div>
- <div class="cap"><small id="who">MARIA</small><div id="txt">Tap “Start Meeting”. Maria will host the meeting and take a report from each agent by voice. You can also tap any agent to talk to them directly.</div></div>
+ <div class="cap"><small id="who">MARIA</small><div id="txt">Tap “Start Meeting”. Maria will get the team ready; then each agent reports by voice — say “next” to move to the next agent. You can also tap any agent to talk to them directly.</div></div>
  <div class="acts" id="acts"></div><div class="list" id="list"></div>
  <button class="start" id="startb">▶ Start Meeting</button>
  <div class="ctl hide" id="ctl">
@@ -106,7 +106,7 @@ const AGENTS=[
   focus:d=>`تم "والدین ایجنٹ" ہو اور بقایا فیس والے والدین کو یاد دہانی بھجواتے ہو۔ فیس رجسٹر ${d.date||''} کو تازہ ہوا ہے۔ مختصر بتاؤ کہ نیچے "Reminder List" بٹن سے پرائیویٹ شیٹ کھلے گی، جس میں ہر فیملی کی بقایا اور وصول شدہ فیس لکھی ہے، سب سے زیادہ بقایا والے اوپر ہیں، اور ہر فیملی کے آگے WhatsApp بٹن ہے۔ کوئی نام، رقم یا گنتی خود سے مت بتاؤ۔`,
   acts:[['📋 Reminder List','pr_sheet']]},
  {id:'admission',nm:'بلال',name:'Bilal',en:'Admission Agent',ic:'🎒',ready:false}];
-const RULES='\n\nمیٹنگ کے اصول: یہ ٹیم اپڈیٹ میٹنگ ہے، مالک راشد صاحب ہیں اور میزبان ماریا ہیں۔ اپنی بات 4-5 مختصر جملوں میں اردو میں کہو۔ پھر پوچھو "سر کوئی حکم؟"۔ اگر سر کوئی کام یا یاد دہانی دیں تو اسے task/reminder کے طور پر محفوظ کرو اور تصدیق کرو۔ جب سر کہیں کہ اور کوئی کام نہیں، یا "ٹھیک ہے"، "آگے"، "اگلا"، "next" کہیں، تو کہو "شکریہ سر" اور فوراً next_agent فنکشن کال کرو۔ اگر سر میٹنگ ختم کرنے کا کہیں تو end_meeting کال کرو۔';
+const RULES='\n\nمیٹنگ کے اصول: یہ ٹیم اپڈیٹ میٹنگ ہے، مالک راشد صاحب ہیں اور میزبان ماریا ہیں۔ اپنی بات 4-5 مختصر جملوں میں اردو میں کہو۔ پھر پوچھو "سر کوئی حکم؟"۔ اگر سر پچھلے ایجنٹ سے بات کرنا چاہیں تو back_agent کال کرو۔ اگر سر کوئی کام یا یاد دہانی دیں تو اسے task/reminder کے طور پر محفوظ کرو اور تصدیق کرو۔ جب سر کہیں کہ اور کوئی کام نہیں، یا "ٹھیک ہے"، "آگے"، "اگلا"، "next" کہیں، تو کہو "شکریہ سر" اور فوراً next_agent فنکشن کال کرو۔ اگر سر میٹنگ ختم کرنے کا کہیں تو end_meeting کال کرو۔';
 const ready=AGENTS.map((a,i)=>a.ready?i:-1).filter(i=>i>=0);
 const nameList=ready.map(i=>AGENTS[i].nm+' ('+AGENTS[i].en+')').join('، ');
 
@@ -140,9 +140,9 @@ const drained=()=>new Promise(r=>{const w=()=>{if(!ctx||ctx.currentTime>=nextT-0
 
 // ===== meeting flow: Maria hosts, agents report one by one =====
 let steps=[],si=-1,busy=false;
-function build(){steps=[{type:'host',k:'intro'}];ready.forEach((i,n)=>{if(n>0)steps.push({type:'host',k:'bridge',prev:ready[n-1],next:i});steps.push({type:'agent',i})});steps.push({type:'host',k:'end'})}
-const TOOLS_AGENT=[{name:'next_agent',description:'Call when Rashid sir says there is no more work with you, or says theek hai / aagay / agla / next.'},{name:'end_meeting',description:'Call when sir asks to end the meeting.'}];
-const TOOLS_HOST=[{name:'next_agent',description:'Call to bring in the next agent (after the intro, or when sir says yes / haan / next / agla).'},{name:'back_agent',description:'Call when sir wants to talk to the previous agent again.'},{name:'end_meeting',description:'Call when sir asks to end the meeting.'}];
+function build(){steps=[{type:'host',k:'intro'}];ready.forEach(i=>steps.push({type:'agent',i}));steps.push({type:'host',k:'end'})}
+const TOOLS_AGENT=[{name:'next_agent',description:'Call when Rashid sir says there is no more work with you, or says theek hai / aagay / agla / next.'},{name:'back_agent',description:'Call when sir wants to talk to the previous agent again.'},{name:'end_meeting',description:'Call when sir asks to end the meeting.'}];
+const TOOLS_HOST=[{name:'next_agent',description:'Call when sir says yes / haan / jee / start / next to begin the meeting.'},{name:'end_meeting',description:'Call when sir asks to end the meeting.'}];
 async function advance(d){if(busy||si+d>=steps.length||si+d<0)return;busy=true;await drained();await new Promise(r=>setTimeout(r,350));busy=false;if(on)run(Math.max(0,Math.min(steps.length-1,si+d)))}
 function jump(i){const a=AGENTS[i];if(!a.ready){say(a.name+' · '+a.en,'This agent is coming in the next phase, in sha Allah.');return}
  if(!steps.length)build();const k=steps.findIndex(s=>s.type==='agent'&&s.i===i);if(!on){begin(k);return}run(k)}
@@ -153,11 +153,10 @@ function mkSetup(sysText,voice,decls){return st=>{const sys=st.systemInstruction
 async function run(k){const had=!!ws;si=k;const s=steps[k];if(!s)return;cur=s;closeWs();lastErr='';$('acts').innerHTML='';$('list').innerHTML='';
  document.querySelectorAll('.tile').forEach((t,j)=>{t.classList.toggle('on',s.type==='agent'&&j===s.i)});
  const myStep=k;let label,sysText,voice=null,decls,focus='';
- const tools={next_agent:()=>{markDone();advance(1)},back_agent:()=>advance(-2),end_meeting:()=>{const e=steps.length-1;if(si!==e){busy=true;drained().then(()=>{busy=false;if(on)run(e)})}}};
+ const tools={next_agent:()=>{markDone();advance(1)},back_agent:()=>advance(-1),end_meeting:()=>{const e=steps.length-1;if(si!==e){busy=true;drained().then(()=>{busy=false;if(on)run(e)})}}};
  if(s.type==='host'){label='MARIA · Host';decls=TOOLS_HOST;
   sysText='تم ماریا ہو، راشد صاحب کی AI چیف آف اسٹاف اور اس ٹیم میٹنگ کی میزبان۔ ہمیشہ مؤنث صیغے بولو۔ بہت مختصر بولو (1-2 جملے)۔ خود کوئی رپورٹ مت سناؤ، رپورٹیں ایجنٹس دیں گے۔';
-  if(s.k==='intro')focus=`سر کو سلام کرو، بتاؤ کہ آج کی میٹنگ میں ٹیم تیار ہے: ${nameList}۔ پھر کہو "پہلے ${AGENTS[ready[0]].nm} رپورٹ دیں گے" اور فوراً next_agent کال کرو۔`;
-  else if(s.k==='bridge')focus=`ابھی ${AGENTS[s.prev].nm} (${AGENTS[s.prev].en}) نے رپورٹ دی ہے۔ صرف یہ پوچھو: "سر، اگر ${AGENTS[s.prev].nm} سے اور کوئی کام نہیں تو میں ${AGENTS[s.next].nm} سے رپورٹ لوں؟" اگر سر ہاں، جی، ٹھیک ہے، آگے یا next کہیں تو next_agent کال کرو۔ اگر سر ${AGENTS[s.prev].nm} سے دوبارہ بات کرنا چاہیں تو back_agent کال کرو۔ اگر میٹنگ ختم کرنے کا کہیں تو end_meeting کال کرو۔`;
+  if(s.k==='intro')focus='صرف ایک جملہ بولو: "السلام علیکم سر، میٹنگ شروع کرنے کے لیے ایجنٹس کو تیار کروں؟" جیسے ہی سر ہاں، جی، ٹھیک ہے یا شروع کرو کہیں، فوراً next_agent کال کرو، اور کچھ مت بولو۔';
   else focus='سب ایجنٹس کی رپورٹ مکمل ہو گئی ہے۔ سر کا شکریہ ادا کرو، 2 جملوں میں بتاؤ کہ آج کی میٹنگ مکمل ہوئی اور جو کام سر نے دیے وہ tasks میں محفوظ ہیں، پھر خدا حافظ کہو۔';
   say(label,'Connecting...');
  }else{const a=AGENTS[s.i];label=a.name+' · '+a.en;voice=a.voice;decls=TOOLS_AGENT;
@@ -165,7 +164,7 @@ async function run(k){const had=!!ws;si=k;const s=steps[k];if(!s)return;cur=s;cl
   (a.acts||[]).forEach(([t,act])=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>doAct(a,act);$('acts').appendChild(b)});
   sysText=`تم ماریا نہیں ہو۔ تمہارا نام ${a.nm} ہے، تم مرد ہو اور راشد صاحب کی ٹیم کے "${a.en}" ہو۔ ہمیشہ مذکر صیغے بولو (مثلاً "میں بتاتا ہوں")۔ اپنا تعارف "${a.nm}، ${a.en}" کہہ کر کرو۔ ماریا کی پوری روزانہ رپورٹ کبھی مت سناؤ، صرف اپنے شعبے کی بات کرو۔`;
   focus=f+RULES;say(label,'Connecting...')}
- if(had)await new Promise(r=>setTimeout(r,900));if(si!==myStep)return;
+ if(had)await new Promise(r=>setTimeout(r,400));if(si!==myStep)return;
  ws=new MariaSocket(PIN,{},{start:b=>sysText+'\n\n'+focus+'\n\n(پس منظر کی معلومات — صرف ضرورت کے مطابق استعمال کرو، پوری مت سناؤ:)\n'+b,
   setup:mkSetup(sysText+'\n'+focus,voice,decls),tools});
  ws.binaryType='arraybuffer';
