@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-12",
   "channel": "Smart Ai Hacks PK",
   "handle": "@smartaihackspk",
   "channel_id": "UCHBTcN_TENZidg6in84cfHg",
-  "subs": 24,
-  "views": 6238,
-  "videos": 20,
+  "subs": 25,
+  "views": 9149,
+  "videos": 23,
   "recent": [
+    {
+      "title": "Same AI, Different Result",
+      "date": "2026-12-09",
+      "views": 11,
+      "likes": 1
+    },
+    {
+      "title": "Day 9: Turn Any Long Article Into 5 Lines with AI",
+      "date": "2026-12-07",
+      "views": 2,
+      "likes": 2
+    },
+    {
+      "title": "AI Can Plan It. Only You Can Do It.",
+      "date": "2026-12-07",
+      "views": 1069,
+      "likes": 5
+    },
     {
       "title": "2 Hours of Work in 5 Minutes With AI",
       "date": "2026-12-06",
-      "views": 917,
-      "likes": 10
+      "views": 1014,
+      "likes": 12
     },
     {
       "title": "Day 8: AI Explained My Hardest Topic Like I'm 5",
       "date": "2026-12-06",
-      "views": 46,
-      "likes": 1
+      "views": 68,
+      "likes": 2
     },
     {
       "title": "Discipline Beats Motivation. Every Time.",
       "date": "2026-12-06",
-      "views": 715,
+      "views": 717,
       "likes": 4
-    },
-    {
-      "title": "AI Won't Replace You. This Will.",
-      "date": "2026-12-05",
-      "views": 1079,
-      "likes": 30
-    },
-    {
-      "title": "10 FREE AI Tools Every Student & Teacher Must Use in 2026 (long)",
-      "date": "2026-12-04",
-      "views": 6,
-      "likes": 2
-    },
-    {
-      "title": "1% Better Every Day = 37x",
-      "date": "2026-12-04",
-      "views": 1159,
-      "likes": 52
     }
   ],
   "best": [
@@ -55,84 +55,84 @@
     },
     {
       "title": "1% Better Every Day = 37x",
-      "views": 1159
+      "views": 1162
     }
   ],
   "ideas": [
     {
-      "id": "Y1207-1",
-      "title": "Stop Waiting for Monday 📅",
-      "hook": "Monday never comes. Today does.",
-      "why": "'Start Before You're Ready' اسی پیغام پر 1,396 ویوز کے ساتھ چینل کی نمبر ون ویڈیو ہے"
+      "id": "Y1212-1",
+      "title": "Your Phone Is Stealing Your Mornings 📱",
+      "hook": "You touched your phone before your feet touched the floor.",
+      "why": "'Start Before You're Ready' جیسی روزمرہ زندگی والی ویڈیو 1,396 ویوز کے ساتھ اب بھی نمبر ون ہے"
     },
     {
-      "id": "Y1207-2",
-      "title": "He Asked AI to Do It. AI Asked Him Why. 🤖",
-      "hook": "He typed 'do my homework'. AI typed back one question.",
-      "why": "AI + mindset والی '2 Hours of Work in 5 Minutes' کو ایک دن میں 917 ویوز ملے جبکہ 'Day 8' کو صرف 46"
+      "id": "Y1212-2",
+      "title": "Stop Asking AI for Answers. Ask It for Questions. 🤖",
+      "hook": "Everyone asks AI for answers. Smart people ask it for questions.",
+      "why": "AI + mindset والی 'AI Can Plan It' کو 1,069 ویوز ملے جبکہ 'Day 9' کو صرف 2"
     },
     {
-      "id": "Y1207-3",
-      "title": "Your Future Self Is Watching You Tonight 👀",
-      "hook": "Your future self already knows what you did tonight.",
-      "why": "عادت والی 'Feelings Fade, Habits Stay' کو 1,322 ویوز اور 68 لائکس ملے، سب سے زیادہ لائکس"
+      "id": "Y1212-3",
+      "title": "Nobody Is Coming to Save You ⏰",
+      "hook": "You're waiting for someone to fix your life. Nobody is coming.",
+      "why": "'Discipline Beats Motivation' کو 717 ویوز ملے، ڈسپلن والا موضوع چل رہا ہے"
     },
     {
-      "id": "Y1207-4",
-      "title": "The 2-Minute Rule That Kills Procrastination ⏱️",
-      "hook": "Your 'later' is quietly stealing your life.",
-      "why": "'1% Better Every Day' جیسی چھوٹی عادت والی ویڈیو 1,159 ویوز اور 52 لائکس تک پہنچی"
+      "id": "Y1212-4",
+      "title": "The Stairs Don't Care How You Feel 🪜",
+      "hook": "The stairs don't care if you're tired.",
+      "why": "'Feelings Fade, Habits Stay' کو 1,322 ویوز اور 68 لائکس ملے، چینل پر سب سے زیادہ لائکس"
     },
     {
-      "id": "Y1207-5",
-      "title": "One Page a Day = 12 Books a Year 📖",
-      "hook": "You don't need to read 12 books. Just one page. Today.",
-      "why": "نمبرز والا ٹائٹل '1% Better Every Day = 37x' نے 1,159 ویوز لیے، یہ اسی فارمولے پر ہے"
+      "id": "Y1212-5",
+      "title": "Small Wins Beat Big Plans 🏆",
+      "hook": "Your big plan is still a plan. Your small win is already real.",
+      "why": "'1% Better Every Day = 37x' کو 1,162 ویوز اور 52 لائکس ملے، چھوٹی جیت کا یہی پیغام ہے"
     }
   ],
   "scripts": [
     {
-      "id": "Y1207-1",
-      "title": "Stop Waiting for Monday 📅",
-      "hook": "Monday never comes. Today does.",
-      "why": "'Start Before You're Ready' اسی پیغام پر 1,396 ویوز کے ساتھ چینل کی نمبر ون ویڈیو ہے",
-      "script": "Monday never comes. Today does.\nHe said: diet starts Monday.\nGym starts Monday. Study starts Monday.\nFour Mondays passed. Nothing started.\nThe perfect day is a trap.\nDo one small thing today.\nTen push-ups. One page. One task.\nFollow for one habit daily.",
-      "onscreen": "\"I'll start Monday\" ❌\nSTART TODAY ✅\nOne small thing. Now.",
-      "description": "Monday never comes, today does. Start small, start now.\nOne mindset hack daily at 7 PM.",
-      "tags": "#shorts, #motivation, #discipline, #habits, #mindset, #procrastination, #selfimprovement, #smartaihacks"
+      "id": "Y1212-1",
+      "title": "Your Phone Is Stealing Your Mornings 📱",
+      "hook": "You touched your phone before your feet touched the floor.",
+      "why": "'Start Before You're Ready' جیسی روزمرہ زندگی والی ویڈیو 1,396 ویوز کے ساتھ اب بھی نمبر ون ہے",
+      "script": "You touched your phone before your feet touched the floor.\nTen minutes of scrolling became forty.\nNow you're late, rushed, and already tired.\nTomorrow, put the phone across the room.\nGet up, drink water, move your body first.\nWin the first hour, and you win the day.\nFollow for one better habit every day.",
+      "onscreen": "Phone first? ❌\nYou first ✅\nWin the first hour 🌅",
+      "description": "Phone first, life second? Flip it. Win the first hour, win the day.\nOne better habit daily at 7 PM.",
+      "tags": "#shorts, #morningroutine, #habits, #discipline, #mindset, #productivity, #selfimprovement, #smartaihacks"
     },
     {
-      "id": "Y1207-2",
-      "title": "He Asked AI to Do It. AI Asked Him Why. 🤖",
-      "hook": "He typed 'do my homework'. AI typed back one question.",
-      "why": "AI + mindset والی '2 Hours of Work in 5 Minutes' کو ایک دن میں 917 ویوز ملے جبکہ 'Day 8' کو صرف 46",
-      "script": "He typed 'do my homework'. AI typed back one question.\n'Which part don't you understand?'\nHe stopped. He didn't know.\nSo AI explained it, step by step.\nTen minutes later, he solved it himself.\nUse AI as a teacher, not a cheat code.\nThat's how you actually get smarter.\nFollow for one smart hack daily.",
-      "onscreen": "AI = CHEAT CODE ❌\nAI = TEACHER ✅\nAsk: 'Explain, don't solve'",
-      "description": "Use AI to learn, not to copy. That's the real hack.\nOne AI + mindset hack daily at 7 PM.",
-      "tags": "#shorts, #ai, #chatgpt, #studytips, #mindset, #students, #learning, #smartaihacks"
+      "id": "Y1212-2",
+      "title": "Stop Asking AI for Answers. Ask It for Questions. 🤖",
+      "hook": "Everyone asks AI for answers. Smart people ask it for questions.",
+      "why": "AI + mindset والی 'AI Can Plan It' کو 1,069 ویوز ملے جبکہ 'Day 9' کو صرف 2",
+      "script": "Everyone asks AI for answers. Smart people ask it for questions.\nShe was stuck on her goal for weeks.\nShe typed: ask me five questions about my goal.\nThe questions made her think harder than any answer.\nIn two minutes, she found the real problem.\nAI is a mirror. Use it to see yourself.\nFollow for daily AI and mindset hacks.",
+      "onscreen": "Answers ❌\nQuestions ✅\n\"Ask me 5 questions about my goal\"",
+      "description": "Don't let AI think for you. Let it make you think.\nOne AI + mindset hack daily at 7 PM.",
+      "tags": "#shorts, #ai, #chatgpt, #mindset, #aitips, #selfimprovement, #productivity, #smartaihacks"
     },
     {
-      "id": "Y1207-3",
-      "title": "Your Future Self Is Watching You Tonight 👀",
-      "hook": "Your future self already knows what you did tonight.",
-      "why": "عادت والی 'Feelings Fade, Habits Stay' کو 1,322 ویوز اور 68 لائکس ملے، سب سے زیادہ لائکس",
-      "script": "Your future self already knows what you did tonight.\nOne more episode. One more scroll.\nIt feels small right now.\nBut tonight becomes this year.\nYour future self is built every night.\nClose the app. Open the book.\nMake them proud.\nFollow for one habit daily.",
-      "onscreen": "TONIGHT → THIS YEAR\nClose the app 📱\nMake future you proud",
-      "description": "Every night you are building your future self.\nOne habit hack daily at 7 PM.",
-      "tags": "#shorts, #futureself, #discipline, #habits, #mindset, #motivation, #selfimprovement, #smartaihacks"
+      "id": "Y1212-4",
+      "title": "The Stairs Don't Care How You Feel 🪜",
+      "hook": "The stairs don't care if you're tired.",
+      "why": "'Feelings Fade, Habits Stay' کو 1,322 ویوز اور 68 لائکس ملے، چینل پر سب سے زیادہ لائکس",
+      "script": "The stairs don't care if you're tired.\nYou still climb them one step at a time.\nYour goals work the same way.\nTired? Take one small step.\nBored? Take one more.\nFeelings change. Steps add up.\nFollow for a daily push to keep climbing.",
+      "onscreen": "Tired? One step 🪜\nBored? One more\nSteps add up 📈",
+      "description": "Your goals don't care how you feel. Keep stepping anyway.\nOne discipline tip daily at 7 PM.",
+      "tags": "#shorts, #discipline, #motivation, #habits, #mindset, #consistency, #selfimprovement, #smartaihacks"
     }
   ],
   "targets": {
     "subs_3m": 1000,
     "note": "فروری 2027 سے نئے چینلز کے لیے 8,000 watch hours یا 90 دن میں 2 کروڑ Shorts ویوز"
   },
-  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 24 (کل سے کوئی تبدیلی نہیں) · کل ویوز: 6,238 (+1,294) · ویڈیوز: 20 (+3)\nتازہ ترین ویڈیو '2 Hours of Work in 5 Minutes With AI' — 917 ویوز اور 10 لائکس، ایک دن سے کم میں\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day' 1,159\nاہم سبق: AI + mindset والی ویڈیو کو 917 ویوز ملے جبکہ اسی دن کی 'Day 8' کو صرف 46 — 'Day' سیریز کمزور ہے، ویوز بڑھ رہے ہیں مگر سبسکرائبرز نہیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 24 (2.4%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: رشید صاحب کی درخواست 'AI Can Plan It. Only You Can Do It.' پر نئی 24 سیکنڈ کی ویڈیو private اپ لوڈ ہو گئی (Iy-4yGXhFZ8)",
+  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 25 (+1) · کل ویوز: 9,149 (+2,911) · ویڈیوز: 23 (+3)\nتازہ ترین ویڈیو 'Same AI, Different Result' (9 دسمبر) — صرف 11 ویوز اور 1 لائک\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day' 1,162\nاہم سبق: 'AI Can Plan It. Only You Can Do It.' 1,069 ویوز تک پہنچی جبکہ 'Day 9' کو صرف 2 — mindset والی کہانی جیتتی ہے، اور 9 دسمبر کے بعد کوئی نئی پبلک ویڈیو نہیں آئی\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 25 (2.5%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'Your Phone Is Stealing Your Mornings' کی 22 سیکنڈ کی ویڈیو private اپ لوڈ ہو گئی (Ba6QxI_uGVo)",
   "video": {
-    "id": "Iy-4yGXhFZ8",
-    "title": "AI Can Plan It. Only You Can Do It. 🤖",
-    "url": "https://www.youtube.com/watch?v=Iy-4yGXhFZ8",
-    "status": "public",
-    "date": "2026-12-07"
+    "id": "Ba6QxI_uGVo",
+    "title": "Your Phone Is Stealing Your Mornings 📱",
+    "url": "https://www.youtube.com/watch?v=Ba6QxI_uGVo",
+    "status": "private",
+    "date": "2026-12-12"
   },
   "requests": []
 }
