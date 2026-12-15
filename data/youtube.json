@@ -1,22 +1,34 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "channel": "Smart Ai Hacks PK",
   "handle": "@smartaihackspk",
   "channel_id": "UCHBTcN_TENZidg6in84cfHg",
   "subs": 25,
-  "views": 9260,
-  "videos": 27,
+  "views": 9302,
+  "videos": 29,
   "recent": [
+    {
+      "title": "Your AI Intern Never Sleeps",
+      "date": "2026-12-14",
+      "views": 12,
+      "likes": 0
+    },
+    {
+      "title": "AI Gave the Answer. You Skipped the Lesson.",
+      "date": "2026-12-14",
+      "views": 64,
+      "likes": 0
+    },
     {
       "title": "Learn 1 AI Tool a Week",
       "date": "2026-12-13",
-      "views": 5,
+      "views": 7,
       "likes": 1
     },
     {
       "title": "AI Made the Plan. You Hit Snooze.",
       "date": "2026-12-13",
-      "views": 30,
+      "views": 31,
       "likes": 0
     },
     {
@@ -28,20 +40,8 @@
     {
       "title": "Your Phone Is Stealing Your Mornings",
       "date": "2026-12-12",
-      "views": 100,
+      "views": 103,
       "likes": 2
-    },
-    {
-      "title": "Same AI, Different Result",
-      "date": "2026-12-09",
-      "views": 12,
-      "likes": 1
-    },
-    {
-      "title": "AI Can Plan It. Only You Can Do It.",
-      "date": "2026-12-07",
-      "views": 1069,
-      "likes": 5
     }
   ],
   "best": [
@@ -60,106 +60,106 @@
   ],
   "ideas": [
     {
-      "id": "Y1214-1",
-      "title": "AI Gave the Answer. You Skipped the Lesson. 🤖",
-      "hook": "AI gave you the answer in two seconds.",
-      "why": "'AI Can Plan It' کو 1,069 اور 'AI Won't Replace You' کو 1,082 ویوز — AI + mindset والی کہانی سب سے بہتر چلتی ہے۔"
+      "id": "Y1215-1",
+      "title": "Notifications Off, Focus On 🔕",
+      "hook": "Your phone buzzed 40 times while you studied.",
+      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز — اسی ہفتے کی سب سے بہتر ویڈیو، فون اور توجہ والا موضوع چلتا ہے۔"
     },
     {
-      "id": "Y1214-2",
-      "title": "Your Future Self Is Watching 👀",
-      "hook": "Right now, your future self is watching you.",
-      "why": "'1% Better Every Day' کو 1,162 ویوز اور 52 لائکس — مستقبل کی چھوٹی بہتری والا پیغام پسند کیا جاتا ہے۔"
+      "id": "Y1215-2",
+      "title": "AI Writes Fast. Your Brain Decides. 🧠",
+      "hook": "AI wrote your essay in ten seconds.",
+      "why": "'AI Can Plan It' کو 1,069 اور 'AI Won't Replace You' کو 1,082 ویوز — AI + mindset کا ملاپ چینل کا مضبوط فارمولا ہے۔"
     },
     {
-      "id": "Y1214-3",
-      "title": "Take the Stairs Today 🪜",
-      "hook": "The lift was right there. You took the stairs.",
-      "why": "'Discipline Beats Motivation' کو 717 اور 'Comfort Is a Slow Trap' کو 614 ویوز — مشکل راستہ چننے والا موضوع چلتا ہے۔"
+      "id": "Y1215-3",
+      "title": "The 2-Minute Rule That Beats Laziness ⏱️",
+      "hook": "The task looks huge, so you do nothing.",
+      "why": "'Start Before You're Ready' کو 1,396 ویوز — شروع کرنے والا موضوع سب سے زیادہ دیکھا گیا۔"
     },
     {
-      "id": "Y1214-4",
-      "title": "Done Beats Perfect ✅",
-      "hook": "You've been fixing the same project for three weeks.",
-      "why": "'Start Before You're Ready' کو 1,396 ویوز — شروع کرنے اور مکمل کرنے کا موضوع چینل کا سب سے مضبوط ہے۔"
+      "id": "Y1215-4",
+      "title": "Small Coins, Big Future 🪙",
+      "hook": "One small coin a day looks like nothing.",
+      "why": "'1% Better Every Day' کو 1,162 ویوز اور 52 لائکس — چھوٹی روزانہ عادت کا پیغام پسند کیا جاتا ہے۔"
     },
     {
-      "id": "Y1214-5",
-      "title": "10 Pages a Day Changes Everything 📚",
-      "hook": "Ten pages a day sounds small.",
-      "why": "'Learn 1 AI Tool a Week' کو صرف 5 ویوز جبکہ عادت والی ویڈیوز 1,000+ — ٹول کے بجائے عادت دکھائیں۔"
+      "id": "Y1215-5",
+      "title": "You Don't Need More Time. You Need Less Scroll. ⏳",
+      "hook": "You said you had no time. Your screen time said 5 hours.",
+      "why": "'Learn 1 AI Tool a Week' کو صرف 7 ویوز جبکہ فون والی ویڈیو کو 103 — ٹول کے بجائے روزمرہ عادت دکھائیں۔"
     }
   ],
   "scripts": [
     {
-      "id": "Y1214-1",
-      "title": "AI Gave the Answer. You Skipped the Lesson. 🤖",
-      "hook": "AI gave you the answer in two seconds.",
-      "why": "'AI Can Plan It' کو 1,069 اور 'AI Won't Replace You' کو 1,082 ویوز — AI + mindset والی کہانی سب سے بہتر چلتی ہے۔",
-      "script": "AI gave you the answer in two seconds.\nYou copied it and closed the laptop.\nThen the exam came. No AI allowed.\nYour mind went blank.\nUse AI to learn, not to skip.\nAsk it why, not just what.\nAnswers are free. Understanding is earned.\nFollow for daily AI and mindset tips.",
+      "id": "Y1215-1",
+      "title": "Notifications Off, Focus On 🔕",
+      "hook": "Your phone buzzed 40 times while you studied.",
+      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز — اسی ہفتے کی سب سے بہتر ویڈیو، فون اور توجہ والا موضوع چلتا ہے۔",
+      "script": "Your phone buzzed 40 times while you studied.\nEach buzz stole your focus for minutes.\nOne hour of study became ten real minutes.\nTonight, try one thing.\nNotifications off. Phone in another room.\nJust one hour of deep focus.\nYou'll finish more than all week.\nFollow for daily focus and mindset tips.",
       "onscreen": [
-        "2 SECONDS",
-        "COPY • CLOSE",
-        "NO AI ALLOWED",
-        "BLANK",
-        "LEARN, DON'T SKIP",
-        "ASK WHY",
-        "UNDERSTANDING IS EARNED",
+        "40 BUZZES",
+        "FOCUS STOLEN",
+        "1 HOUR = 10 MIN",
+        "TRY THIS",
+        "NOTIFICATIONS OFF 🔕",
+        "1 HOUR DEEP FOCUS",
+        "MORE THAN ALL WEEK",
         "FOLLOW"
       ],
-      "description": "AI can give you any answer in seconds — but only you can understand it. Use AI to learn, not to skip.\nA new AI + mindset Short daily.",
-      "tags": "#shorts #ai #mindset #learning #students #discipline #studytips #selfimprovement"
+      "description": "Every notification steals your focus. Turn them off for one hour and see what you can finish.\nA new mindset Short daily.",
+      "tags": "#shorts #focus #mindset #studytips #productivity #discipline #phoneaddiction #selfimprovement"
     },
     {
-      "id": "Y1214-2",
-      "title": "Your Future Self Is Watching 👀",
-      "hook": "Right now, your future self is watching you.",
-      "why": "'1% Better Every Day' کو 1,162 ویوز اور 52 لائکس — مستقبل کی چھوٹی بہتری والا پیغام پسند کیا جاتا ہے۔",
-      "script": "Right now, your future self is watching you.\nEvery scroll. Every snooze. Every skipped workout.\nBut also every page you read.\nEvery early morning you chose.\nThey can't change today. Only you can.\nMake one choice they'll thank you for.\nToday, not tomorrow.\nFollow for a daily mindset push.",
+      "id": "Y1215-2",
+      "title": "AI Writes Fast. Your Brain Decides. 🧠",
+      "hook": "AI wrote your essay in ten seconds.",
+      "why": "'AI Can Plan It' کو 1,069 اور 'AI Won't Replace You' کو 1,082 ویوز — AI + mindset کا ملاپ چینل کا مضبوط فارمولا ہے۔",
+      "script": "AI wrote your essay in ten seconds.\nBut it doesn't know your teacher.\nIt doesn't know your goal.\nIt doesn't know what you really think.\nAI gives you a draft. You give it meaning.\nRead it, fix it, make it yours.\nAI is fast. Your brain is the boss.\nFollow for daily AI and mindset tips.",
       "onscreen": [
-        "FUTURE YOU 👀",
-        "SCROLL • SNOOZE • SKIP",
-        "EVERY PAGE",
-        "EVERY EARLY MORNING",
-        "ONLY YOU CAN",
-        "ONE GOOD CHOICE",
-        "TODAY",
+        "10 SECONDS",
+        "DOESN'T KNOW YOUR TEACHER",
+        "DOESN'T KNOW YOUR GOAL",
+        "WHAT DO YOU THINK?",
+        "DRAFT vs MEANING",
+        "MAKE IT YOURS",
+        "YOUR BRAIN IS THE BOSS 🧠",
         "FOLLOW"
       ],
-      "description": "Your future self is built by the small choices you make today. Make one they'll thank you for.\nA new mindset Short daily.",
-      "tags": "#shorts #mindset #discipline #ai #motivation #productivity #habits #selfimprovement"
+      "description": "AI can write fast, but only you can decide what's right. Use AI for the draft, your brain for the meaning.\nA new AI + mindset Short daily.",
+      "tags": "#shorts #ai #mindset #chatgpt #students #learning #productivity #selfimprovement"
     },
     {
-      "id": "Y1214-3",
-      "title": "Take the Stairs Today 🪜",
-      "hook": "The lift was right there. You took the stairs.",
-      "why": "'Discipline Beats Motivation' کو 717 اور 'Comfort Is a Slow Trap' کو 614 ویوز — مشکل راستہ چننے والا موضوع چلتا ہے۔",
-      "script": "The lift was right there. You took the stairs.\nNobody clapped. Nobody noticed.\nYour legs burned a little.\nBut your mind learned something.\nI can do hard things.\nSmall hard choices build a strong you.\nTake the stairs today, in any form.\nFollow for daily discipline tips.",
+      "id": "Y1215-3",
+      "title": "The 2-Minute Rule That Beats Laziness ⏱️",
+      "hook": "The task looks huge, so you do nothing.",
+      "why": "'Start Before You're Ready' کو 1,396 ویوز — شروع کرنے والا موضوع سب سے زیادہ دیکھا گیا۔",
+      "script": "The task looks huge, so you do nothing.\nHere's the trick. Just two minutes.\nOpen the book. Read one page.\nPut on your shoes. Walk to the door.\nTwo minutes kills the excuse.\nOnce you start, you usually keep going.\nStart small. Start now.\nFollow for daily discipline tips.",
       "onscreen": [
-        "LIFT OR STAIRS?",
-        "NOBODY NOTICED",
-        "IT BURNS",
-        "YOUR MIND LEARNED",
-        "I CAN DO HARD THINGS",
-        "SMALL HARD CHOICES",
-        "TAKE THE STAIRS",
+        "TOO BIG?",
+        "JUST 2 MINUTES ⏱️",
+        "ONE PAGE",
+        "SHOES ON",
+        "NO EXCUSE",
+        "KEEP GOING",
+        "START NOW",
         "FOLLOW"
       ],
-      "description": "Discipline is built in small hard choices nobody sees. Take the stairs today — in any form.\nOne discipline tip daily.",
-      "tags": "#shorts #mindset #discipline #ai #motivation #productivity #habits #selfimprovement"
+      "description": "When a task feels too big, give it just two minutes. Starting small kills the excuse.\nA new discipline Short daily.",
+      "tags": "#shorts #discipline #mindset #productivity #habits #motivation #selfimprovement #procrastination"
     }
   ],
   "targets": {
     "subs_3m": 1000,
     "note": "فروری 2027 سے نئے چینلز کے لیے 8,000 watch hours یا 90 دن میں 2 کروڑ Shorts ویوز"
   },
-  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 25 (کوئی تبدیلی نہیں) · کل ویوز: 9,260 (+111) · ویڈیوز: 27 (+2)\nتازہ ترین ویڈیو 'Learn 1 AI Tool a Week' (13 دسمبر) — 5 ویوز اور 1 لائک؛ اسٹک مین 'AI Made the Plan. You Hit Snooze.' کو 30 ویوز\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day' 1,162\nاہم سبق: اسٹک مین mindset ویڈیو کو 30 ویوز جبکہ AI ٹول ٹِپ کو صرف 5 — حقیقی زندگی کی mindset کہانیاں ہی آگے ہیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 25 (2.5%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'AI Gave the Answer. You Skipped the Lesson.' کی 23 سیکنڈ کی ویڈیو private اپ لوڈ ہو گئی (HqwykeHpMYI)",
+  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 25 (کوئی تبدیلی نہیں) · کل ویوز: 9,302 (+42) · ویڈیوز: 29 (+2)\nتازہ ترین ویڈیو 'Your AI Intern Never Sleeps' (14 دسمبر) — 12 ویوز، 0 لائکس؛ اسٹک مین 'AI Gave the Answer' کو 64 ویوز\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day' 1,162\nاہم سبق: اسٹک مین mindset ویڈیوز (64 اور 31 ویوز) AI ٹول ٹِپس (12 اور 7) سے آگے — حقیقی زندگی کی کہانیاں ہی چلتی ہیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 25 (2.5%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'The 2-Minute Rule That Beats Laziness' کی 24 سیکنڈ کی ویڈیو private اپ لوڈ ہو گئی (Vz6KJNQLeYo)",
   "video": {
-    "id": "HqwykeHpMYI",
-    "title": "AI Gave the Answer. You Skipped the Lesson. 🤖",
-    "url": "https://www.youtube.com/watch?v=HqwykeHpMYI",
-    "status": "public",
-    "date": "2026-12-14"
+    "id": "Vz6KJNQLeYo",
+    "title": "The 2-Minute Rule That Beats Laziness ⏱️",
+    "url": "https://www.youtube.com/watch?v=Vz6KJNQLeYo",
+    "status": "private",
+    "date": "2026-12-15"
   },
   "requests": []
 }
