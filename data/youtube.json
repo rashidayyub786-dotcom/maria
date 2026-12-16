@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "channel": "Smart Ai Hacks PK",
   "handle": "@smartaihackspk",
   "channel_id": "UCHBTcN_TENZidg6in84cfHg",
   "subs": 25,
-  "views": 9302,
-  "videos": 29,
+  "views": 9393,
+  "videos": 31,
   "recent": [
     {
-      "title": "Your AI Intern Never Sleeps",
-      "date": "2026-12-14",
-      "views": 12,
-      "likes": 0
-    },
-    {
-      "title": "AI Gave the Answer. You Skipped the Lesson.",
-      "date": "2026-12-14",
-      "views": 64,
-      "likes": 0
-    },
-    {
-      "title": "Learn 1 AI Tool a Week",
-      "date": "2026-12-13",
-      "views": 7,
+      "title": "Stop Googling for 1 Hour ⏱️",
+      "date": "2026-12-15",
+      "views": 2,
       "likes": 1
     },
     {
-      "title": "AI Made the Plan. You Hit Snooze.",
-      "date": "2026-12-13",
-      "views": 31,
+      "title": "The 2-Minute Rule That Beats Laziness ⏱️",
+      "date": "2026-12-15",
+      "views": 335,
+      "likes": 4
+    },
+    {
+      "title": "Your AI Intern Never Sleeps 🌙",
+      "date": "2026-12-14",
+      "views": 14,
       "likes": 0
     },
     {
-      "title": "120 Emails Gone Before 9 AM",
-      "date": "2026-12-12",
-      "views": 10,
-      "likes": 1
+      "title": "AI Gave the Answer. You Skipped the Lesson. 🤖",
+      "date": "2026-12-14",
+      "views": 70,
+      "likes": 0
     },
     {
-      "title": "Your Phone Is Stealing Your Mornings",
-      "date": "2026-12-12",
-      "views": 103,
+      "title": "Learn 1 AI Tool a Week 🚀",
+      "date": "2026-12-13",
+      "views": 8,
       "likes": 2
+    },
+    {
+      "title": "AI Made the Plan. You Hit Snooze. ⏰",
+      "date": "2026-12-13",
+      "views": 33,
+      "likes": 1
     }
   ],
   "best": [
@@ -60,106 +60,106 @@
   ],
   "ideas": [
     {
-      "id": "Y1215-1",
-      "title": "Notifications Off, Focus On 🔕",
-      "hook": "Your phone buzzed 40 times while you studied.",
-      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز — اسی ہفتے کی سب سے بہتر ویڈیو، فون اور توجہ والا موضوع چلتا ہے۔"
+      "id": "Y1216-1",
+      "title": "The 5-Second Start 🚀",
+      "hook": "Your alarm rings and your brain says five more minutes.",
+      "why": "'2-Minute Rule' اسٹک مین کو ایک دن میں 335 ویوز — سستی توڑنے والی حقیقی صورتحال سب سے تیز چلی۔"
     },
     {
-      "id": "Y1215-2",
-      "title": "AI Writes Fast. Your Brain Decides. 🧠",
-      "hook": "AI wrote your essay in ten seconds.",
-      "why": "'AI Can Plan It' کو 1,069 اور 'AI Won't Replace You' کو 1,082 ویوز — AI + mindset کا ملاپ چینل کا مضبوط فارمولا ہے۔"
+      "id": "Y1216-2",
+      "title": "Done Is Better Than Perfect ✅",
+      "hook": "AI wrote your draft in 10 seconds. You've been fixing it for 3 days.",
+      "why": "'AI Won't Replace You' کو 1,082 ویوز اور 30 لائکس — AI اور mindset کا ملاپ سب سے زیادہ لائکس لاتا ہے۔"
     },
     {
-      "id": "Y1215-3",
-      "title": "The 2-Minute Rule That Beats Laziness ⏱️",
-      "hook": "The task looks huge, so you do nothing.",
-      "why": "'Start Before You're Ready' کو 1,396 ویوز — شروع کرنے والا موضوع سب سے زیادہ دیکھا گیا۔"
+      "id": "Y1216-3",
+      "title": "AI Can't Do Your Push-Ups 💪",
+      "hook": "AI made your workout plan. It can't lift a single rep for you.",
+      "why": "'AI Can Plan It. Only You Can Do It.' کو 1,070 ویوز — یہی زاویہ نئی صورتحال میں دہرانا چاہیے۔"
     },
     {
-      "id": "Y1215-4",
-      "title": "Small Coins, Big Future 🪙",
-      "hook": "One small coin a day looks like nothing.",
-      "why": "'1% Better Every Day' کو 1,162 ویوز اور 52 لائکس — چھوٹی روزانہ عادت کا پیغام پسند کیا جاتا ہے۔"
+      "id": "Y1216-4",
+      "title": "Make Your Bed, Win Your Morning 🛏️",
+      "hook": "The first win of your day takes 60 seconds.",
+      "why": "'Discipline Beats Motivation' کو 717 ویوز — چھوٹی روزانہ عادت والا پیغام چلتا ہے۔"
     },
     {
-      "id": "Y1215-5",
-      "title": "You Don't Need More Time. You Need Less Scroll. ⏳",
-      "hook": "You said you had no time. Your screen time said 5 hours.",
-      "why": "'Learn 1 AI Tool a Week' کو صرف 7 ویوز جبکہ فون والی ویڈیو کو 103 — ٹول کے بجائے روزمرہ عادت دکھائیں۔"
+      "id": "Y1216-5",
+      "title": "10 Pages Before Your Phone 📚",
+      "hook": "You check your phone before you even open your eyes.",
+      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز جبکہ 'Stop Googling' کو صرف 2 — فون کی عادت کو کہانی میں دکھائیں۔"
     }
   ],
   "scripts": [
     {
-      "id": "Y1215-1",
-      "title": "Notifications Off, Focus On 🔕",
-      "hook": "Your phone buzzed 40 times while you studied.",
-      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز — اسی ہفتے کی سب سے بہتر ویڈیو، فون اور توجہ والا موضوع چلتا ہے۔",
-      "script": "Your phone buzzed 40 times while you studied.\nEach buzz stole your focus for minutes.\nOne hour of study became ten real minutes.\nTonight, try one thing.\nNotifications off. Phone in another room.\nJust one hour of deep focus.\nYou'll finish more than all week.\nFollow for daily focus and mindset tips.",
+      "id": "Y1216-1",
+      "title": "The 5-Second Start 🚀",
+      "hook": "Your alarm rings and your brain says five more minutes.",
+      "why": "'2-Minute Rule' اسٹک مین کو ایک دن میں 335 ویوز — سستی توڑنے والی حقیقی صورتحال سب سے تیز چلی۔",
+      "script": "Your alarm rings and your brain says five more minutes.\nThat's the exact moment you lose the day.\nTry this instead. Count five, four, three, two, one.\nOn one, stand up. No thinking.\nYour brain can't argue that fast.\nUse it for the gym, the books, the hard task.\nFive seconds beats five excuses.\nFollow for a daily mindset reset.",
       "onscreen": [
-        "40 BUZZES",
-        "FOCUS STOLEN",
-        "1 HOUR = 10 MIN",
-        "TRY THIS",
-        "NOTIFICATIONS OFF 🔕",
-        "1 HOUR DEEP FOCUS",
-        "MORE THAN ALL WEEK",
+        "5 MORE MINUTES?",
+        "DAY LOST",
+        "5-4-3-2-1",
+        "STAND UP",
+        "NO TIME TO ARGUE",
+        "GYM • BOOKS • TASKS",
+        "5 SECONDS > 5 EXCUSES",
         "FOLLOW"
       ],
-      "description": "Every notification steals your focus. Turn them off for one hour and see what you can finish.\nA new mindset Short daily.",
-      "tags": "#shorts #focus #mindset #studytips #productivity #discipline #phoneaddiction #selfimprovement"
+      "description": "Your alarm rings, your brain makes excuses. Count 5-4-3-2-1 and move before it can argue.\nA new mindset Short daily.",
+      "tags": "#shorts #mindset #motivation #discipline #morningroutine #productivity #selfimprovement #habits"
     },
     {
-      "id": "Y1215-2",
-      "title": "AI Writes Fast. Your Brain Decides. 🧠",
-      "hook": "AI wrote your essay in ten seconds.",
-      "why": "'AI Can Plan It' کو 1,069 اور 'AI Won't Replace You' کو 1,082 ویوز — AI + mindset کا ملاپ چینل کا مضبوط فارمولا ہے۔",
-      "script": "AI wrote your essay in ten seconds.\nBut it doesn't know your teacher.\nIt doesn't know your goal.\nIt doesn't know what you really think.\nAI gives you a draft. You give it meaning.\nRead it, fix it, make it yours.\nAI is fast. Your brain is the boss.\nFollow for daily AI and mindset tips.",
+      "id": "Y1216-2",
+      "title": "Done Is Better Than Perfect ✅",
+      "hook": "AI wrote your draft in 10 seconds. You've been fixing it for 3 days.",
+      "why": "'AI Won't Replace You' کو 1,082 ویوز اور 30 لائکس — AI اور mindset کا ملاپ سب سے زیادہ لائکس لاتا ہے۔",
+      "script": "AI wrote your draft in 10 seconds. You've been fixing it for 3 days.\nOne more font. One more color. One more edit.\nThat's not quality. That's fear.\nPerfect never ships.\nDone gets feedback. Feedback makes it better.\nSet a timer. Finish. Hit send.\nVersion one beats version never.\nFollow for daily AI and mindset tips.",
       "onscreen": [
-        "10 SECONDS",
-        "DOESN'T KNOW YOUR TEACHER",
-        "DOESN'T KNOW YOUR GOAL",
-        "WHAT DO YOU THINK?",
-        "DRAFT vs MEANING",
-        "MAKE IT YOURS",
-        "YOUR BRAIN IS THE BOSS 🧠",
+        "10 SEC DRAFT",
+        "3 DAYS EDITING",
+        "THAT'S FEAR",
+        "PERFECT NEVER SHIPS",
+        "DONE → FEEDBACK",
+        "TIMER. FINISH. SEND.",
+        "V1 > NEVER",
         "FOLLOW"
       ],
-      "description": "AI can write fast, but only you can decide what's right. Use AI for the draft, your brain for the meaning.\nA new AI + mindset Short daily.",
-      "tags": "#shorts #ai #mindset #chatgpt #students #learning #productivity #selfimprovement"
+      "description": "AI makes the draft fast — perfectionism makes it slow. Finish it and ship it.\nA new AI + mindset Short daily.",
+      "tags": "#shorts #ai #mindset #perfectionism #productivity #chatgpt #discipline #selfimprovement"
     },
     {
-      "id": "Y1215-3",
-      "title": "The 2-Minute Rule That Beats Laziness ⏱️",
-      "hook": "The task looks huge, so you do nothing.",
-      "why": "'Start Before You're Ready' کو 1,396 ویوز — شروع کرنے والا موضوع سب سے زیادہ دیکھا گیا۔",
-      "script": "The task looks huge, so you do nothing.\nHere's the trick. Just two minutes.\nOpen the book. Read one page.\nPut on your shoes. Walk to the door.\nTwo minutes kills the excuse.\nOnce you start, you usually keep going.\nStart small. Start now.\nFollow for daily discipline tips.",
+      "id": "Y1216-3",
+      "title": "AI Can't Do Your Push-Ups 💪",
+      "hook": "AI made your workout plan. It can't lift a single rep for you.",
+      "why": "'AI Can Plan It. Only You Can Do It.' کو 1,070 ویوز — یہی زاویہ نئی صورتحال میں دہرانا چاہیے۔",
+      "script": "AI made your workout plan. It can't lift a single rep for you.\nYou saved the plan. You shared the plan.\nBut the plan never left your phone.\nAI can think fast. Only your body can move.\nTonight, do just ten push-ups.\nTomorrow, eleven.\nThe plan is free. The effort is yours.\nFollow for daily AI and mindset tips.",
       "onscreen": [
-        "TOO BIG?",
-        "JUST 2 MINUTES ⏱️",
-        "ONE PAGE",
-        "SHOES ON",
-        "NO EXCUSE",
-        "KEEP GOING",
-        "START NOW",
+        "AI MADE THE PLAN",
+        "SAVED. SHARED.",
+        "NEVER STARTED",
+        "AI THINKS. YOU MOVE.",
+        "10 PUSH-UPS",
+        "TOMORROW: 11",
+        "EFFORT IS YOURS",
         "FOLLOW"
       ],
-      "description": "When a task feels too big, give it just two minutes. Starting small kills the excuse.\nA new discipline Short daily.",
-      "tags": "#shorts #discipline #mindset #productivity #habits #motivation #selfimprovement #procrastination"
+      "description": "AI can plan your workout, but only you can do it. Start with ten tonight.\nA new AI + mindset Short daily.",
+      "tags": "#shorts #ai #fitness #mindset #discipline #motivation #habits #selfimprovement"
     }
   ],
   "targets": {
     "subs_3m": 1000,
     "note": "فروری 2027 سے نئے چینلز کے لیے 8,000 watch hours یا 90 دن میں 2 کروڑ Shorts ویوز"
   },
-  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 25 (کوئی تبدیلی نہیں) · کل ویوز: 9,302 (+42) · ویڈیوز: 29 (+2)\nتازہ ترین ویڈیو 'Your AI Intern Never Sleeps' (14 دسمبر) — 12 ویوز، 0 لائکس؛ اسٹک مین 'AI Gave the Answer' کو 64 ویوز\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day' 1,162\nاہم سبق: اسٹک مین mindset ویڈیوز (64 اور 31 ویوز) AI ٹول ٹِپس (12 اور 7) سے آگے — حقیقی زندگی کی کہانیاں ہی چلتی ہیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 25 (2.5%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'The 2-Minute Rule That Beats Laziness' کی 24 سیکنڈ کی ویڈیو private اپ لوڈ ہو گئی (Vz6KJNQLeYo)",
+  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 25 (کوئی تبدیلی نہیں) · کل ویوز: 9,393 (+91) · ویڈیوز: 31 (+2)\nتازہ ترین ویڈیو 'Stop Googling for 1 Hour' (15 دسمبر) — 2 ویوز، 1 لائک؛ اسٹک مین '2-Minute Rule' کو 335 ویوز، 4 لائکس\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day' 1,162\nاہم سبق: اسٹک مین mindset ویڈیو (335) نے ایک دن میں AI ٹِپ ویڈیو (2) کو بہت پیچھے چھوڑ دیا — روزمرہ صورتحال والی کہانیاں ہی چلتی ہیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 25 (2.5%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'The 5-Second Start' کی 26 سیکنڈ کی ویڈیو private اپ لوڈ ہو گئی (Gc3eAP2vigg)",
   "video": {
-    "id": "Vz6KJNQLeYo",
-    "title": "The 2-Minute Rule That Beats Laziness ⏱️",
-    "url": "https://www.youtube.com/watch?v=Vz6KJNQLeYo",
-    "status": "public",
-    "date": "2026-12-15"
+    "id": "Gc3eAP2vigg",
+    "title": "The 5-Second Start 🚀",
+    "url": "https://www.youtube.com/watch?v=Gc3eAP2vigg",
+    "status": "private",
+    "date": "2026-12-16"
   },
   "requests": []
 }
