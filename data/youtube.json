@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "channel": "Smart Ai Hacks PK",
   "handle": "@smartaihackspk",
   "channel_id": "UCHBTcN_TENZidg6in84cfHg",
   "subs": 25,
-  "views": 9393,
-  "videos": 31,
+  "views": 9735,
+  "videos": 33,
   "recent": [
+    {
+      "title": "One Person, 10x Output with AI 🤖",
+      "date": "2026-12-16",
+      "views": 1,
+      "likes": 0
+    },
+    {
+      "title": "The 5-Second Start 🚀",
+      "date": "2026-12-16",
+      "views": 87,
+      "likes": 4
+    },
     {
       "title": "Stop Googling for 1 Hour ⏱️",
       "date": "2026-12-15",
-      "views": 2,
+      "views": 1,
       "likes": 1
     },
     {
       "title": "The 2-Minute Rule That Beats Laziness ⏱️",
       "date": "2026-12-15",
-      "views": 335,
+      "views": 334,
       "likes": 4
     },
     {
       "title": "Your AI Intern Never Sleeps 🌙",
       "date": "2026-12-14",
-      "views": 14,
-      "likes": 0
+      "views": 16,
+      "likes": 1
     },
     {
       "title": "AI Gave the Answer. You Skipped the Lesson. 🤖",
       "date": "2026-12-14",
-      "views": 70,
+      "views": 71,
       "likes": 0
-    },
-    {
-      "title": "Learn 1 AI Tool a Week 🚀",
-      "date": "2026-12-13",
-      "views": 8,
-      "likes": 2
-    },
-    {
-      "title": "AI Made the Plan. You Hit Snooze. ⏰",
-      "date": "2026-12-13",
-      "views": 33,
-      "likes": 1
     }
   ],
   "best": [
@@ -60,106 +60,106 @@
   ],
   "ideas": [
     {
-      "id": "Y1216-1",
-      "title": "The 5-Second Start 🚀",
-      "hook": "Your alarm rings and your brain says five more minutes.",
-      "why": "'2-Minute Rule' اسٹک مین کو ایک دن میں 335 ویوز — سستی توڑنے والی حقیقی صورتحال سب سے تیز چلی۔"
+      "id": "Y1217-1",
+      "title": "Take the Stairs, Not the Lift 🪜",
+      "hook": "The lift is open. The stairs look hard.",
+      "why": "'5-Second Start' اسٹک مین کو ایک دن میں 87 ویوز، جبکہ AI ٹول ویڈیو کو صرف 1 — روزمرہ کی مشکل چوائس والی کہانی چلتی ہے۔"
     },
     {
-      "id": "Y1216-2",
-      "title": "Done Is Better Than Perfect ✅",
-      "hook": "AI wrote your draft in 10 seconds. You've been fixing it for 3 days.",
-      "why": "'AI Won't Replace You' کو 1,082 ویوز اور 30 لائکس — AI اور mindset کا ملاپ سب سے زیادہ لائکس لاتا ہے۔"
+      "id": "Y1217-2",
+      "title": "Put Your Phone in Another Room 📵",
+      "hook": "Your phone buzzed 40 times while you tried to study.",
+      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز ملے — فون والی عادت ناظرین کو اپنی لگتی ہے۔"
     },
     {
-      "id": "Y1216-3",
-      "title": "AI Can't Do Your Push-Ups 💪",
-      "hook": "AI made your workout plan. It can't lift a single rep for you.",
-      "why": "'AI Can Plan It. Only You Can Do It.' کو 1,070 ویوز — یہی زاویہ نئی صورتحال میں دہرانا چاہیے۔"
+      "id": "Y1217-3",
+      "title": "Small Coins, Big Habit 🪙",
+      "hook": "One coin looks like nothing. A jar full looks like a plan.",
+      "why": "'1% Better Every Day' 1,162 ویوز کے ساتھ ٹاپ پر ہے — چھوٹے روزانہ قدم والا موضوع سب سے زیادہ چلتا ہے۔"
     },
     {
-      "id": "Y1216-4",
-      "title": "Make Your Bed, Win Your Morning 🛏️",
-      "hook": "The first win of your day takes 60 seconds.",
-      "why": "'Discipline Beats Motivation' کو 717 ویوز — چھوٹی روزانہ عادت والا پیغام چلتا ہے۔"
+      "id": "Y1217-4",
+      "title": "Let AI Do the Boring, You Do the Brave 🤖",
+      "hook": "AI can write your email. It can't make the call for you.",
+      "why": "'AI Won't Replace You' (1,082 ویوز، 30 لائکس) — AI + ذہنیت کا ملاپ سب سے زیادہ لائکس لاتا ہے۔"
     },
     {
-      "id": "Y1216-5",
-      "title": "10 Pages Before Your Phone 📚",
-      "hook": "You check your phone before you even open your eyes.",
-      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز جبکہ 'Stop Googling' کو صرف 2 — فون کی عادت کو کہانی میں دکھائیں۔"
+      "id": "Y1217-5",
+      "title": "The Friend Who Says 'Tomorrow' 🕒",
+      "hook": "Your friend says we'll start tomorrow. Every single day.",
+      "why": "'2-Minute Rule' کو 334 ویوز — ٹال مٹول توڑنے والی حقیقی صورتحال کامیاب رہی۔"
     }
   ],
   "scripts": [
     {
-      "id": "Y1216-1",
-      "title": "The 5-Second Start 🚀",
-      "hook": "Your alarm rings and your brain says five more minutes.",
-      "why": "'2-Minute Rule' اسٹک مین کو ایک دن میں 335 ویوز — سستی توڑنے والی حقیقی صورتحال سب سے تیز چلی۔",
-      "script": "Your alarm rings and your brain says five more minutes.\nThat's the exact moment you lose the day.\nTry this instead. Count five, four, three, two, one.\nOn one, stand up. No thinking.\nYour brain can't argue that fast.\nUse it for the gym, the books, the hard task.\nFive seconds beats five excuses.\nFollow for a daily mindset reset.",
+      "id": "Y1217-1",
+      "title": "Take the Stairs, Not the Lift 🪜",
+      "hook": "The lift is open. The stairs look hard.",
+      "why": "'5-Second Start' اسٹک مین کو ایک دن میں 87 ویوز، جبکہ AI ٹول ویڈیو کو صرف 1 — روزمرہ کی مشکل چوائس والی کہانی چلتی ہے۔",
+      "script": "The lift is open. The stairs look hard.\nYour brain picks easy, every single time.\nToday, take the stairs anyway.\nNot for fitness. To train your mind.\nEvery hard choice makes the next one easier.\nStairs today, gym tomorrow, big goals next month.\nSmall hard choices build a strong you.\nFollow for a daily mindset push.",
       "onscreen": [
-        "5 MORE MINUTES?",
-        "DAY LOST",
-        "5-4-3-2-1",
-        "STAND UP",
-        "NO TIME TO ARGUE",
-        "GYM • BOOKS • TASKS",
-        "5 SECONDS > 5 EXCUSES",
+        "LIFT OR STAIRS?",
+        "BRAIN PICKS EASY",
+        "TAKE THE STAIRS",
+        "TRAIN YOUR MIND",
+        "HARD GETS EASIER",
+        "STAIRS → GYM → GOALS",
+        "SMALL HARD CHOICES",
         "FOLLOW"
       ],
-      "description": "Your alarm rings, your brain makes excuses. Count 5-4-3-2-1 and move before it can argue.\nA new mindset Short daily.",
-      "tags": "#shorts #mindset #motivation #discipline #morningroutine #productivity #selfimprovement #habits"
+      "description": "The lift is easy, the stairs are hard. Pick the hard way on purpose and train your mind for bigger choices.\nA new mindset Short daily.",
+      "tags": "#shorts #mindset #discipline #motivation #habits #selfimprovement #productivity #hardchoices"
     },
     {
-      "id": "Y1216-2",
-      "title": "Done Is Better Than Perfect ✅",
-      "hook": "AI wrote your draft in 10 seconds. You've been fixing it for 3 days.",
-      "why": "'AI Won't Replace You' کو 1,082 ویوز اور 30 لائکس — AI اور mindset کا ملاپ سب سے زیادہ لائکس لاتا ہے۔",
-      "script": "AI wrote your draft in 10 seconds. You've been fixing it for 3 days.\nOne more font. One more color. One more edit.\nThat's not quality. That's fear.\nPerfect never ships.\nDone gets feedback. Feedback makes it better.\nSet a timer. Finish. Hit send.\nVersion one beats version never.\nFollow for daily AI and mindset tips.",
+      "id": "Y1217-2",
+      "title": "Put Your Phone in Another Room 📵",
+      "hook": "Your phone buzzed 40 times while you tried to study.",
+      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز ملے — فون والی عادت ناظرین کو اپنی لگتی ہے۔",
+      "script": "Your phone buzzed 40 times while you tried to study.\nEach buzz stole a little of your focus.\nWillpower won't save you. Distance will.\nPut your phone in another room.\nSet a timer for 25 minutes.\nYou'll be surprised how much you finish.\nThe phone can wait. Your goals can't.\nFollow for a daily focus habit.",
       "onscreen": [
-        "10 SEC DRAFT",
-        "3 DAYS EDITING",
-        "THAT'S FEAR",
-        "PERFECT NEVER SHIPS",
-        "DONE → FEEDBACK",
-        "TIMER. FINISH. SEND.",
-        "V1 > NEVER",
+        "40 BUZZES",
+        "FOCUS STOLEN",
+        "DISTANCE > WILLPOWER",
+        "PHONE → OTHER ROOM",
+        "25 MINUTES",
+        "SO MUCH DONE",
+        "GOALS CAN'T WAIT",
         "FOLLOW"
       ],
-      "description": "AI makes the draft fast — perfectionism makes it slow. Finish it and ship it.\nA new AI + mindset Short daily.",
-      "tags": "#shorts #ai #mindset #perfectionism #productivity #chatgpt #discipline #selfimprovement"
+      "description": "Your phone keeps stealing your focus. Put it in another room and watch your work get done.\nA new focus habit Short daily.",
+      "tags": "#shorts #focus #productivity #mindset #studytips #discipline #phoneaddiction #habits"
     },
     {
-      "id": "Y1216-3",
-      "title": "AI Can't Do Your Push-Ups 💪",
-      "hook": "AI made your workout plan. It can't lift a single rep for you.",
-      "why": "'AI Can Plan It. Only You Can Do It.' کو 1,070 ویوز — یہی زاویہ نئی صورتحال میں دہرانا چاہیے۔",
-      "script": "AI made your workout plan. It can't lift a single rep for you.\nYou saved the plan. You shared the plan.\nBut the plan never left your phone.\nAI can think fast. Only your body can move.\nTonight, do just ten push-ups.\nTomorrow, eleven.\nThe plan is free. The effort is yours.\nFollow for daily AI and mindset tips.",
+      "id": "Y1217-3",
+      "title": "Small Coins, Big Habit 🪙",
+      "hook": "One coin looks like nothing. A jar full looks like a plan.",
+      "why": "'1% Better Every Day' 1,162 ویوز کے ساتھ ٹاپ پر ہے — چھوٹے روزانہ قدم والا موضوع سب سے زیادہ چلتا ہے۔",
+      "script": "One coin looks like nothing.\nBut drop one in a jar every day.\nIn a month, the jar starts to look heavy.\nHabits work the same way.\nTen pages, ten push-ups, ten minutes of skill.\nNobody sees it today. Everyone sees it in a year.\nStart with one coin, today.\nFollow for a daily habit boost.",
       "onscreen": [
-        "AI MADE THE PLAN",
-        "SAVED. SHARED.",
-        "NEVER STARTED",
-        "AI THINKS. YOU MOVE.",
-        "10 PUSH-UPS",
-        "TOMORROW: 11",
-        "EFFORT IS YOURS",
+        "ONE COIN = NOTHING?",
+        "ONE A DAY",
+        "THE JAR GROWS",
+        "HABITS = COINS",
+        "10 PAGES • 10 PUSH-UPS",
+        "SEEN IN A YEAR",
+        "START TODAY",
         "FOLLOW"
       ],
-      "description": "AI can plan your workout, but only you can do it. Start with ten tonight.\nA new AI + mindset Short daily.",
-      "tags": "#shorts #ai #fitness #mindset #discipline #motivation #habits #selfimprovement"
+      "description": "One coin looks small, but a jar full changes everything. Small daily habits work the same way.\nA new habit Short daily.",
+      "tags": "#shorts #habits #mindset #consistency #selfimprovement #discipline #motivation #smallsteps"
     }
   ],
   "targets": {
     "subs_3m": 1000,
     "note": "فروری 2027 سے نئے چینلز کے لیے 8,000 watch hours یا 90 دن میں 2 کروڑ Shorts ویوز"
   },
-  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 25 (کوئی تبدیلی نہیں) · کل ویوز: 9,393 (+91) · ویڈیوز: 31 (+2)\nتازہ ترین ویڈیو 'Stop Googling for 1 Hour' (15 دسمبر) — 2 ویوز، 1 لائک؛ اسٹک مین '2-Minute Rule' کو 335 ویوز، 4 لائکس\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day' 1,162\nاہم سبق: اسٹک مین mindset ویڈیو (335) نے ایک دن میں AI ٹِپ ویڈیو (2) کو بہت پیچھے چھوڑ دیا — روزمرہ صورتحال والی کہانیاں ہی چلتی ہیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 25 (2.5%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'The 5-Second Start' کی 26 سیکنڈ کی ویڈیو private اپ لوڈ ہو گئی (Gc3eAP2vigg)",
+  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 25 (کوئی تبدیلی نہیں) · کل ویوز: 9,735 (+342) · ویڈیوز: 33 (+2)\nتازہ ترین ویڈیو 'One Person, 10x Output with AI' (16 دسمبر) — 1 ویو، 0 لائک؛ اسٹک مین '5-Second Start' کو 87 ویوز، 4 لائکس\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nاہم سبق: اسٹک مین mindset ویڈیو (87) نے اسی دن کی AI ٹول ویڈیو (1) کو بہت پیچھے چھوڑا — روزمرہ صورتحال والی کہانیاں ہی چلتی ہیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 25 (2.5%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'Take the Stairs, Not the Lift' کی 28 سیکنڈ کی ویڈیو private اپ لوڈ ہو گئی (jfs9Ly1QUO4)",
   "video": {
-    "id": "Gc3eAP2vigg",
-    "title": "The 5-Second Start 🚀",
-    "url": "https://www.youtube.com/watch?v=Gc3eAP2vigg",
-    "status": "public",
-    "date": "2026-12-16"
+    "id": "jfs9Ly1QUO4",
+    "title": "Take the Stairs, Not the Lift 🪜",
+    "url": "https://www.youtube.com/watch?v=jfs9Ly1QUO4",
+    "status": "private",
+    "date": "2026-12-17"
   },
   "requests": []
 }
