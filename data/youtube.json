@@ -1,12 +1,24 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "channel": "Smart Ai Hacks PK",
   "handle": "@smartaihackspk",
   "channel_id": "UCHBTcN_TENZidg6in84cfHg",
   "subs": 25,
-  "views": 9735,
-  "videos": 33,
+  "views": 9831,
+  "videos": 35,
   "recent": [
+    {
+      "title": "AI Can't Fix Lazy 🛋️🚀",
+      "date": "2026-12-17",
+      "views": 11,
+      "likes": 0
+    },
+    {
+      "title": "Take the Stairs, Not the Lift 🪜",
+      "date": "2026-12-17",
+      "views": 68,
+      "likes": 1
+    },
     {
       "title": "One Person, 10x Output with AI 🤖",
       "date": "2026-12-16",
@@ -16,7 +28,7 @@
     {
       "title": "The 5-Second Start 🚀",
       "date": "2026-12-16",
-      "views": 87,
+      "views": 92,
       "likes": 4
     },
     {
@@ -28,20 +40,8 @@
     {
       "title": "The 2-Minute Rule That Beats Laziness ⏱️",
       "date": "2026-12-15",
-      "views": 334,
+      "views": 336,
       "likes": 4
-    },
-    {
-      "title": "Your AI Intern Never Sleeps 🌙",
-      "date": "2026-12-14",
-      "views": 16,
-      "likes": 1
-    },
-    {
-      "title": "AI Gave the Answer. You Skipped the Lesson. 🤖",
-      "date": "2026-12-14",
-      "views": 71,
-      "likes": 0
     }
   ],
   "best": [
@@ -60,106 +60,106 @@
   ],
   "ideas": [
     {
-      "id": "Y1217-1",
-      "title": "Take the Stairs, Not the Lift 🪜",
-      "hook": "The lift is open. The stairs look hard.",
-      "why": "'5-Second Start' اسٹک مین کو ایک دن میں 87 ویوز، جبکہ AI ٹول ویڈیو کو صرف 1 — روزمرہ کی مشکل چوائس والی کہانی چلتی ہے۔"
+      "id": "Y1218-1",
+      "title": "The Alarm Rang. So Did Your Excuse. ⏰",
+      "hook": "The alarm rang. Your excuse woke up too.",
+      "why": "'5-Second Start' کو 92 اور 'Stairs' کو ایک دن میں 68 ویوز — صبح کی روزمرہ لڑائی والی کہانی چلتی ہے۔"
     },
     {
-      "id": "Y1217-2",
-      "title": "Put Your Phone in Another Room 📵",
-      "hook": "Your phone buzzed 40 times while you tried to study.",
-      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز ملے — فون والی عادت ناظرین کو اپنی لگتی ہے۔"
+      "id": "Y1218-2",
+      "title": "Read 10 Pages Before You Scroll 📚",
+      "hook": "You opened your phone before your eyes.",
+      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز ملے — فون بمقابلہ عادت کا موضوع ناظرین کو کھینچتا ہے۔"
     },
     {
-      "id": "Y1217-3",
-      "title": "Small Coins, Big Habit 🪙",
-      "hook": "One coin looks like nothing. A jar full looks like a plan.",
-      "why": "'1% Better Every Day' 1,162 ویوز کے ساتھ ٹاپ پر ہے — چھوٹے روزانہ قدم والا موضوع سب سے زیادہ چلتا ہے۔"
+      "id": "Y1218-3",
+      "title": "Done Is Better Than Perfect ✅",
+      "hook": "Your project is perfect. It's also not finished.",
+      "why": "'Start Before You're Ready' 1,396 ویوز کے ساتھ چینل کی سب سے بڑی ویڈیو ہے — یہ اسی سوچ کا اگلا قدم ہے۔"
     },
     {
-      "id": "Y1217-4",
-      "title": "Let AI Do the Boring, You Do the Brave 🤖",
-      "hook": "AI can write your email. It can't make the call for you.",
-      "why": "'AI Won't Replace You' (1,082 ویوز، 30 لائکس) — AI + ذہنیت کا ملاپ سب سے زیادہ لائکس لاتا ہے۔"
+      "id": "Y1218-4",
+      "title": "Ask AI the Question You're Scared to Ask 🤖",
+      "hook": "You didn't ask in class. You were scared.",
+      "why": "AI + mindset والی 'AI Can Plan It. Only You Can Do It.' کو 1,070 ویوز، جبکہ سادہ AI ٹپس کو 1 سے 16 ویوز۔"
     },
     {
-      "id": "Y1217-5",
-      "title": "The Friend Who Says 'Tomorrow' 🕒",
-      "hook": "Your friend says we'll start tomorrow. Every single day.",
-      "why": "'2-Minute Rule' کو 334 ویوز — ٹال مٹول توڑنے والی حقیقی صورتحال کامیاب رہی۔"
+      "id": "Y1218-5",
+      "title": "A 10-Minute Walk Beats an Hour of Overthinking 🚶",
+      "hook": "You've been thinking about it for an hour.",
+      "why": "'The 2-Minute Rule' کو 336 ویوز — چھوٹا عملی قدم سکھانے والی ویڈیوز مسلسل بہتر چلتی ہیں۔"
     }
   ],
   "scripts": [
     {
-      "id": "Y1217-1",
-      "title": "Take the Stairs, Not the Lift 🪜",
-      "hook": "The lift is open. The stairs look hard.",
-      "why": "'5-Second Start' اسٹک مین کو ایک دن میں 87 ویوز، جبکہ AI ٹول ویڈیو کو صرف 1 — روزمرہ کی مشکل چوائس والی کہانی چلتی ہے۔",
-      "script": "The lift is open. The stairs look hard.\nYour brain picks easy, every single time.\nToday, take the stairs anyway.\nNot for fitness. To train your mind.\nEvery hard choice makes the next one easier.\nStairs today, gym tomorrow, big goals next month.\nSmall hard choices build a strong you.\nFollow for a daily mindset push.",
+      "id": "Y1218-1",
+      "title": "The Alarm Rang. So Did Your Excuse. ⏰",
+      "hook": "The alarm rang. Your excuse woke up too.",
+      "why": "'5-Second Start' کو 92 اور 'Stairs' کو ایک دن میں 68 ویوز — صبح کی روزمرہ لڑائی والی کہانی چلتی ہے۔",
+      "script": "The alarm rang. Your excuse woke up too.\nFive more minutes, it whispers.\nBut five becomes fifty, every morning.\nToday, feet on the floor before you think.\nWalk to the light. Splash your face.\nThe first win of the day is getting up.\nWin the morning, and the day follows.\nFollow for a daily mindset push.",
       "onscreen": [
-        "LIFT OR STAIRS?",
-        "BRAIN PICKS EASY",
-        "TAKE THE STAIRS",
-        "TRAIN YOUR MIND",
-        "HARD GETS EASIER",
-        "STAIRS → GYM → GOALS",
-        "SMALL HARD CHOICES",
+        "ALARM VS EXCUSE",
+        "5 MORE MINUTES?",
+        "5 → 50",
+        "FEET ON THE FLOOR",
+        "WALK TO THE LIGHT",
+        "FIRST WIN = GET UP",
+        "WIN THE MORNING",
         "FOLLOW"
       ],
-      "description": "The lift is easy, the stairs are hard. Pick the hard way on purpose and train your mind for bigger choices.\nA new mindset Short daily.",
-      "tags": "#shorts #mindset #discipline #motivation #habits #selfimprovement #productivity #hardchoices"
+      "description": "Five more minutes becomes fifty. Put your feet on the floor before your excuse wins and take the first win of the day.\nA new mindset Short daily.",
+      "tags": "#shorts #mindset #discipline #morningroutine #habits #motivation #selfimprovement #wakeupearly"
     },
     {
-      "id": "Y1217-2",
-      "title": "Put Your Phone in Another Room 📵",
-      "hook": "Your phone buzzed 40 times while you tried to study.",
-      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز ملے — فون والی عادت ناظرین کو اپنی لگتی ہے۔",
-      "script": "Your phone buzzed 40 times while you tried to study.\nEach buzz stole a little of your focus.\nWillpower won't save you. Distance will.\nPut your phone in another room.\nSet a timer for 25 minutes.\nYou'll be surprised how much you finish.\nThe phone can wait. Your goals can't.\nFollow for a daily focus habit.",
+      "id": "Y1218-3",
+      "title": "Done Is Better Than Perfect ✅",
+      "hook": "Your project is perfect. It's also not finished.",
+      "why": "'Start Before You're Ready' 1,396 ویوز کے ساتھ چینل کی سب سے بڑی ویڈیو ہے — یہ اسی سوچ کا اگلا قدم ہے۔",
+      "script": "Your project is perfect. It's also not finished.\nYou fix the font again. And again.\nPerfect is just fear in a nice shirt.\nShip the first version today.\nReal feedback beats imaginary perfection.\nVersion two is where you get good.\nDone today beats perfect never.\nFollow for a daily mindset push.",
       "onscreen": [
-        "40 BUZZES",
-        "FOCUS STOLEN",
-        "DISTANCE > WILLPOWER",
-        "PHONE → OTHER ROOM",
-        "25 MINUTES",
-        "SO MUCH DONE",
-        "GOALS CAN'T WAIT",
+        "PERFECT... NOT FINISHED",
+        "FIX. FIX. FIX.",
+        "PERFECT = FEAR",
+        "SHIP IT TODAY",
+        "REAL FEEDBACK WINS",
+        "V2 GETS GOOD",
+        "DONE > PERFECT",
         "FOLLOW"
       ],
-      "description": "Your phone keeps stealing your focus. Put it in another room and watch your work get done.\nA new focus habit Short daily.",
-      "tags": "#shorts #focus #productivity #mindset #studytips #discipline #phoneaddiction #habits"
+      "description": "Perfect keeps you stuck. Ship the first version today and let real feedback make it great.\nA new mindset Short daily.",
+      "tags": "#shorts #mindset #productivity #donebetterthanperfect #discipline #motivation #selfimprovement #habits"
     },
     {
-      "id": "Y1217-3",
-      "title": "Small Coins, Big Habit 🪙",
-      "hook": "One coin looks like nothing. A jar full looks like a plan.",
-      "why": "'1% Better Every Day' 1,162 ویوز کے ساتھ ٹاپ پر ہے — چھوٹے روزانہ قدم والا موضوع سب سے زیادہ چلتا ہے۔",
-      "script": "One coin looks like nothing.\nBut drop one in a jar every day.\nIn a month, the jar starts to look heavy.\nHabits work the same way.\nTen pages, ten push-ups, ten minutes of skill.\nNobody sees it today. Everyone sees it in a year.\nStart with one coin, today.\nFollow for a daily habit boost.",
+      "id": "Y1218-4",
+      "title": "Ask AI the Question You're Scared to Ask 🤖",
+      "hook": "You didn't ask in class. You were scared.",
+      "why": "AI + mindset والی 'AI Can Plan It. Only You Can Do It.' کو 1,070 ویوز، جبکہ سادہ AI ٹپس کو 1 سے 16 ویوز۔",
+      "script": "You didn't ask in class. You were scared.\nScared to look slow. Scared they'd laugh.\nNow there's AI. It never laughs.\nAsk it the 'stupid' question tonight.\nAsk again until it finally clicks.\nThen ask a real person, with confidence.\nCurious people grow. Silent ones stay stuck.\nFollow for a daily AI and mindset tip.",
       "onscreen": [
-        "ONE COIN = NOTHING?",
-        "ONE A DAY",
-        "THE JAR GROWS",
-        "HABITS = COINS",
-        "10 PAGES • 10 PUSH-UPS",
-        "SEEN IN A YEAR",
-        "START TODAY",
+        "TOO SCARED TO ASK",
+        "WHAT IF THEY LAUGH?",
+        "AI NEVER LAUGHS",
+        "ASK THE 'STUPID' ONE",
+        "UNTIL IT CLICKS",
+        "NOW ASK WITH CONFIDENCE",
+        "CURIOUS = GROWTH",
         "FOLLOW"
       ],
-      "description": "One coin looks small, but a jar full changes everything. Small daily habits work the same way.\nA new habit Short daily.",
-      "tags": "#shorts #habits #mindset #consistency #selfimprovement #discipline #motivation #smallsteps"
+      "description": "Scared to ask questions? Practice with AI first, then ask real people with confidence.\nA new AI and mindset Short daily.",
+      "tags": "#shorts #ai #mindset #learning #confidence #students #selfimprovement #chatgpt"
     }
   ],
   "targets": {
     "subs_3m": 1000,
     "note": "فروری 2027 سے نئے چینلز کے لیے 8,000 watch hours یا 90 دن میں 2 کروڑ Shorts ویوز"
   },
-  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 25 (کوئی تبدیلی نہیں) · کل ویوز: 9,735 (+342) · ویڈیوز: 33 (+2)\nتازہ ترین ویڈیو 'One Person, 10x Output with AI' (16 دسمبر) — 1 ویو، 0 لائک؛ اسٹک مین '5-Second Start' کو 87 ویوز، 4 لائکس\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nاہم سبق: اسٹک مین mindset ویڈیو (87) نے اسی دن کی AI ٹول ویڈیو (1) کو بہت پیچھے چھوڑا — روزمرہ صورتحال والی کہانیاں ہی چلتی ہیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 25 (2.5%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'Take the Stairs, Not the Lift' کی 28 سیکنڈ کی ویڈیو private اپ لوڈ ہو گئی (jfs9Ly1QUO4)",
+  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 25 (کوئی تبدیلی نہیں) · کل ویوز: 9,831 (+96) · ویڈیوز: 35 (+2)\nتازہ ترین ویڈیو 'AI Can't Fix Lazy' (17 دسمبر) — 11 ویوز، 0 لائک؛ اسٹک مین 'Take the Stairs' کو 68 ویوز، 1 لائک\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nاہم سبق: اسٹک مین mindset ویڈیوز (68، 92) اسی دن کی AI ٹول ویڈیوز (11، 1) سے کئی گنا آگے — روزمرہ کہانی والا فارمیٹ جاری رکھیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 25 (2.5%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'The Alarm Rang. So Did Your Excuse.' کی 26 سیکنڈ کی ویڈیو private اپ لوڈ ہو گئی (AKz_MPcZm1M)",
   "video": {
-    "id": "jfs9Ly1QUO4",
-    "title": "Take the Stairs, Not the Lift 🪜",
-    "url": "https://www.youtube.com/watch?v=jfs9Ly1QUO4",
-    "status": "public",
-    "date": "2026-12-17"
+    "id": "AKz_MPcZm1M",
+    "title": "The Alarm Rang. So Did Your Excuse. ⏰ #shorts",
+    "url": "https://www.youtube.com/watch?v=AKz_MPcZm1M",
+    "status": "private",
+    "date": "2026-12-18"
   },
   "requests": []
 }
