@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "channel": "Smart Ai Hacks PK",
   "handle": "@smartaihackspk",
   "channel_id": "UCHBTcN_TENZidg6in84cfHg",
   "subs": 26,
-  "views": 10086,
-  "videos": 39,
+  "views": 10171,
+  "videos": 41,
   "recent": [
+    {
+      "title": "Your First AI Side Income 💰",
+      "date": "2026-12-20",
+      "views": 2,
+      "likes": 0
+    },
+    {
+      "title": "Sunday Plan, Monday Win 📅",
+      "date": "2026-12-20",
+      "views": 19,
+      "likes": 0
+    },
     {
       "title": "Learn Any Skill in 30 Days with AI 🎯",
       "date": "2026-12-19",
-      "views": 39,
-      "likes": 1
+      "views": 40,
+      "likes": 2
     },
     {
       "title": "Small Steps on a Bad Day 🌧️",
       "date": "2026-12-19",
-      "views": 29,
+      "views": 31,
       "likes": 1
     },
     {
       "title": "Lecture Notes in 10 Seconds with AI 📝",
       "date": "2026-12-18",
-      "views": 95,
+      "views": 100,
       "likes": 2
     },
     {
       "title": "The Alarm Rang. So Did Your Excuse. ⏰",
       "date": "2026-12-18",
       "views": 77,
-      "likes": 1
-    },
-    {
-      "title": "AI Can't Fix Lazy 🛋️🚀",
-      "date": "2026-12-17",
-      "views": 11,
-      "likes": 0
-    },
-    {
-      "title": "Take the Stairs, Not the Lift 🪜",
-      "date": "2026-12-17",
-      "views": 78,
       "likes": 1
     }
   ],
@@ -60,106 +60,106 @@
   ],
   "ideas": [
     {
-      "id": "Y1220-1",
-      "title": "Sunday Plan, Monday Win 📅",
-      "hook": "It's Sunday night. Monday is coming.",
-      "why": "'The 2-Minute Rule' کو 336 اور 'The 5-Second Start' کو 93 ویوز — سادہ عادت والا عملی طریقہ چلتا ہے، اور آج اتوار ہے۔"
+      "id": "Y1221-1",
+      "title": "You Do Have Time ⏳",
+      "hook": "You say you have no time.",
+      "why": "'1% Better Every Day = 37x' کو 1,162 اور 'Your Phone Is Stealing Your Mornings' کو 103 ویوز — سادہ حساب اور فون والی کہانی کا ملاپ آزمانے کے قابل ہے۔"
     },
     {
-      "id": "Y1220-2",
-      "title": "Ask AI, Then Ask Yourself 🤔",
-      "hook": "AI gave you the answer in two seconds.",
-      "why": "'AI Can Plan It. Only You Can Do It.' کو 1,070 ویوز — AI اور سوچ کا ملاپ سادہ AI ٹپ (1 سے 16 ویوز) سے کہیں بہتر ہے۔"
+      "id": "Y1221-2",
+      "title": "Don't Help Me. Question Me. 🤖",
+      "hook": "I told AI: don't help me. Question me.",
+      "why": "'AI Won't Replace You. This Will.' کو 1,082 ویوز اور 30 لائکس — AI اور سوچ کا ملاپ سادہ AI ٹپ سے بہتر چلتا ہے۔"
     },
     {
-      "id": "Y1220-3",
-      "title": "Phone Down, Book Up 📚",
-      "hook": "Ten minutes before bed. Phone or book?",
-      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز — فون بمقابلہ عادت والی روزمرہ کہانی ناظرین کو روکتی ہے۔"
+      "id": "Y1221-3",
+      "title": "Never Miss Twice 🔁",
+      "hook": "You missed a day. That's not the problem.",
+      "why": "'Feelings Fade, Habits Stay' کو 1,322 ویوز اور 68 لائکس — عادت والا موضوع سب سے زیادہ پسند کیا گیا۔"
     },
     {
-      "id": "Y1220-4",
-      "title": "The Promise You Keep to Yourself 🤝",
-      "hook": "You never break a promise to a friend.",
-      "why": "'Feelings Fade, Habits Stay' کو 1,322 ویوز — خود سے وعدہ اور ڈسپلن والا پیغام چینل کا سب سے مضبوط موضوع ہے۔"
+      "id": "Y1221-4",
+      "title": "Save First, Spend Later 🪙",
+      "hook": "Payday. Where does your money go first?",
+      "why": "'Comfort Is a Slow Trap' کو 614 ویوز اور 35 لائکس — آرام چھوڑ کر ڈسپلن اپنانے والا پیغام پیسوں کی عادت پر بھی فٹ ہے۔"
     },
     {
-      "id": "Y1220-5",
-      "title": "Clean Desk, Clear Mind 🧹",
-      "hook": "Your desk is a mess. So is your focus.",
-      "why": "اسٹک مین طرز کی روزمرہ کہانیاں 75 سے 95 ویوز لے رہی ہیں — گھر کی چھوٹی عادت والا منظر اسی فارمیٹ میں فٹ ہے۔"
+      "id": "Y1221-5",
+      "title": "Stuck? Go for a Walk 🚶",
+      "hook": "Stuck on a problem? Close the laptop.",
+      "why": "'Take the Stairs, Not the Lift' کو 78 ویوز، پچھلی 6 ویڈیوز میں سے اکثر سے بہتر — چلنے پھرنے والا روزمرہ منظر چلتا ہے۔"
     }
   ],
   "scripts": [
     {
-      "id": "Y1220-1",
-      "title": "Sunday Plan, Monday Win 📅",
-      "hook": "It's Sunday night. Monday is coming.",
-      "why": "'The 2-Minute Rule' کو 336 اور 'The 5-Second Start' کو 93 ویوز — سادہ عادت والا عملی طریقہ چلتا ہے، اور آج اتوار ہے۔",
-      "script": "It's Sunday night. Monday is coming.\nMost people just scroll and hope.\nWinners take ten minutes to plan.\nAsk AI to sort your week into three lists.\nPick three tasks that really matter.\nMonday morning, you wake up and go.\nPlan on Sunday. Win on Monday.\nFollow for a daily mindset push.",
+      "id": "Y1221-1",
+      "title": "You Do Have Time ⏳",
+      "hook": "You say you have no time.",
+      "why": "'1% Better Every Day = 37x' کو 1,162 اور 'Your Phone Is Stealing Your Mornings' کو 103 ویوز — سادہ حساب اور فون والی کہانی کا ملاپ آزمانے کے قابل ہے۔",
+      "script": "You say you have no time.\nNow open your screen time.\nThree hours. Gone. Every single day.\nYou don't need more hours.\nTake back just thirty minutes.\nRead ten pages. Learn one skill.\nIn one year, that's over 180 hours.\nFollow for a daily mindset push.",
       "onscreen": [
-        "SUNDAY NIGHT",
-        "SCROLL & HOPE?",
-        "10 MIN PLAN",
-        "AI SORTS YOUR WEEK",
-        "PICK 3 TASKS",
-        "WAKE UP & GO",
-        "PLAN SUNDAY = WIN MONDAY",
+        "NO TIME?",
+        "CHECK SCREEN TIME",
+        "3 HOURS. GONE.",
+        "NOT MORE HOURS",
+        "TAKE BACK 30 MIN",
+        "10 PAGES · 1 SKILL",
+        "180+ HOURS A YEAR",
         "FOLLOW"
       ],
-      "description": "Ten minutes of planning on Sunday makes Monday easy — let AI sort your week, you pick the 3 tasks that matter.\nA new mindset Short daily.",
-      "tags": "#shorts #mindset #productivity #planning #sundayreset #ai #habits #motivation"
+      "description": "Thirty minutes less scrolling a day gives you over 180 hours a year — use them to read, learn and grow.\nA new mindset Short daily.",
+      "tags": "#shorts #mindset #timemanagement #screentime #habits #discipline #selfimprovement #motivation"
     },
     {
-      "id": "Y1220-2",
-      "title": "Ask AI, Then Ask Yourself 🤔",
-      "hook": "AI gave you the answer in two seconds.",
-      "why": "'AI Can Plan It. Only You Can Do It.' کو 1,070 ویوز — AI اور سوچ کا ملاپ سادہ AI ٹپ (1 سے 16 ویوز) سے کہیں بہتر ہے۔",
-      "script": "AI gave you the answer in two seconds.\nYou copied it and moved on.\nTomorrow, the same question comes back.\nAnd you still don't know it.\nAsk AI first. Then ask yourself why.\nExplain it in your own words.\nThat's when it becomes yours.\nFollow for daily AI and mindset tips.",
+      "id": "Y1221-2",
+      "title": "Don't Help Me. Question Me. 🤖",
+      "hook": "I told AI: don't help me. Question me.",
+      "why": "'AI Won't Replace You. This Will.' کو 1,082 ویوز اور 30 لائکس — AI اور سوچ کا ملاپ سادہ AI ٹپ سے بہتر چلتا ہے۔",
+      "script": "I told AI: don't help me. Question me.\nIt asked, what do you really want?\nI typed an answer. It asked, why?\nThen it asked, what did you do today?\nI had no answer.\nThat one question got me off the couch.\nDon't just get answers from AI. Get honest.\nFollow for daily AI and mindset tips.",
       "onscreen": [
-        "AI ANSWER: 2 SEC",
-        "COPY. MOVE ON.",
-        "SAME QUESTION AGAIN",
-        "STILL DON'T KNOW",
-        "ASK AI → ASK WHY",
-        "YOUR OWN WORDS",
-        "NOW IT'S YOURS",
+        "DON'T HELP ME",
+        "WHAT DO YOU WANT?",
+        "WHY?",
+        "WHAT DID YOU DO TODAY?",
+        "...",
+        "OFF THE COUCH",
+        "GET HONEST",
         "FOLLOW"
       ],
-      "description": "AI can give you answers, but understanding is your job. Ask AI, then ask yourself why.\nDaily AI + mindset Shorts.",
-      "tags": "#shorts #ai #mindset #learning #studytips #chatgpt #selfimprovement #growth"
+      "description": "Try this: ask AI to question you instead of giving you answers, and see what you learn about yourself.\nDaily AI + mindset Shorts.",
+      "tags": "#shorts #ai #mindset #chatgpt #selfimprovement #goals #discipline #growth"
     },
     {
-      "id": "Y1220-3",
-      "title": "Phone Down, Book Up 📚",
-      "hook": "Ten minutes before bed. Phone or book?",
-      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز — فون بمقابلہ عادت والی روزمرہ کہانی ناظرین کو روکتی ہے۔",
-      "script": "Ten minutes before bed. Phone or book?\nThe phone says, just one more video.\nOne hour later, your mind is buzzing.\nTry this tonight. Phone on the charger, far away.\nOne book. Ten pages.\nYou sleep better. You wake up sharper.\nSmall swap. Big change.\nFollow for a daily mindset push.",
+      "id": "Y1221-3",
+      "title": "Never Miss Twice 🔁",
+      "hook": "You missed a day. That's not the problem.",
+      "why": "'Feelings Fade, Habits Stay' کو 1,322 ویوز اور 68 لائکس — عادت والا موضوع سب سے زیادہ پسند کیا گیا۔",
+      "script": "You missed a day. That's not the problem.\nThe alarm rang, and you stayed in bed.\nIt happens to everyone.\nThe danger is tomorrow.\nMiss once, it's a mistake.\nMiss twice, it's a new habit.\nSo tomorrow, just show up. Even for five minutes.\nFollow for a daily mindset push.",
       "onscreen": [
-        "PHONE OR BOOK?",
-        "JUST ONE MORE...",
-        "1 HOUR GONE",
-        "PHONE FAR AWAY",
-        "1 BOOK · 10 PAGES",
-        "SLEEP BETTER",
-        "SMALL SWAP, BIG CHANGE",
+        "MISSED A DAY?",
+        "STAYED IN BED",
+        "IT HAPPENS",
+        "WATCH TOMORROW",
+        "ONCE = MISTAKE",
+        "TWICE = NEW HABIT",
+        "JUST SHOW UP · 5 MIN",
         "FOLLOW"
       ],
-      "description": "Swap ten minutes of scrolling for ten pages before bed — sleep better, wake up sharper.\nA new habit Short daily.",
-      "tags": "#shorts #habits #reading #mindset #discipline #sleep #selfimprovement #motivation"
+      "description": "Missing one day won't break your habit, but missing two starts a new one. Show up tomorrow, even for five minutes.\nA new habit Short daily.",
+      "tags": "#shorts #habits #consistency #mindset #discipline #nevermisstwice #selfimprovement #motivation"
     }
   ],
   "targets": {
     "subs_3m": 1000,
     "note": "فروری 2027 سے نئے چینلز کے لیے 8,000 watch hours یا 90 دن میں 2 کروڑ Shorts ویوز"
   },
-  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 26 (+1) · کل ویوز: 10,086 (+174) · ویڈیوز: 39 (+2)\nتازہ ترین ویڈیو 'Learn Any Skill in 30 Days with AI' (19 دسمبر) — 39 ویوز، 1 لائک؛ اسٹک مین 'Small Steps on a Bad Day' کو 29 ویوز، 1 لائک\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nاہم سبق: '2-Minute Rule' 336 ویوز تک پہنچ گئی، جبکہ سادہ AI ٹپس ('Stop Googling' 1، 'One Person 10x' 3) پیچھے ہیں — عادت اور سوچ والی کہانیاں جاری رکھیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 26 (2.6%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'Sunday Plan, Monday Win' کی 21 سیکنڈ کی ویڈیو private اپ لوڈ ہو گئی (KInzU8bzMfA)",
+  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 26 (کوئی تبدیلی نہیں) · کل ویوز: 10,171 (+85) · ویڈیوز: 41 (+2)\nتازہ ترین ویڈیو 'Your First AI Side Income' (20 دسمبر) — 2 ویوز، 0 لائکس؛ اسٹک مین 'Sunday Plan, Monday Win' کو 19 ویوز، 0 لائکس\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nاہم سبق: 600 سے اوپر والی آٹھوں ویڈیوز 2 سے 7 دسمبر کی ہیں؛ اس کے بعد کی 19 میں سب سے زیادہ 336 ('2-Minute Rule') — ویوز سست ہیں، عادت اور سوچ والے موضوعات پر توجہ رکھیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 26 (2.6%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'You Do Have Time' کی 21 سیکنڈ کی ویڈیو private اپ لوڈ ہو گئی (rTp1LGuZHR0)",
   "video": {
-    "id": "KInzU8bzMfA",
-    "title": "Sunday Plan, Monday Win 📅 #shorts",
-    "url": "https://www.youtube.com/watch?v=KInzU8bzMfA",
-    "status": "public",
-    "date": "2026-12-20"
+    "id": "rTp1LGuZHR0",
+    "title": "You Do Have Time ⏳ #shorts",
+    "url": "https://www.youtube.com/watch?v=rTp1LGuZHR0",
+    "status": "private",
+    "date": "2026-12-21"
   },
   "requests": []
 }
