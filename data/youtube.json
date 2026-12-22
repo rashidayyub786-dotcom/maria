@@ -1,23 +1,35 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "channel": "Smart Ai Hacks PK",
   "handle": "@smartaihackspk",
   "channel_id": "UCHBTcN_TENZidg6in84cfHg",
   "subs": 26,
-  "views": 10171,
-  "videos": 41,
+  "views": 10197,
+  "videos": 43,
   "recent": [
+    {
+      "title": "Don't Copy AI, Edit AI ✍️",
+      "date": "2026-12-21",
+      "views": 12,
+      "likes": 1
+    },
+    {
+      "title": "You Do Have Time ⏳",
+      "date": "2026-12-21",
+      "views": 45,
+      "likes": 1
+    },
     {
       "title": "Your First AI Side Income 💰",
       "date": "2026-12-20",
-      "views": 2,
+      "views": 3,
       "likes": 0
     },
     {
       "title": "Sunday Plan, Monday Win 📅",
       "date": "2026-12-20",
-      "views": 19,
-      "likes": 0
+      "views": 20,
+      "likes": 1
     },
     {
       "title": "Learn Any Skill in 30 Days with AI 🎯",
@@ -29,18 +41,6 @@
       "title": "Small Steps on a Bad Day 🌧️",
       "date": "2026-12-19",
       "views": 31,
-      "likes": 1
-    },
-    {
-      "title": "Lecture Notes in 10 Seconds with AI 📝",
-      "date": "2026-12-18",
-      "views": 100,
-      "likes": 2
-    },
-    {
-      "title": "The Alarm Rang. So Did Your Excuse. ⏰",
-      "date": "2026-12-18",
-      "views": 77,
       "likes": 1
     }
   ],
@@ -60,100 +60,97 @@
   ],
   "ideas": [
     {
-      "id": "Y1221-1",
-      "title": "You Do Have Time ⏳",
-      "hook": "You say you have no time.",
-      "why": "'1% Better Every Day = 37x' کو 1,162 اور 'Your Phone Is Stealing Your Mornings' کو 103 ویوز — سادہ حساب اور فون والی کہانی کا ملاپ آزمانے کے قابل ہے۔"
+      "id": "Y1222-1",
+      "title": "Why Wait for January? 🗓️",
+      "hook": "Why wait for January first?",
+      "why": "'Start Before You're Ready' کو 1,396 ویوز — ابھی شروع کرنے والا پیغام چینل پر سب سے زیادہ چلا، اور نیا سال 10 دن دور ہے۔"
     },
     {
-      "id": "Y1221-2",
-      "title": "Don't Help Me. Question Me. 🤖",
-      "hook": "I told AI: don't help me. Question me.",
-      "why": "'AI Won't Replace You. This Will.' کو 1,082 ویوز اور 30 لائکس — AI اور سوچ کا ملاپ سادہ AI ٹپ سے بہتر چلتا ہے۔"
+      "id": "Y1222-2",
+      "title": "Your Excuses Have a Pattern 🔍",
+      "hook": "I asked AI to read my excuses.",
+      "why": "'AI Won't Replace You. This Will.' کو 1,082 ویوز — AI اور سوچ کا ملاپ سادہ AI ٹپس (3 سے 16 ویوز) سے کہیں بہتر ہے۔"
     },
     {
-      "id": "Y1221-3",
-      "title": "Never Miss Twice 🔁",
-      "hook": "You missed a day. That's not the problem.",
-      "why": "'Feelings Fade, Habits Stay' کو 1,322 ویوز اور 68 لائکس — عادت والا موضوع سب سے زیادہ پسند کیا گیا۔"
+      "id": "Y1222-3",
+      "title": "Done Beats Perfect ✅",
+      "hook": "You've been fixing it for a week.",
+      "why": "'The 2-Minute Rule That Beats Laziness' کو 336 ویوز — کام شروع اور ختم کرنے والی عادت پچھلے دو ہفتوں میں سب سے آگے رہی۔"
     },
     {
-      "id": "Y1221-4",
-      "title": "Save First, Spend Later 🪙",
-      "hook": "Payday. Where does your money go first?",
-      "why": "'Comfort Is a Slow Trap' کو 614 ویوز اور 35 لائکس — آرام چھوڑ کر ڈسپلن اپنانے والا پیغام پیسوں کی عادت پر بھی فٹ ہے۔"
+      "id": "Y1222-4",
+      "title": "Phone in Another Room 📵",
+      "hook": "Your phone is in your hand right now.",
+      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز — فون والا روزمرہ منظر پچھلی 20 میں سے ٹاپ 3 میں ہے۔"
     },
     {
-      "id": "Y1221-5",
-      "title": "Stuck? Go for a Walk 🚶",
-      "hook": "Stuck on a problem? Close the laptop.",
-      "why": "'Take the Stairs, Not the Lift' کو 78 ویوز، پچھلی 6 ویڈیوز میں سے اکثر سے بہتر — چلنے پھرنے والا روزمرہ منظر چلتا ہے۔"
+      "id": "Y1222-5",
+      "title": "Tired? Do the Small Version ⚡",
+      "hook": "Too tired to work out today?",
+      "why": "'Feelings Fade, Habits Stay' کو 1,322 ویوز اور 'Small Steps on a Bad Day' کو 31 — تھکن کے باوجود عادت نبھانا پسند کیا جاتا ہے۔"
     }
   ],
   "scripts": [
     {
-      "id": "Y1221-1",
-      "title": "You Do Have Time ⏳",
-      "hook": "You say you have no time.",
-      "why": "'1% Better Every Day = 37x' کو 1,162 اور 'Your Phone Is Stealing Your Mornings' کو 103 ویوز — سادہ حساب اور فون والی کہانی کا ملاپ آزمانے کے قابل ہے۔",
-      "script": "You say you have no time.\nNow open your screen time.\nThree hours. Gone. Every single day.\nYou don't need more hours.\nTake back just thirty minutes.\nRead ten pages. Learn one skill.\nIn one year, that's over 180 hours.\nFollow for a daily mindset push.",
+      "id": "Y1222-1",
+      "title": "Why Wait for January? 🗓️",
+      "hook": "Why wait for January first?",
+      "why": "'Start Before You're Ready' کو 1,396 ویوز — ابھی شروع کرنے والا پیغام چینل پر سب سے زیادہ چلا، اور نیا سال 10 دن دور ہے۔",
+      "script": "Why wait for January first?\nYour goal doesn't check the calendar.\nStart tonight. Just ten minutes.\nTen pages, ten push-ups, ten new words.\nBy New Year, you're already ten days in.\nWhile others plan, you're moving.\nFollow for a daily push.",
       "onscreen": [
-        "NO TIME?",
-        "CHECK SCREEN TIME",
-        "3 HOURS. GONE.",
-        "NOT MORE HOURS",
-        "TAKE BACK 30 MIN",
-        "10 PAGES · 1 SKILL",
-        "180+ HOURS A YEAR",
+        "WHY WAIT?",
+        "GOALS DON'T CHECK CALENDARS",
+        "START TONIGHT",
+        "10 MINUTES",
+        "10 DAYS AHEAD",
+        "YOU'RE MOVING",
         "FOLLOW"
       ],
-      "description": "Thirty minutes less scrolling a day gives you over 180 hours a year — use them to read, learn and grow.\nA new mindset Short daily.",
-      "tags": "#shorts #mindset #timemanagement #screentime #habits #discipline #selfimprovement #motivation"
+      "description": "Don't wait for January 1st — start tonight with just ten minutes and you'll be ten days ahead by New Year.\nA new mindset Short daily.",
+      "tags": "#shorts #mindset #newyear #goals #discipline #habits #motivation #selfimprovement"
     },
     {
-      "id": "Y1221-2",
-      "title": "Don't Help Me. Question Me. 🤖",
-      "hook": "I told AI: don't help me. Question me.",
-      "why": "'AI Won't Replace You. This Will.' کو 1,082 ویوز اور 30 لائکس — AI اور سوچ کا ملاپ سادہ AI ٹپ سے بہتر چلتا ہے۔",
-      "script": "I told AI: don't help me. Question me.\nIt asked, what do you really want?\nI typed an answer. It asked, why?\nThen it asked, what did you do today?\nI had no answer.\nThat one question got me off the couch.\nDon't just get answers from AI. Get honest.\nFollow for daily AI and mindset tips.",
+      "id": "Y1222-2",
+      "title": "Your Excuses Have a Pattern 🔍",
+      "hook": "I asked AI to read my excuses.",
+      "why": "'AI Won't Replace You. This Will.' کو 1,082 ویوز — AI اور سوچ کا ملاپ سادہ AI ٹپس (3 سے 16 ویوز) سے کہیں بہتر ہے۔",
+      "script": "I asked AI to read my excuses.\nFor one week, I wrote down every excuse.\nThen I pasted them into AI.\nIt found one pattern: I quit when I'm tired after 8 PM.\nSo I moved my hard work to the morning.\nSame me. Fewer excuses.\nFollow for daily AI and mindset tips.",
       "onscreen": [
-        "DON'T HELP ME",
-        "WHAT DO YOU WANT?",
-        "WHY?",
-        "WHAT DID YOU DO TODAY?",
-        "...",
-        "OFF THE COUCH",
-        "GET HONEST",
+        "AI READ MY EXCUSES",
+        "7 DAYS OF EXCUSES",
+        "PASTE INTO AI",
+        "PATTERN: AFTER 8 PM",
+        "HARD WORK → MORNING",
+        "FEWER EXCUSES",
         "FOLLOW"
       ],
-      "description": "Try this: ask AI to question you instead of giving you answers, and see what you learn about yourself.\nDaily AI + mindset Shorts.",
-      "tags": "#shorts #ai #mindset #chatgpt #selfimprovement #goals #discipline #growth"
+      "description": "Write down your excuses for a week, let AI find the pattern, then fix the real cause.\nDaily AI + mindset Shorts.",
+      "tags": "#shorts #ai #mindset #chatgpt #habits #discipline #productivity #selfimprovement"
     },
     {
-      "id": "Y1221-3",
-      "title": "Never Miss Twice 🔁",
-      "hook": "You missed a day. That's not the problem.",
-      "why": "'Feelings Fade, Habits Stay' کو 1,322 ویوز اور 68 لائکس — عادت والا موضوع سب سے زیادہ پسند کیا گیا۔",
-      "script": "You missed a day. That's not the problem.\nThe alarm rang, and you stayed in bed.\nIt happens to everyone.\nThe danger is tomorrow.\nMiss once, it's a mistake.\nMiss twice, it's a new habit.\nSo tomorrow, just show up. Even for five minutes.\nFollow for a daily mindset push.",
+      "id": "Y1222-3",
+      "title": "Done Beats Perfect ✅",
+      "hook": "You've been fixing it for a week.",
+      "why": "'The 2-Minute Rule That Beats Laziness' کو 336 ویوز — کام شروع اور ختم کرنے والی عادت پچھلے دو ہفتوں میں سب سے آگے رہی۔",
+      "script": "You've been fixing it for a week.\nThe font. The colour. One more line.\nMeanwhile, nobody has seen it.\nPerfect never ships. Done does.\nPost it today, improve it tomorrow.\nFeedback beats guessing.\nFollow for a daily mindset push.",
       "onscreen": [
-        "MISSED A DAY?",
-        "STAYED IN BED",
-        "IT HAPPENS",
-        "WATCH TOMORROW",
-        "ONCE = MISTAKE",
-        "TWICE = NEW HABIT",
-        "JUST SHOW UP · 5 MIN",
+        "FIXING IT FOR A WEEK?",
+        "ONE MORE CHANGE...",
+        "NOBODY HAS SEEN IT",
+        "DONE > PERFECT",
+        "POST TODAY",
+        "FEEDBACK > GUESSING",
         "FOLLOW"
       ],
-      "description": "Missing one day won't break your habit, but missing two starts a new one. Show up tomorrow, even for five minutes.\nA new habit Short daily.",
-      "tags": "#shorts #habits #consistency #mindset #discipline #nevermisstwice #selfimprovement #motivation"
+      "description": "Perfect never ships — finish it, post it, and let real feedback make it better.\nA new mindset Short daily.",
+      "tags": "#shorts #mindset #discipline #habits #motivation #selfimprovement #productivity #perfectionism"
     }
   ],
   "targets": {
     "subs_3m": 1000,
     "note": "فروری 2027 سے نئے چینلز کے لیے 8,000 watch hours یا 90 دن میں 2 کروڑ Shorts ویوز"
   },
-  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 26 (کوئی تبدیلی نہیں) · کل ویوز: 10,171 (+85) · ویڈیوز: 41 (+2)\nتازہ ترین ویڈیو 'Your First AI Side Income' (20 دسمبر) — 2 ویوز، 0 لائکس؛ اسٹک مین 'Sunday Plan, Monday Win' کو 19 ویوز، 0 لائکس\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nاہم سبق: 600 سے اوپر والی آٹھوں ویڈیوز 2 سے 7 دسمبر کی ہیں؛ اس کے بعد کی 19 میں سب سے زیادہ 336 ('2-Minute Rule') — ویوز سست ہیں، عادت اور سوچ والے موضوعات پر توجہ رکھیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 26 (2.6%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'You Do Have Time' کی 21 سیکنڈ کی ویڈیو private اپ لوڈ ہو گئی (rTp1LGuZHR0)",
+  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 26 (کوئی تبدیلی نہیں) · کل ویوز: 10,197 (+26) · ویڈیوز: 43 (+2)\nتازہ ترین ویڈیو 'Don't Copy AI, Edit AI' (21 دسمبر) — 12 ویوز، 1 لائک؛ کل کی اسٹک مین 'You Do Have Time' کو 45 ویوز، 1 لائک\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nاہم سبق: صبح والی سوچ/عادت ویڈیوز (45، 31، 20) شام والی AI ٹپس (12، 3، 40) سے عموماً آگے ہیں — مائنڈسیٹ پر زور جاری رکھیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 26 (2.6%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'Why Wait for January?' کی 19 سیکنڈ کی ویڈیو بن گئی مگر YouTube اپ لوڈ 429 (Too Many Requests) کی وجہ سے ناکام — اپ لوڈ نہیں ہوئی",
   "video": {
     "id": "rTp1LGuZHR0",
     "title": "You Do Have Time ⏳ #shorts",
