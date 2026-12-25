@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "channel": "Smart Ai Hacks PK",
   "handle": "@smartaihackspk",
   "channel_id": "UCHBTcN_TENZidg6in84cfHg",
   "subs": 26,
-  "views": 10283,
+  "views": 10284,
   "videos": 43,
   "recent": [
     {
       "title": "Don't Copy AI, Edit AI ✍️",
       "date": "2026-12-21",
-      "views": 16,
+      "views": 17,
       "likes": 2
     },
     {
@@ -60,73 +60,73 @@
   ],
   "ideas": [
     {
-      "id": "Y1224-1",
-      "title": "AI Saved 10 Minutes. You Scrolled 2 Hours. 📱",
-      "hook": "AI saved you ten minutes this morning.",
-      "why": "'Your Phone Is Stealing Your Mornings' کو 103 اور 'Lecture Notes in 10 Seconds with AI' کو 100 ویوز — فون اور AI کو ایک حقیقی منظر میں جوڑیں۔"
+      "id": "Y1225-1",
+      "title": "The Hard Part Is the First Minute 🏃",
+      "hook": "The hardest part of any task is the first minute.",
+      "why": "'Start Before You're Ready' کو 1,396 اور 'The 5-Second Start' کو 95 ویوز — شروع کرنے کا موضوع سب سے زیادہ چلتا ہے۔"
     },
     {
-      "id": "Y1224-2",
-      "title": "Done Beats Perfect ✅",
-      "hook": "You fixed it for the tenth time. Still not posted.",
-      "why": "'The 5-Second Start' کو 95 ویوز جبکہ سادہ AI ٹپس کو 1 سے 16 — فوراً عمل والا پیغام بہتر چلتا ہے۔"
+      "id": "Y1225-2",
+      "title": "Read 10 Pages, Not 10 Reels 📚",
+      "hook": "Ten reels take ten minutes.",
+      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز — فون بمقابلہ اچھی عادت کو حقیقی منظر میں دکھائیں۔"
     },
     {
-      "id": "Y1224-3",
-      "title": "Your Future Self Is Watching 👀",
-      "hook": "One year from now, you'll remember today.",
-      "why": "'Start Before You're Ready' کو 1,396 ویوز — سال کے آخری ہفتے میں آج کا فیصلہ والا پیغام سب سے مضبوط ہے۔"
+      "id": "Y1225-3",
+      "title": "Ask AI One Question, Then Do the Work 🤖",
+      "hook": "Stuck on a task for an hour?",
+      "why": "'Lecture Notes in 10 Seconds with AI' کو 100 جبکہ 'One Person, 10x Output with AI' کو صرف 3 ویوز — AI کو عمل اور ذہنیت سے جوڑیں۔"
     },
     {
-      "id": "Y1224-4",
-      "title": "Make Your Bed, Win Your Day 🛏️",
-      "hook": "The first win of your day takes one minute.",
-      "why": "'The Alarm Rang. So Did Your Excuse.' کو 77 ویوز — صبح کی چھوٹی عادت کے حقیقی مناظر اوپر رہتے ہیں۔"
+      "id": "Y1225-4",
+      "title": "Save Coins, Not Excuses 🪙",
+      "hook": "Every excuse costs you something.",
+      "why": "'Your First AI Side Income' کو صرف 3 ویوز — پیسے کو ٹول ٹپ کے بجائے عادت کی کہانی بنائیں۔"
     },
     {
-      "id": "Y1224-5",
-      "title": "Quiet Work, Loud Results 🔕",
-      "hook": "Nobody saw you working last night.",
-      "why": "'Feelings Fade, Habits Stay' کو 1,322 ویوز — خاموش روزانہ نظم و ضبط والا موضوع چینل کا دوسرا بہترین ہے۔"
+      "id": "Y1225-5",
+      "title": "Nobody Is Coming to Push You 🚶",
+      "hook": "Nobody is coming to push you.",
+      "why": "'Feelings Fade, Habits Stay' کو 1,322 ویوز — خود ذمہ داری والا ذہنیت کا پیغام کام کرتا ہے۔"
     }
   ],
   "scripts": [
     {
-      "id": "Y1224-1",
-      "title": "AI Saved 10 Minutes. You Scrolled 2 Hours. 📱",
-      "hook": "AI saved you ten minutes this morning.",
-      "why": "'Your Phone Is Stealing Your Mornings' کو 103 اور 'Lecture Notes in 10 Seconds with AI' کو 100 ویوز — فون اور AI کو ایک حقیقی منظر میں جوڑیں۔",
-      "script": "AI saved you ten minutes this morning.\nYour emails were done before nine.\nThen you picked up your phone.\nTen minutes became two hours.\nAI gives you time. It can't make you use it.\nPut the phone down.\nStand up and do the next real task.\nFollow for daily AI and mindset tips.",
-      "onscreen": "AI saved 10 min 🤖 → Phone ate 2 hours 📱 → Use the time ✅",
-      "description": "AI gave you ten free minutes — don't hand them to your phone.\nDaily Shorts on AI and mindset to help you use your time well.",
-      "tags": "#shorts #ai #mindset #productivity #discipline #phoneaddiction #timemanagement #motivation"
+      "id": "Y1225-1",
+      "title": "The Hard Part Is the First Minute 🏃",
+      "hook": "The hardest part of any task is the first minute.",
+      "why": "'Start Before You're Ready' کو 1,396 اور 'The 5-Second Start' کو 95 ویوز — شروع کرنے کا موضوع سب سے زیادہ چلتا ہے۔",
+      "script": "The hardest part of any task is the first minute.\nYour alarm rings and your brain says later.\nYou reach for the phone instead.\nJust stand up. Only sixty seconds.\nOpen the laptop. Write one line.\nThe first minute pulls the next ten.\nStart ugly, finish strong.\nFollow for daily mindset tips.",
+      "onscreen": "First minute = hardest ⏱️ → Stand up 🧍 → One line ✍️ → Momentum 🚀",
+      "description": "The first minute is the hardest — give it sixty seconds and the rest follows.\nDaily Shorts on mindset and habits to help you start, not stall.",
+      "tags": "#shorts #mindset #discipline #motivation #habits #productivity #procrastination #selfimprovement"
     },
     {
-      "id": "Y1224-2",
-      "title": "Done Beats Perfect ✅",
-      "hook": "You fixed it for the tenth time. Still not posted.",
-      "why": "'The 5-Second Start' کو 95 ویوز جبکہ سادہ AI ٹپس کو 1 سے 16 — فوراً عمل والا پیغام بہتر چلتا ہے۔",
-      "script": "You fixed it for the tenth time. Still not posted.\nOne more font. One more color.\nThe deadline walks past you.\nPerfect is just fear in a nice shirt.\nPost the version you have today.\nYou can improve version two tomorrow.\nDone beats perfect. Every time.\nFollow for one daily push to finish.",
-      "onscreen": "10th edit ✏️ → Still not posted ❌ → Done beats perfect ✅",
-      "description": "Stop polishing and ship it — version two can be better.\nA new mindset Short daily to help you finish what you start.",
-      "tags": "#shorts #mindset #perfectionism #discipline #productivity #motivation #selfimprovement #habits"
+      "id": "Y1225-2",
+      "title": "Read 10 Pages, Not 10 Reels 📚",
+      "hook": "Ten reels take ten minutes.",
+      "why": "'Your Phone Is Stealing Your Mornings' کو 103 ویوز — فون بمقابلہ اچھی عادت کو حقیقی منظر میں دکھائیں۔",
+      "script": "Ten reels take ten minutes.\nTen pages take ten minutes too.\nOne fills your feed. One fills your mind.\nKeep a book next to your phone.\nBefore you scroll, read one page.\nIn a year, that is about twelve books.\nSame time. Different life.\nFollow for daily habit tips.",
+      "onscreen": "10 reels 📱 vs 10 pages 📚 → 12 books a year ✅",
+      "description": "Ten minutes of reels or ten pages of a book — same time, very different life.\nDaily Shorts on habits and mindset that actually stick.",
+      "tags": "#shorts #reading #habits #mindset #selfimprovement #discipline #booktok #motivation"
     },
     {
-      "id": "Y1224-3",
-      "title": "Your Future Self Is Watching 👀",
-      "hook": "One year from now, you'll remember today.",
-      "why": "'Start Before You're Ready' کو 1,396 ویوز — سال کے آخری ہفتے میں آج کا فیصلہ والا پیغام سب سے مضبوط ہے۔",
-      "script": "One year from now, you'll remember today.\nThe day you said 'I'll start Monday.'\nOr the day you actually started.\nYour future self is watching right now.\nOpen the book. Take the walk. Send the message.\nOne small step is enough.\nMake future you proud.\nFollow for daily mindset reminders.",
-      "onscreen": "Future you 👀 → Today's choice ⏳ → One small step ✅",
-      "description": "Your future self remembers what you did today — make it count.\nDaily mindset Shorts to help you build habits that last.",
-      "tags": "#shorts #mindset #futureself #discipline #motivation #habits #newyear #selfimprovement"
+      "id": "Y1225-3",
+      "title": "Ask AI One Question, Then Do the Work 🤖",
+      "hook": "Stuck on a task for an hour?",
+      "why": "'Lecture Notes in 10 Seconds with AI' کو 100 جبکہ 'One Person, 10x Output with AI' کو صرف 3 ویوز — AI کو عمل اور ذہنیت سے جوڑیں۔",
+      "script": "Stuck on a task for an hour?\nDon't quit. Don't scroll.\nAsk AI one clear question.\nTake the first step it gives you.\nThen close the chat and do the work.\nAI shows the road. Your feet still walk it.\nFollow for daily AI and mindset tips.",
+      "onscreen": "Stuck? 😩 → Ask AI 1 question 🤖 → Close chat → Do the work ✅",
+      "description": "When you're stuck, one clear AI question can unlock the first step — the rest is on you.\nDaily Shorts on AI and mindset to get real work done.",
+      "tags": "#shorts #ai #mindset #productivity #chatgpt #discipline #focus #motivation"
     }
   ],
   "targets": {
     "subs_3m": 1000,
     "note": "فروری 2027 سے نئے چینلز کے لیے 8,000 watch hours یا 90 دن میں 2 کروڑ Shorts ویوز"
   },
-  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 26 (کوئی تبدیلی نہیں) · کل ویوز: 10,283 (+18) · ویڈیوز: 43 (کوئی نئی نہیں)\nتازہ ترین ویڈیو 'Don't Copy AI, Edit AI' (21 دسمبر) — 16 ویوز، 2 لائکس؛ 'You Do Have Time' 58 ویوز کے ساتھ آگے\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nاہم سبق: تین دن سے کوئی نئی ویڈیو نہیں — ویوز کی روزانہ بڑھوتری 68 سے گر کر 18 رہ گئی؛ روزانہ اپ لوڈ دوبارہ شروع کرنا ضروری ہے\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 26 (2.6%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'AI Saved 10 Minutes. You Scrolled 2 Hours.' کی 21 سیکنڈ کی ویڈیو بن گئی مگر YouTube اپ لوڈ تین بار 429 (Too Many Requests) کی وجہ سے ناکام — مسلسل دوسرے دن، اپ لوڈ نہیں ہوئی",
+  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 26 (کوئی تبدیلی نہیں) · کل ویوز: 10,284 (+1) · ویڈیوز: 43 (کوئی نئی نہیں)\nتازہ ترین ویڈیو 'Don't Copy AI, Edit AI' (21 دسمبر) — 17 ویوز، 2 لائکس؛ 'You Do Have Time' 58 ویوز کے ساتھ آگے\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nاہم سبق: چار دن سے کوئی نئی ویڈیو نہیں — ویوز کی روزانہ بڑھوتری 18 سے گر کر صرف 1 رہ گئی؛ اپ لوڈ کا مسئلہ حل کرنا سب سے ضروری ہے\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 26 (2.6%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'The Hard Part Is the First Minute' کی 23 سیکنڈ کی ویڈیو بن گئی مگر YouTube اپ لوڈ دو بار 429 (Too Many Requests) کی وجہ سے ناکام — مسلسل تیسرے دن، اپ لوڈ نہیں ہوئی",
   "video": {
     "id": "rTp1LGuZHR0",
     "title": "You Do Have Time ⏳ #shorts",
