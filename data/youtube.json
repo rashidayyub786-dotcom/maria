@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "channel": "Smart Ai Hacks PK",
   "handle": "@smartaihackspk",
   "channel_id": "UCHBTcN_TENZidg6in84cfHg",
@@ -7,6 +7,12 @@
   "views": 10285,
   "videos": 43,
   "recent": [
+    {
+      "title": "Your Future Self Is Watching 👀",
+      "date": "2026-12-26",
+      "views": 0,
+      "likes": 0
+    },
     {
       "title": "Don't Copy AI, Edit AI ✍️",
       "date": "2026-12-21",
@@ -22,7 +28,7 @@
     {
       "title": "Your First AI Side Income 💰",
       "date": "2026-12-20",
-      "views": 3,
+      "views": 4,
       "likes": 1
     },
     {
@@ -60,73 +66,100 @@
   ],
   "ideas": [
     {
-      "id": "Y1226-1",
-      "title": "Your Future Self Is Watching 👀",
-      "hook": "Every choice today is a message to future you.",
-      "why": "'Start Before You're Ready' کو 1,396 اور 'Feelings Fade, Habits Stay' کو 1,322 ویوز — مستقبل کی سوچ والا ذہنیت کا پیغام سب سے زیادہ چلتا ہے۔"
+      "id": "Y1227-1",
+      "title": "Motivation Shows Up Late ⏰",
+      "hook": "Motivation never arrives before you start.",
+      "why": "'Start Before You're Ready' کے 1,396 ویوز میں سے 62% لوگ رکے رہے — یہی 'پہلے شروع کرو' والا خیال دوبارہ چلے گا۔"
     },
     {
-      "id": "Y1226-2",
-      "title": "Tired Is Not the Same as Done 💪",
-      "hook": "Tired is not the same as done.",
-      "why": "'The 2-Minute Rule That Beats Laziness' کو 336 ویوز — تھکن کے باوجود ایک چھوٹا قدم والا موضوع کام کرتا ہے۔"
+      "id": "Y1227-2",
+      "title": "Your Phone Steals Your First Hour 📱",
+      "hook": "You lost your morning before you got up.",
+      "why": "عادت والے Shorts (Feelings Fade, Habits Stay) پر 1,322 ویوز اور 58% لوگ رکے — صبح کی ایک بری عادت سب کو اپنی لگے گی۔"
     },
     {
-      "id": "Y1226-3",
-      "title": "Let AI Quiz You Before Bed 🧠",
-      "hook": "Reading is not learning. Being tested is.",
-      "why": "'Lecture Notes in 10 Seconds with AI' کو 100 جبکہ 'Learn 1 AI Tool a Week' کو صرف 9 ویوز — AI کو پڑھائی کی عادت سے جوڑیں۔"
+      "id": "Y1227-3",
+      "title": "The 2-Minute Rule Kills Laziness ⏱️",
+      "hook": "Your laziness has a two-minute weakness.",
+      "why": "'1% Better Every Day' کے 1,162 ویوز اور 58% رکنے کی شرح بتاتی ہے کہ چھوٹے قدم والا فارمولا پسند کیا جاتا ہے۔"
     },
     {
-      "id": "Y1226-4",
-      "title": "Don't Break the Chain 🔗",
-      "hook": "Missing once is an accident. Missing twice is a new habit.",
-      "why": "'1% Better Every Day = 37x' کو 1,162 ویوز — روزانہ تسلسل اور اسٹریک کا خیال سب سے اوپر والوں میں ہے۔"
+      "id": "Y1227-4",
+      "title": "Ask AI Why, Not Just What 🤖",
+      "hook": "AI made you faster. Did it make you smarter?",
+      "why": "عام AI ٹپس صرف 17-42 ویوز لے رہی ہیں؛ AI کو سوچ کی عادت سے جوڑنے سے مائنڈسیٹ والے ناظرین بھی آئیں گے۔"
     },
     {
-      "id": "Y1226-5",
-      "title": "Put Your Shoes by the Door 👟",
-      "hook": "Want to walk every morning? Move your shoes tonight.",
-      "why": "'Take the Stairs, Not the Lift' کو 78 اور 'The 5-Second Start' کو 95 ویوز — شروع آسان بنانے والی ٹِپ حقیقی منظر میں اچھی چلتی ہے۔"
+      "id": "Y1227-5",
+      "title": "Fall Seven Times, Stand Up Eight 🧍",
+      "hook": "He fell again. Everyone stopped watching. Except one.",
+      "why": "'You Do Have Time' کو 58 ویوز ملے مگر صرف 34% رکے — سیدھی کہانی والا جذباتی منظر رکنے کی شرح بڑھا سکتا ہے۔"
     }
   ],
   "scripts": [
     {
-      "id": "Y1226-1",
-      "title": "Your Future Self Is Watching 👀",
-      "hook": "Every choice today is a message to future you.",
-      "why": "'Start Before You're Ready' کو 1,396 اور 'Feelings Fade, Habits Stay' کو 1,322 ویوز — مستقبل کی سوچ والا ذہنیت کا پیغام سب سے زیادہ چلتا ہے۔",
-      "script": "Every choice today is a message to future you.\nYour alarm rings. Future you is watching.\nYou drop the phone instead of scrolling.\nYou get up, even when it's cold.\nYou take the stairs, one step at a time.\nYou open the books for just ten minutes.\nOne year later, future you says thank you.\nFollow for daily mindset tips.",
-      "onscreen": "Future you is watching 👀 → Phone down 📱 → Get up 🧍 → Ten minutes 📚 → Thank you 🙏",
-      "description": "Every small choice today is a message to the person you'll be next year.\nDaily Shorts on mindset and habits to help you build a future you'll thank yourself for.",
-      "tags": "#shorts #mindset #discipline #motivation #habits #futureself #selfimprovement #productivity"
+      "id": "Y1227-1",
+      "title": "Motivation Shows Up Late ⏰",
+      "hook": "Motivation never arrives before you start.",
+      "why": "'Start Before You're Ready' کے 1,396 ویوز میں سے 62% لوگ رکے رہے — یہی 'پہلے شروع کرو' والا خیال دوبارہ چلے گا۔",
+      "script": "Motivation never arrives before you start.\nYou wait for the mood. It doesn't come.\nThe gym bag sits by the door again.\nSo you put on one shoe. Just one.\nThen the second. Then you're walking.\nFive minutes in, motivation finally shows up.\nIt was waiting for you to move first.\nSubscribe for one daily push that gets you moving.",
+      "onscreen": "MOTIVATION COMES AFTER ACTION",
+      "description": "Stop waiting to feel ready — motivation follows action, not the other way round.\nNew mindset Short daily on Smart Ai Hacks PK.",
+      "tags": [
+        "#shorts",
+        "#mindset",
+        "#motivation",
+        "#habits",
+        "#discipline",
+        "#selfimprovement",
+        "#productivity",
+        "#startnow"
+      ]
     },
     {
-      "id": "Y1226-2",
-      "title": "Tired Is Not the Same as Done 💪",
-      "hook": "Tired is not the same as done.",
-      "why": "'The 2-Minute Rule That Beats Laziness' کو 336 ویوز — تھکن کے باوجود ایک چھوٹا قدم والا موضوع کام کرتا ہے۔",
-      "script": "Tired is not the same as done.\nLong day. The couch is calling.\nYour brain says you've earned a break.\nRest is fine. Quitting is not.\nFinish one small task before you stop.\nWash one dish. Write one line. Walk ten minutes.\nDone feels better than tired ever will.\nFollow for daily discipline tips.",
-      "onscreen": "Tired ≠ Done 😮‍💨 → One small task ✅ → Then rest 🛋️",
-      "description": "Tired is a feeling, done is a result — finish one small thing before you rest.\nDaily Shorts on discipline and habits for real life.",
-      "tags": "#shorts #discipline #mindset #motivation #habits #consistency #selfimprovement #productivity"
+      "id": "Y1227-2",
+      "title": "Your Phone Steals Your First Hour 📱",
+      "hook": "You lost your morning before you got up.",
+      "why": "عادت والے Shorts (Feelings Fade, Habits Stay) پر 1,322 ویوز اور 58% لوگ رکے — صبح کی ایک بری عادت سب کو اپنی لگے گی۔",
+      "script": "You lost your morning before you got up.\nAlarm rings. Hand grabs the phone.\nOne video. Then ten. Then forty minutes gone.\nYour brain is tired before the day starts.\nTomorrow, charge the phone across the room.\nStand up to switch off the alarm. Drink water first.\nWin the first hour, and the day follows.\nSubscribe for a daily habit that gives you your time back.",
+      "onscreen": "WIN THE FIRST HOUR",
+      "description": "The first thing you touch in the morning decides your day. Put the phone down first.\nA new habit Short every day — subscribe for daily discipline tips.",
+      "tags": [
+        "#shorts",
+        "#mindset",
+        "#motivation",
+        "#habits",
+        "#discipline",
+        "#selfimprovement",
+        "#productivity",
+        "#morningroutine"
+      ]
     },
     {
-      "id": "Y1226-4",
-      "title": "Don't Break the Chain 🔗",
-      "hook": "Missing once is an accident. Missing twice is a new habit.",
-      "why": "'1% Better Every Day = 37x' کو 1,162 ویوز — روزانہ تسلسل اور اسٹریک کا خیال سب سے اوپر والوں میں ہے۔",
-      "script": "Missing once is an accident. Missing twice is a new habit.\nDay one feels easy.\nDay five, you want to skip.\nMark an X on the calendar anyway.\nEven five minutes counts.\nWatch the chain grow longer every day.\nSoon you won't want to break it.\nFollow for daily habit tips.",
-      "onscreen": "Never miss twice ❌❌ → Mark the X 📅 → 5 minutes counts ⏱️ → Grow the chain 🔗",
-      "description": "Never miss twice — even five minutes keeps your habit chain alive.\nDaily Shorts on habits, mindset and consistency.",
-      "tags": "#shorts #habits #consistency #discipline #mindset #motivation #selfimprovement #dailyhabits"
+      "id": "Y1227-3",
+      "title": "The 2-Minute Rule Kills Laziness ⏱️",
+      "hook": "Your laziness has a two-minute weakness.",
+      "why": "'1% Better Every Day' کے 1,162 ویوز اور 58% رکنے کی شرح بتاتی ہے کہ چھوٹے قدم والا فارمولا پسند کیا جاتا ہے۔",
+      "script": "Your laziness has a two-minute weakness.\nThe big task feels heavy, so you scroll instead.\nTell yourself: only two minutes.\nOpen the book. Read one page.\nTwo minutes turn into twenty.\nStarting was the hard part. Not the work.\nDo two minutes today, two more tomorrow.\nSubscribe and get one small daily trick to beat laziness.",
+      "onscreen": "JUST 2 MINUTES",
+      "description": "Can't start? Promise yourself only two minutes — starting is the hardest part.\nDaily mindset and habit Shorts on Smart Ai Hacks PK.",
+      "tags": [
+        "#shorts",
+        "#mindset",
+        "#motivation",
+        "#habits",
+        "#discipline",
+        "#selfimprovement",
+        "#productivity",
+        "#2minuterule"
+      ]
     }
   ],
   "targets": {
     "subs_3m": 1000,
     "note": "فروری 2027 سے نئے چینلز کے لیے 8,000 watch hours یا 90 دن میں 2 کروڑ Shorts ویوز"
   },
-  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 26 (کوئی تبدیلی نہیں) · کل ویوز: 10,285 (+1) · ویڈیوز: 43 (کوئی نئی نہیں)\nتازہ ترین ویڈیو 'Don't Copy AI, Edit AI' (21 دسمبر) — 17 ویوز، 2 لائکس؛ 'You Do Have Time' 58 ویوز کے ساتھ آگے\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nاہم سبق: پانچ دن سے کوئی نئی ویڈیو نہیں — ویوز روزانہ صرف 1 بڑھ رہے ہیں؛ اپ لوڈ کا مسئلہ حل کرنا سب سے ضروری ہے\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 26 (2.6%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'Your Future Self Is Watching' کی 22 سیکنڈ کی ویڈیو بن گئی مگر YouTube اپ لوڈ دو بار 429 (Too Many Requests) کی وجہ سے ناکام — مسلسل چوتھے دن، اپ لوڈ نہیں ہوئی",
+  "text": "چینل: Smart Ai Hacks PK\nسبسکرائبرز: 26 (کوئی تبدیلی نہیں) · کل ویوز: 10,285 (کوئی تبدیلی نہیں) · پبلک ویڈیوز: 43 (+1 پرائیویٹ)\nتازہ ترین پبلک ویڈیو 'Don't Copy AI, Edit AI' (21 دسمبر) — 17 ویوز، 2 لائکس؛ 'You Do Have Time' 58 ویوز کے ساتھ آگے\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nاہم سبق: ٹاپ 3 ویڈیوز پر 58-62% لوگ رکے، جبکہ نئی AI ٹپ والی ویڈیوز پر صرف 18-34% — مائنڈسیٹ کی حقیقی کہانیاں ہی چلتی ہیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 26 (2.6%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'Your Future Self Is Watching' آخرکار اپ لوڈ ہو گئی (پرائیویٹ، 0 ویوز) — پبلک کرنا باقی ہے؛ آج کی ویڈیو پہلے ہی بن چکی، نئی نہیں بنائی",
   "video": {
     "id": "CWS6ck2bLoQ",
     "title": "Your Future Self Is Watching 👀 #shorts",
