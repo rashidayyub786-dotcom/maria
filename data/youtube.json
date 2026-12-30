@@ -1,22 +1,28 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "channel": "Smart Ai Hacks PK",
   "handle": "@smartaihackspk",
   "channel_id": "UCHBTcN_TENZidg6in84cfHg",
   "subs": 26,
-  "views": 10371,
-  "videos": 46,
+  "views": 10498,
+  "videos": 47,
   "recent": [
+    {
+      "title": "Fall Seven Times, Stand Up Eight 🧍",
+      "date": "2026-12-29",
+      "views": 4,
+      "likes": 2
+    },
     {
       "title": "Nobody Is Coming to Save You 🧍",
       "date": "2026-12-28",
-      "views": 70,
+      "views": 86,
       "likes": 4
     },
     {
       "title": "Google Gives You a Free GPU (Claude Runs It) 🤯",
       "date": "2026-12-27",
-      "views": 50,
+      "views": 56,
       "likes": 1
     },
     {
@@ -48,12 +54,6 @@
       "date": "2026-12-20",
       "views": 21,
       "likes": 1
-    },
-    {
-      "title": "Learn Any Skill in 30 Days with AI 🎯",
-      "date": "2026-12-19",
-      "views": 42,
-      "likes": 2
     }
   ],
   "best": [
@@ -72,79 +72,79 @@
   ],
   "ideas": [
     {
-      "id": "Y1229-1",
-      "title": "Fall Seven Times, Stand Up Eight 🧍",
-      "hook": "He fell. Everyone laughed. He stood up.",
-      "why": "'Nobody Is Coming to Save You' نے ایک دن میں 70 ویوز لیے — خود اٹھ کھڑے ہونے والا لمحہ چل رہا ہے۔"
+      "id": "Y1230-1",
+      "title": "Do It Tired 😮‍💨",
+      "hook": "He was exhausted. He did it anyway.",
+      "why": "'Start Before You're Ready' کے 1,396 ویوز میں 62% لوگ رکے — حالات کا انتظار نہ کرنے والا پیغام سب سے مضبوط ہے۔"
     },
     {
-      "id": "Y1229-2",
-      "title": "Motivation Is a Liar. Routine Isn't. ⏰",
-      "hook": "Motivation left you at 6 a.m.",
-      "why": "'Feelings Fade, Habits Stay' کے 1,322 ویوز میں 58% لوگ رکے — جذبات کے بجائے عادت والا پیغام جیتتا ہے۔"
+      "id": "Y1230-2",
+      "title": "Nobody Claps at 5 A.M. 🌅",
+      "hook": "Nobody claps for you at 5 a.m.",
+      "why": "'Feelings Fade, Habits Stay' پر 58% لوگ رکے جبکہ 'The Alarm Rang' پر صرف 13% — الارم نہیں، خاموش محنت کی کہانی چلتی ہے۔"
     },
     {
-      "id": "Y1229-3",
-      "title": "Your Phone Is Stealing Your Morning 📱",
-      "hook": "Your phone woke up before you did.",
-      "why": "'The 5-Second Start' پر 95 میں سے 51 لوگ (54%) رکے — صبح کا حقیقی لمحہ ناظرین کو روکتا ہے۔"
+      "id": "Y1230-3",
+      "title": "AI Wrote It. Only You Can Mean It. 🤖",
+      "hook": "The robot wrote his speech. Nobody clapped.",
+      "why": "'AI Gave the Answer. You Skipped the Lesson.' پر 51% رکے، 'Lecture Notes in 10 Seconds' پر 19% — AI اور انسانی سوچ والی کہانی بہتر ہے۔"
     },
     {
-      "id": "Y1229-4",
-      "title": "Let AI Do the Busywork. You Do the Thinking. 🤖",
-      "hook": "The robot finished. He still had to decide.",
-      "why": "'AI Gave the Answer. You Skipped the Lesson.' پر 51% رکے جبکہ 'Lecture Notes in 10 Seconds' پر صرف 19% — AI اور سوچ کی کہانی بہتر ہے۔"
+      "id": "Y1230-4",
+      "title": "Every Habit Is a Vote 🗳️",
+      "hook": "Every small habit votes for your future.",
+      "why": "'1% Better Every Day = 37x' کے 1,162 ویوز میں 58% رکے — چھوٹی روزانہ عادت والا موضوع بار بار چلتا ہے۔"
     },
     {
-      "id": "Y1229-5",
-      "title": "You Want Cake Now. You Want Strength More. 🎯",
-      "hook": "The cake is right there. So is your goal.",
-      "why": "'1% Better Every Day = 37x' کے 1,162 ویوز میں 58% لوگ رکے — چھوٹا روزانہ انتخاب والا موضوع چلتا ہے۔"
+      "id": "Y1230-5",
+      "title": "The Couch Steals More Dreams Than Failure 🛋️",
+      "hook": "The couch has stolen more dreams than failure.",
+      "why": "'Nobody Is Coming to Save You' نے دو دن میں 86 ویوز لیے، جبکہ AI ٹپ 'Your First AI Side Income' صرف 4 پر — مائنڈسیٹ جیتتا ہے۔"
     }
   ],
   "scripts": [
     {
-      "id": "Y1229-1",
-      "title": "Fall Seven Times, Stand Up Eight 🧍",
-      "hook": "He fell. Everyone laughed. He stood up.",
-      "why": "'Nobody Is Coming to Save You' نے ایک دن میں 70 ویوز لیے — خود اٹھ کھڑے ہونے والا لمحہ چل رہا ہے۔",
-      "script": "He fell. Everyone laughed. He stood up.\nNext day, he tripped on the stairs again.\nNo excuses. He got back up.\nEvery fall taught him one small thing.\nWeeks passed. He kept walking forward.\nNow he teaches what falling taught him.\nFollow for one daily push to stand back up.",
-      "onscreen": "FALL 7 TIMES · STAND UP 8",
-      "description": "He fell, they laughed, and he stood up anyway. Every fall is a lesson if you get back up.\nNew mindset and discipline Shorts daily — subscribe for your daily push.",
-      "tags": "#shorts #mindset #motivation #discipline #nevergiveup #resilience #selfimprovement #success"
+      "id": "Y1230-1",
+      "title": "Do It Tired 😮‍💨",
+      "hook": "He was exhausted. He did it anyway.",
+      "why": "'Start Before You're Ready' کے 1,396 ویوز میں 62% لوگ رکے — حالات کا انتظار نہ کرنے والا پیغام سب سے مضبوط ہے۔",
+      "script": "He was exhausted. He did it anyway.\nThe alarm rang. His body said stay.\nHe got up before the excuse did.\nTen tired minutes on the laptop.\nTired steps still climb the stairs.\nA month later, tired became strong.\nFollow for a daily push on tired days.",
+      "onscreen": "DO IT TIRED · DO IT ANYWAY",
+      "description": "He was exhausted and did it anyway. Ten tired minutes still beat zero perfect ones.\nNew mindset and discipline Shorts daily — subscribe for your daily push on tired days.",
+      "tags": "#shorts #mindset #discipline #motivation #habits #consistency #selfimprovement #nevergiveup"
     },
     {
-      "id": "Y1229-2",
-      "title": "Motivation Is a Liar. Routine Isn't. ⏰",
-      "hook": "Motivation left you at 6 a.m.",
-      "why": "'Feelings Fade, Habits Stay' کے 1,322 ویوز میں 58% لوگ رکے — جذبات کے بجائے عادت والا پیغام جیتتا ہے۔",
-      "script": "Motivation left you at 6 a.m.\nThe alarm rings. You don't feel like it.\nGood. Get up anyway.\nFeelings come and go every single day.\nA routine shows up even when you don't.\nThirty days later, it feels automatic.\nFollow for a daily habit that actually sticks.",
-      "onscreen": "MOTIVATION LIES · ROUTINE DOESN'T",
-      "description": "Motivation fades by morning, but a routine shows up every time.\nDaily Shorts on habits and discipline — subscribe and build yours.",
-      "tags": "#shorts #mindset #motivation #discipline #habits #selfimprovement #success #productivity"
+      "id": "Y1230-2",
+      "title": "Nobody Claps at 5 A.M. 🌅",
+      "hook": "Nobody claps for you at 5 a.m.",
+      "why": "'Feelings Fade, Habits Stay' پر 58% لوگ رکے جبکہ 'The Alarm Rang' پر صرف 13% — الارم نہیں، خاموش محنت کی کہانی چلتی ہے۔",
+      "script": "Nobody claps for you at 5 a.m.\nThe alarm rings. The city still sleeps.\nHe opens the books while others scroll.\nNo likes. No views. Just reps.\nMonths later, everyone asks how he did it.\nThe answer was the mornings nobody saw.\nFollow for daily discipline you can use tomorrow.",
+      "onscreen": "NOBODY CLAPS AT 5 A.M.",
+      "description": "The work nobody sees at 5 a.m. is the work everybody notices later.\nDaily discipline and mindset Shorts — subscribe and start tomorrow morning.",
+      "tags": "#shorts #discipline #morningroutine #mindset #motivation #habits #success #selfimprovement"
     },
     {
-      "id": "Y1229-3",
-      "title": "Your Phone Is Stealing Your Morning 📱",
-      "hook": "Your phone woke up before you did.",
-      "why": "'The 5-Second Start' پر 95 میں سے 51 لوگ (54%) رکے — صبح کا حقیقی لمحہ ناظرین کو روکتا ہے۔",
-      "script": "Your phone woke up before you did.\nFive minutes of scrolling became forty.\nNow you're late, tired, and behind.\nTonight, leave the phone in another room.\nGive the first ten minutes to yourself.\nWalk, stretch, or plan your day.\nFollow for a daily trick to win your mornings.",
-      "onscreen": "WIN YOUR FIRST 10 MINUTES",
-      "description": "Your first ten minutes decide your whole day — don't give them to your phone.\nDaily Shorts on habits and focus — subscribe to win your mornings.",
-      "tags": "#shorts #mindset #morningroutine #habits #discipline #focus #selfimprovement #productivity"
+      "id": "Y1230-3",
+      "title": "AI Wrote It. Only You Can Mean It. 🤖",
+      "hook": "The robot wrote his speech. Nobody clapped.",
+      "why": "'AI Gave the Answer. You Skipped the Lesson.' پر 51% رکے، 'Lecture Notes in 10 Seconds' پر 19% — AI اور انسانی سوچ والی کہانی بہتر ہے۔",
+      "script": "The robot wrote his speech. Nobody clapped.\nEvery word was perfect. None were his.\nNext time, he let AI do the draft.\nThen he added his own story.\nHe practiced it out loud, twice.\nThis time, the room stood up.\nFollow for daily ways to use AI without losing you.",
+      "onscreen": "AI WROTE IT · YOU MEAN IT",
+      "description": "AI can write the words, but only you can make people feel them.\nDaily AI + mindset Shorts — subscribe to use AI without losing yourself.",
+      "tags": "#shorts #ai #mindset #chatgpt #productivity #publicspeaking #selfimprovement #aitools"
     }
   ],
   "targets": {
     "subs_3m": 1000,
     "note": "فروری 2027 سے نئے چینلز کے لیے 8,000 watch hours یا 90 دن میں 2 کروڑ Shorts ویوز"
   },
-  "text": "سبسکرائبرز: 26 (کوئی تبدیلی نہیں) · کل ویوز: 10,371 (+85) · ویڈیوز: 46 (+1)\nتازہ ترین اپ لوڈ 'Nobody Is Coming to Save You' (28 دسمبر) — 70 ویوز، 4 لائکس\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nبصیرت: مائنڈسیٹ والی 'Nobody Is Coming' نے ایک دن میں 70 ویوز لیے، جبکہ AI ٹپ 'Free GPU' دو دن میں 50 پر ہے\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 26 (2.6%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'Fall Seven Times, Stand Up Eight' تیار ہے، یوٹیوب کوٹہ (429) کی وجہ سے اپ لوڈ دوپہر 1 بجے دوبارہ ہوگا",
+  "text": "سبسکرائبرز: 26 (کوئی تبدیلی نہیں) · کل ویوز: 10,498 (+127) · ویڈیوز: 47 (+1)\nتازہ ترین اپ لوڈ 'Fall Seven Times, Stand Up Eight' (29 دسمبر) — 4 ویوز، 2 لائکس\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nبصیرت: 'Start Before You're Ready' پر 62% لوگ رکے، جبکہ 'The Alarm Rang' اور 'Take the Stairs' پر صرف 12-13% — حقیقی مائنڈسیٹ لمحہ جیتتا ہے\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 26 (2.6%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'Do It Tired' یوٹیوب پر پرائیویٹ اپ لوڈ ہو گئی (Y6FrEoNagv4)",
   "video": {
-    "id": "6RozL3K2xwk",
-    "title": "Fall Seven Times, Stand Up Eight 🧍 #shorts",
-    "url": "https://www.youtube.com/watch?v=6RozL3K2xwk",
-    "status": "public",
-    "date": "2026-12-29"
+    "id": "Y6FrEoNagv4",
+    "title": "Do It Tired 😮‍💨 #shorts",
+    "url": "https://www.youtube.com/watch?v=Y6FrEoNagv4",
+    "status": "private",
+    "date": "2026-12-30"
   },
   "requests": []
 }
