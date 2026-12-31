@@ -1,12 +1,18 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "channel": "Smart Ai Hacks PK",
   "handle": "@smartaihackspk",
   "channel_id": "UCHBTcN_TENZidg6in84cfHg",
   "subs": 26,
-  "views": 10498,
-  "videos": 47,
+  "views": 10522,
+  "videos": 48,
   "recent": [
+    {
+      "title": "Do It Tired 😮‍💨",
+      "date": "2026-12-30",
+      "views": 29,
+      "likes": 1
+    },
     {
       "title": "Fall Seven Times, Stand Up Eight 🧍",
       "date": "2026-12-29",
@@ -16,19 +22,19 @@
     {
       "title": "Nobody Is Coming to Save You 🧍",
       "date": "2026-12-28",
-      "views": 86,
+      "views": 89,
       "likes": 4
     },
     {
       "title": "Google Gives You a Free GPU (Claude Runs It) 🤯",
       "date": "2026-12-27",
-      "views": 56,
+      "views": 79,
       "likes": 1
     },
     {
       "title": "Your Future Self Is Watching 👀",
       "date": "2026-12-27",
-      "views": 74,
+      "views": 75,
       "likes": 1
     },
     {
@@ -48,12 +54,6 @@
       "date": "2026-12-20",
       "views": 4,
       "likes": 1
-    },
-    {
-      "title": "Sunday Plan, Monday Win 📅",
-      "date": "2026-12-20",
-      "views": 21,
-      "likes": 1
     }
   ],
   "best": [
@@ -72,79 +72,79 @@
   ],
   "ideas": [
     {
-      "id": "Y1230-1",
-      "title": "Do It Tired 😮‍💨",
-      "hook": "He was exhausted. He did it anyway.",
-      "why": "'Start Before You're Ready' کے 1,396 ویوز میں 62% لوگ رکے — حالات کا انتظار نہ کرنے والا پیغام سب سے مضبوط ہے۔"
+      "id": "Y1231-1",
+      "title": "Don't Wait for January 1st 📆",
+      "hook": "He wasted ten Januaries waiting for one.",
+      "why": "'Start Before You're Ready' کے 1,396 ویوز سب سے زیادہ ہیں — نئے سال کی رات 'انتظار مت کرو' والا پیغام سب سے موزوں ہے۔"
     },
     {
-      "id": "Y1230-2",
-      "title": "Nobody Claps at 5 A.M. 🌅",
-      "hook": "Nobody claps for you at 5 a.m.",
-      "why": "'Feelings Fade, Habits Stay' پر 58% لوگ رکے جبکہ 'The Alarm Rang' پر صرف 13% — الارم نہیں، خاموش محنت کی کہانی چلتی ہے۔"
+      "id": "Y1231-2",
+      "title": "Motivation Left. Discipline Stayed. 🏠",
+      "hook": "Motivation left him at 6 a.m.",
+      "why": "'1% Better Every Day = 37x' پر 28 دن میں 1,162 ویوز اور 58% لوگ رکے — موڈ نہیں، عادت والی کہانی چلتی ہے۔"
     },
     {
-      "id": "Y1230-3",
-      "title": "AI Wrote It. Only You Can Mean It. 🤖",
-      "hook": "The robot wrote his speech. Nobody clapped.",
-      "why": "'AI Gave the Answer. You Skipped the Lesson.' پر 51% رکے، 'Lecture Notes in 10 Seconds' پر 19% — AI اور انسانی سوچ والی کہانی بہتر ہے۔"
+      "id": "Y1231-3",
+      "title": "One Coin a Day Looked Like Nothing 🪙",
+      "hook": "One coin a day looked like nothing.",
+      "why": "'The 2-Minute Rule' نے 336 ویوز لیے مگر صرف 21% رکے — چھوٹی عادت کو حقیقی منظر میں دکھانا ضروری ہے۔"
     },
     {
-      "id": "Y1230-4",
-      "title": "Every Habit Is a Vote 🗳️",
-      "hook": "Every small habit votes for your future.",
-      "why": "'1% Better Every Day = 37x' کے 1,162 ویوز میں 58% رکے — چھوٹی روزانہ عادت والا موضوع بار بار چلتا ہے۔"
+      "id": "Y1231-4",
+      "title": "His Phone Was Training Him 📱",
+      "hook": "His phone was training him. Not the reverse.",
+      "why": "'Nobody Is Coming to Save You' کے 89 ویوز اور 33% رکنے کی شرح — سخت سچ والا ہک کام کرتا ہے۔"
     },
     {
-      "id": "Y1230-5",
-      "title": "The Couch Steals More Dreams Than Failure 🛋️",
-      "hook": "The couch has stolen more dreams than failure.",
-      "why": "'Nobody Is Coming to Save You' نے دو دن میں 86 ویوز لیے، جبکہ AI ٹپ 'Your First AI Side Income' صرف 4 پر — مائنڈسیٹ جیتتا ہے۔"
+      "id": "Y1231-5",
+      "title": "AI Made the Plan. He Never Started. 🤖",
+      "hook": "AI built his perfect plan. He never started.",
+      "why": "'Google Gives You a Free GPU' پر 43% رکے جبکہ 'Lecture Notes in 10 Seconds' پر صرف 19% — AI اور مائنڈسیٹ کا ملاپ بہتر ہے۔"
     }
   ],
   "scripts": [
     {
-      "id": "Y1230-1",
-      "title": "Do It Tired 😮‍💨",
-      "hook": "He was exhausted. He did it anyway.",
-      "why": "'Start Before You're Ready' کے 1,396 ویوز میں 62% لوگ رکے — حالات کا انتظار نہ کرنے والا پیغام سب سے مضبوط ہے۔",
-      "script": "He was exhausted. He did it anyway.\nThe alarm rang. His body said stay.\nHe got up before the excuse did.\nTen tired minutes on the laptop.\nTired steps still climb the stairs.\nA month later, tired became strong.\nFollow for a daily push on tired days.",
-      "onscreen": "DO IT TIRED · DO IT ANYWAY",
-      "description": "He was exhausted and did it anyway. Ten tired minutes still beat zero perfect ones.\nNew mindset and discipline Shorts daily — subscribe for your daily push on tired days.",
-      "tags": "#shorts #mindset #discipline #motivation #habits #consistency #selfimprovement #nevergiveup"
+      "id": "Y1231-1",
+      "title": "Don't Wait for January 1st 📆",
+      "hook": "He wasted ten Januaries waiting for one.",
+      "why": "'Start Before You're Ready' کے 1,396 ویوز سب سے زیادہ ہیں — نئے سال کی رات 'انتظار مت کرو' والا پیغام سب سے موزوں ہے۔",
+      "script": "He wasted ten Januaries waiting for one.\nEvery December, he said: next year.\nTonight, he opened the laptop instead.\nOne page read. Ten stairs climbed.\nJanuary found him already moving.\nGet up. The best start date is tonight.\nFollow for a daily push to start before you're ready.",
+      "onscreen": "DON'T WAIT FOR JANUARY · START TONIGHT",
+      "description": "He wasted ten Januaries waiting for the perfect start. This year, he started tonight.\nNew mindset and habit Shorts daily — subscribe for a daily push to start before you're ready.",
+      "tags": "#shorts #newyear #mindset #discipline #motivation #habits #startnow #selfimprovement"
     },
     {
-      "id": "Y1230-2",
-      "title": "Nobody Claps at 5 A.M. 🌅",
-      "hook": "Nobody claps for you at 5 a.m.",
-      "why": "'Feelings Fade, Habits Stay' پر 58% لوگ رکے جبکہ 'The Alarm Rang' پر صرف 13% — الارم نہیں، خاموش محنت کی کہانی چلتی ہے۔",
-      "script": "Nobody claps for you at 5 a.m.\nThe alarm rings. The city still sleeps.\nHe opens the books while others scroll.\nNo likes. No views. Just reps.\nMonths later, everyone asks how he did it.\nThe answer was the mornings nobody saw.\nFollow for daily discipline you can use tomorrow.",
-      "onscreen": "NOBODY CLAPS AT 5 A.M.",
-      "description": "The work nobody sees at 5 a.m. is the work everybody notices later.\nDaily discipline and mindset Shorts — subscribe and start tomorrow morning.",
-      "tags": "#shorts #discipline #morningroutine #mindset #motivation #habits #success #selfimprovement"
+      "id": "Y1231-2",
+      "title": "Motivation Left. Discipline Stayed. 🏠",
+      "hook": "Motivation left him at 6 a.m.",
+      "why": "'1% Better Every Day = 37x' پر 28 دن میں 1,162 ویوز اور 58% لوگ رکے — موڈ نہیں، عادت والی کہانی چلتی ہے۔",
+      "script": "Motivation left him at 6 a.m.\nThe alarm rang. No fire. No mood.\nHe got up anyway, half asleep.\nSame books. Same desk. Same time.\nDay thirty, the mood never came back.\nHe didn't need it anymore.\nFollow daily to build habits that outlast moods.",
+      "onscreen": "MOTIVATION LEAVES · DISCIPLINE STAYS",
+      "description": "Motivation always leaves. Discipline is what's still there at 6 a.m.\nDaily discipline and habit Shorts — subscribe to build habits that outlast your moods.",
+      "tags": "#shorts #discipline #motivation #habits #mindset #consistency #morningroutine #selfimprovement"
     },
     {
-      "id": "Y1230-3",
-      "title": "AI Wrote It. Only You Can Mean It. 🤖",
-      "hook": "The robot wrote his speech. Nobody clapped.",
-      "why": "'AI Gave the Answer. You Skipped the Lesson.' پر 51% رکے، 'Lecture Notes in 10 Seconds' پر 19% — AI اور انسانی سوچ والی کہانی بہتر ہے۔",
-      "script": "The robot wrote his speech. Nobody clapped.\nEvery word was perfect. None were his.\nNext time, he let AI do the draft.\nThen he added his own story.\nHe practiced it out loud, twice.\nThis time, the room stood up.\nFollow for daily ways to use AI without losing you.",
-      "onscreen": "AI WROTE IT · YOU MEAN IT",
-      "description": "AI can write the words, but only you can make people feel them.\nDaily AI + mindset Shorts — subscribe to use AI without losing yourself.",
-      "tags": "#shorts #ai #mindset #chatgpt #productivity #publicspeaking #selfimprovement #aitools"
+      "id": "Y1231-5",
+      "title": "AI Made the Plan. He Never Started. 🤖",
+      "hook": "AI built his perfect plan. He never started.",
+      "why": "'Google Gives You a Free GPU' پر 43% رکے جبکہ 'Lecture Notes in 10 Seconds' پر صرف 19% — AI اور مائنڈسیٹ کا ملاپ بہتر ہے۔",
+      "script": "AI built his perfect plan. He never started.\nColor-coded. Hour by hour. Beautiful.\nIt sat on his phone for weeks.\nThen he deleted it and kept one line.\nTen minutes. Every single day.\nSimple plans get done. Perfect ones get saved.\nFollow for daily AI and mindset that make you act.",
+      "onscreen": "PERFECT PLAN · ZERO START",
+      "description": "AI can make a perfect plan, but only a simple one gets done.\nDaily AI + mindset Shorts — subscribe to stop planning and start doing.",
+      "tags": "#shorts #ai #mindset #productivity #chatgpt #habits #discipline #selfimprovement"
     }
   ],
   "targets": {
     "subs_3m": 1000,
     "note": "فروری 2027 سے نئے چینلز کے لیے 8,000 watch hours یا 90 دن میں 2 کروڑ Shorts ویوز"
   },
-  "text": "سبسکرائبرز: 26 (کوئی تبدیلی نہیں) · کل ویوز: 10,498 (+127) · ویڈیوز: 47 (+1)\nتازہ ترین اپ لوڈ 'Fall Seven Times, Stand Up Eight' (29 دسمبر) — 4 ویوز، 2 لائکس\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nبصیرت: 'Start Before You're Ready' پر 62% لوگ رکے، جبکہ 'The Alarm Rang' اور 'Take the Stairs' پر صرف 12-13% — حقیقی مائنڈسیٹ لمحہ جیتتا ہے\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 26 (2.6%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'Do It Tired' یوٹیوب پر پرائیویٹ اپ لوڈ ہو گئی (Y6FrEoNagv4)",
+  "text": "سبسکرائبرز: 26 (کوئی تبدیلی نہیں) · کل ویوز: 10,522 (+24) · ویڈیوز: 48 (+1)\nتازہ ترین اپ لوڈ 'Do It Tired' (30 دسمبر) — 29 ویوز، 1 لائک\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nبصیرت: '1% Better' پر 28 دن میں 58% لوگ رکے، جبکہ '2-Minute Rule' کے 336 ویوز میں صرف 21% — حقیقی زندگی کا منظر ضروری ہے\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 26 (2.6%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'Don't Wait for January 1st' یوٹیوب پر پرائیویٹ اپ لوڈ ہو گئی (cpAZeHu_Ss0)",
   "video": {
-    "id": "Y6FrEoNagv4",
-    "title": "Do It Tired 😮‍💨 #shorts",
-    "url": "https://www.youtube.com/watch?v=Y6FrEoNagv4",
-    "status": "public",
-    "date": "2026-12-30"
+    "id": "cpAZeHu_Ss0",
+    "title": "Don't Wait for January 1st 📆 #shorts",
+    "url": "https://www.youtube.com/watch?v=cpAZeHu_Ss0",
+    "status": "private",
+    "date": "2026-12-31"
   },
   "requests": []
 }
