@@ -1,12 +1,18 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "channel": "Smart Ai Hacks PK",
   "handle": "@smartaihackspk",
   "channel_id": "UCHBTcN_TENZidg6in84cfHg",
   "subs": 26,
-  "views": 10577,
-  "videos": 49,
+  "views": 10615,
+  "videos": 50,
   "recent": [
+    {
+      "title": "His Resolution Died on January 3rd 🗓️",
+      "date": "2027-01-01",
+      "views": 27,
+      "likes": 0
+    },
     {
       "title": "Don't Wait for January 1st 📆",
       "date": "2026-12-31",
@@ -48,12 +54,6 @@
       "date": "2026-12-21",
       "views": 17,
       "likes": 2
-    },
-    {
-      "title": "You Do Have Time ⏳",
-      "date": "2026-12-21",
-      "views": 58,
-      "likes": 0
     }
   ],
   "best": [
@@ -72,79 +72,79 @@
   ],
   "ideas": [
     {
-      "id": "Y0101-1",
-      "title": "His Resolution Died on January 3rd 🗓️",
-      "hook": "Last year his resolution died January 3rd.",
-      "why": "'1% Better Every Day' پر 28 دن میں 1,163 ویوز اور 58% لوگ رکے — چھوٹی روزانہ عادت والی کہانی سب سے زیادہ روکتی ہے۔"
+      "id": "Y0102-1",
+      "title": "The Phone Won the Morning Again 📱",
+      "hook": "He woke at six. The phone won.",
+      "why": "'The Alarm Rang. So Did Your Excuse.' کے 77 ویوز میں صرف 13% رکے — صبح کی جنگ کو کہانی بنا کر دکھائیں، صرف نصیحت نہیں۔"
     },
     {
-      "id": "Y0101-2",
-      "title": "He Promised Himself Just One Push-Up 💪",
-      "hook": "He promised one push-up. Then did twenty.",
-      "why": "'The 5-Second Start' پر 96 ویوز میں 54% لوگ رکے — بہت چھوٹا آغاز دکھانے والا ہک کام کرتا ہے۔"
+      "id": "Y0102-2",
+      "title": "She Read One Page a Night 📚",
+      "hook": "One page a night. Twelve books later.",
+      "why": "'1% Better Every Day' پر 28 دن میں 1,083 ویوز اور 61% لوگ رکے — چھوٹی روزانہ عادت کا بڑا نتیجہ سب سے بہتر چلتا ہے۔"
     },
     {
-      "id": "Y0101-3",
-      "title": "The Couch Felt Safe. It Wasn't. 🛋️",
-      "hook": "The couch felt safe. It wasn't.",
-      "why": "'Nobody Is Coming to Save You' پر 32% رکے جبکہ 'Your Future Self Is Watching' پر صرف 15% — سخت سچ حقیقی منظر میں بہتر چلتا ہے۔"
+      "id": "Y0102-3",
+      "title": "He Asked AI to Motivate Him. It Refused. 🤖",
+      "hook": "He asked AI to motivate him. It refused.",
+      "why": "'Google Gives You a Free GPU' پر 42% رکے جبکہ 'Lecture Notes in 10 Seconds' پر صرف 19% — AI اور مائنڈسیٹ کا ملاپ زیادہ روکتا ہے۔"
     },
     {
-      "id": "Y0101-4",
-      "title": "AI Did His Homework. Then Came the Exam. 🤖",
-      "hook": "AI did his homework. Then came the exam.",
-      "why": "'Google Gives You a Free GPU' پر 44% رکے جبکہ 'Lecture Notes in 10 Seconds' پر صرف 19% — AI اور مائنڈسیٹ کا ملاپ بہتر ہے۔"
+      "id": "Y0102-4",
+      "title": "One Coin a Day. Nobody Laughed Later. 🪙",
+      "hook": "One coin a day. Nobody laughed later.",
+      "why": "'Feelings Fade, Habits Stay' پر 28 دن میں 1,018 ویوز اور 56% لوگ رکے — مستقل مزاجی کی کہانی کام کرتی ہے۔"
     },
     {
-      "id": "Y0101-5",
-      "title": "Nobody Claps in the Boring Middle 👏",
-      "hook": "Nobody claps in the boring middle.",
-      "why": "'Take the Stairs, Not the Lift' کے 78 ویوز میں صرف 12% رکے — سادہ مشورہ نہیں، جذباتی لمحہ چاہیے۔"
+      "id": "Y0102-5",
+      "title": "He Quit One Step Before the Top 🪜",
+      "hook": "He quit one step before the top.",
+      "why": "'Nobody Is Coming to Save You' پر 33% رکے جبکہ 'Do It Tired' پر صرف 7% — تناؤ والا لمحہ سادہ جملے سے بہتر ہے۔"
     }
   ],
   "scripts": [
     {
-      "id": "Y0101-1",
-      "title": "His Resolution Died on January 3rd 🗓️",
-      "hook": "Last year his resolution died January 3rd.",
-      "why": "'1% Better Every Day' پر 28 دن میں 1,163 ویوز اور 58% لوگ رکے — چھوٹی روزانہ عادت والی کہانی سب سے زیادہ روکتی ہے۔",
-      "script": "Last year his resolution died January 3rd.\nBig goal. Two hours a day. No warm-up.\nBy the third morning, he hit snooze and quit.\nThis year, he chose just ten minutes.\nSmall enough to do on his worst day.\nTen minutes quietly became a habit.\nFollow daily so your goal survives January.",
-      "onscreen": "BIG GOALS DIE · SMALL HABITS STAY",
-      "description": "Last year his resolution died by January 3rd. This year he made it small enough to survive.\nNew habit and discipline Shorts daily — subscribe so your goal outlives January.",
-      "tags": "#shorts #newyear #resolutions #habits #discipline #mindset #motivation #selfimprovement"
+      "id": "Y0102-1",
+      "title": "The Phone Won the Morning Again 📱",
+      "hook": "He woke at six. The phone won.",
+      "why": "'The Alarm Rang. So Did Your Excuse.' کے 77 ویوز میں صرف 13% رکے — صبح کی جنگ کو کہانی بنا کر دکھائیں، صرف نصیحت نہیں۔",
+      "script": "He woke at six. The phone won.\nAlarm off. One quick scroll.\nForty minutes gone before his feet hit the floor.\nNext night, the phone slept in the kitchen.\nAlarm rang. Nothing to scroll. He got up.\nWin the first ten minutes, win the day.\nFollow daily to take your mornings back.",
+      "onscreen": "PHONE WINS · OR YOU DO",
+      "description": "He woke at six, but one quick scroll stole forty minutes. So the phone moved to the kitchen.\nDaily habit and discipline Shorts — subscribe to take your mornings back.",
+      "tags": "#shorts #morningroutine #habits #discipline #mindset #phoneaddiction #productivity #selfimprovement"
     },
     {
-      "id": "Y0101-2",
-      "title": "He Promised Himself Just One Push-Up 💪",
-      "hook": "He promised one push-up. Then did twenty.",
-      "why": "'The 5-Second Start' پر 96 ویوز میں 54% لوگ رکے — بہت چھوٹا آغاز دکھانے والا ہک کام کرتا ہے۔",
-      "script": "He promised one push-up. Then did twenty.\nHe was too tired for a workout.\nSo he made a deal: just one.\nHands down. One push-up. Done.\nHis body said: fine, one more.\nStarting was the only hard part.\nFollow daily for tiny starts that turn into big wins.",
-      "onscreen": "JUST ONE · THEN TWENTY",
-      "description": "Too tired to work out, he promised himself just one push-up. Then he did twenty.\nDaily mindset and habit Shorts — subscribe for tiny starts that become big wins.",
-      "tags": "#shorts #habits #motivation #discipline #mindset #fitness #startsmall #selfimprovement"
+      "id": "Y0102-3",
+      "title": "He Asked AI to Motivate Him. It Refused. 🤖",
+      "hook": "He asked AI to motivate him. It refused.",
+      "why": "'Google Gives You a Free GPU' پر 42% رکے جبکہ 'Lecture Notes in 10 Seconds' پر صرف 19% — AI اور مائنڈسیٹ کا ملاپ زیادہ روکتا ہے۔",
+      "script": "He asked AI to motivate him. It refused.\nHe typed: make me want to study.\nAI said: wanting comes after starting.\nSo he opened one book. Just one page.\nTen minutes later, he was still reading.\nAction first. Motivation follows.\nFollow daily for AI and mindset that actually move you.",
+      "onscreen": "AI WON'T MOTIVATE YOU · STARTING WILL",
+      "description": "He asked AI to make him want to study. It told him the truth: wanting comes after starting.\nDaily AI + mindset Shorts — subscribe for habits that actually move you.",
+      "tags": "#shorts #ai #motivation #mindset #study #discipline #habits #selfimprovement"
     },
     {
-      "id": "Y0101-4",
-      "title": "AI Did His Homework. Then Came the Exam. 🤖",
-      "hook": "AI did his homework. Then came the exam.",
-      "why": "'Google Gives You a Free GPU' پر 44% رکے جبکہ 'Lecture Notes in 10 Seconds' پر صرف 19% — AI اور مائنڈسیٹ کا ملاپ بہتر ہے۔",
-      "script": "AI did his homework. Then came the exam.\nEvery night, one prompt. Perfect answers.\nHe copied. He never asked why.\nExam day: no phone. No AI. Blank page.\nNext term, he used AI to quiz himself.\nAI should make you sharper, not lazier.\nFollow daily for AI and mindset that make you smarter.",
-      "onscreen": "AI ANSWERED · HE DIDN'T LEARN",
-      "description": "AI did all his homework, until the exam came with no phone allowed.\nDaily AI + mindset Shorts — subscribe to use AI to get sharper, not lazier.",
-      "tags": "#shorts #ai #chatgpt #mindset #study #students #learning #selfimprovement"
+      "id": "Y0102-4",
+      "title": "One Coin a Day. Nobody Laughed Later. 🪙",
+      "hook": "One coin a day. Nobody laughed later.",
+      "why": "'Feelings Fade, Habits Stay' پر 28 دن میں 1,018 ویوز اور 56% لوگ رکے — مستقل مزاجی کی کہانی کام کرتی ہے۔",
+      "script": "One coin a day. Nobody laughed later.\nHis friends laughed at the tiny jar.\nEvery evening, one coin. No skipping.\nSome days it felt pointless.\nA year later, the jar was full.\nSmall and daily beats big and someday.\nFollow daily for small habits that quietly pay off.",
+      "onscreen": "ONE COIN · EVERY DAY · FULL JAR",
+      "description": "His friends laughed at one coin a day. A year later, nobody was laughing.\nDaily habit and mindset Shorts — subscribe for small habits that quietly pay off.",
+      "tags": "#shorts #habits #saving #consistency #discipline #mindset #motivation #selfimprovement"
     }
   ],
   "targets": {
     "subs_3m": 1000,
     "note": "فروری 2027 سے نئے چینلز کے لیے 8,000 watch hours یا 90 دن میں 2 کروڑ Shorts ویوز"
   },
-  "text": "سبسکرائبرز: 26 (کوئی تبدیلی نہیں) · کل ویوز: 10,577 (+55) · ویڈیوز: 49 (+1)\nتازہ ترین اپ لوڈ 'Don't Wait for January 1st' (31 دسمبر) — 35 ویوز، 0 لائک\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,163\nبصیرت: 'Nobody Is Coming to Save You' پر 32% لوگ رکے جبکہ 'Your Future Self Is Watching' پر صرف 15% — سخت سچ کو حقیقی منظر میں دکھائیں\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 26 (2.6%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'His Resolution Died on January 3rd' یوٹیوب پر پرائیویٹ اپ لوڈ ہو گئی (viuiu59Z6hU)",
+  "text": "سبسکرائبرز: 26 (کوئی تبدیلی نہیں) · کل ویوز: 10,615 (+38) · ویڈیوز: 50 (+1)\nتازہ ترین اپ لوڈ 'His Resolution Died on January 3rd' (1 جنوری) — 27 ویوز، 0 لائک\nسب سے بہتر: 'Start Before You're Ready' 1,396 · 'Feelings Fade, Habits Stay' 1,322 · '1% Better Every Day = 37x' 1,162\nبصیرت: 'Google Gives You a Free GPU' پر 42% لوگ رکے جبکہ 'Do It Tired' پر صرف 7% — AI + مائنڈسیٹ کہانی سادہ نعرے سے بہتر ہے\nہدف: 3 ماہ میں 1,000 سبسکرائبرز — ابھی 26 (2.6%)، روزانہ تقریباً 11 نئے چاہییں\nآج کے آئیڈیاز 5 · تیار اسکرپٹس 3\nاسٹک مین ویڈیو: 'He Asked AI to Motivate Him. It Refused.' یوٹیوب پر پرائیویٹ اپ لوڈ ہو گئی (G6-33xpHZ94)",
   "video": {
-    "id": "viuiu59Z6hU",
-    "title": "His Resolution Died on January 3rd 🗓️ #shorts",
-    "url": "https://www.youtube.com/watch?v=viuiu59Z6hU",
-    "status": "public",
-    "date": "2027-01-01"
+    "id": "G6-33xpHZ94",
+    "title": "He Asked AI to Motivate Him. It Refused. 🤖 #shorts",
+    "url": "https://www.youtube.com/watch?v=G6-33xpHZ94",
+    "status": "private",
+    "date": "2027-01-02"
   },
   "requests": []
 }
